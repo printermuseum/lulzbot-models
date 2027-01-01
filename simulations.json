@@ -6,7 +6,7 @@
  "address": "https://printermuseum.github.io/lulzbot-models/",
  "source": "https://github.com/printermuseum/lulzbot-models",
  "museum": "https://printermuseum.xyz/lulzbot/",
- "card": "models/lulzbot-mini-2/card.jpg"
+ "card": "card.jpg"
 },
 "simulations": [
 {"sim": "lulzbot-mini-2-octopus", "title": "Octopus on a LulzBot Mini 2", "printer": "LulzBot Mini 2", "firmware": "LulzBot's own Marlin", "board": "its Einsy Retro", "length": "45 min print of LulzBot's octopus", "covers": true, "card_at": 2400, "by": "Aleph Objects and yeoldebrian, CC BY-SA 4.0"}
