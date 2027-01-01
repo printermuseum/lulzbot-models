@@ -15,12 +15,14 @@
 {"model": "lulzbot-mini-2", "title": "LulzBot Mini 2", "about": "Move X, Y and Z by hand, with every wire and cable chain", "covers": true},
 {"model": "lulzbot-mini", "title": "LulzBot Mini 1.04", "about": "LulzBot's small printer of 2015, move X, Y and Z by hand", "covers": true},
 {"model": "lulzbot-taz-1", "title": "LulzBot TAZ 1", "about": "LulzBot's first TAZ, from 2013, move X, Y and Z by hand", "covers": true},
-{"model": "lulzbot-taz-pro", "title": "LulzBot TAZ Pro", "about": "LulzBot's big printer of 2019 with two heads, move X, Y and Z by hand", "covers": true}
+{"model": "lulzbot-taz-pro", "title": "LulzBot TAZ Pro", "about": "LulzBot's big printer of 2019 with two heads, move X, Y and Z by hand", "covers": true},
+{"model": "lulzbot-taz-6", "title": "LulzBot TAZ 6", "about": "LulzBot's big printer of 2016, move X, Y and Z by hand", "covers": true}
 ],
 "guides": [
 {"build": "lulzbot-mini-2", "title": "Build the LulzBot Mini 2", "about": "Aleph Objects' desktop printer in 156 steps, each with its parts", "card": "Put a LulzBot Mini 2 together step by step: 156 steps in 3D, each with the parts you need. The order is ours, not the factory's."},
 {"build": "lulzbot-mini", "title": "Build the LulzBot Mini 1.04", "about": "LulzBot's small printer of 2015 in 93 steps, each with its parts", "card": "Put a LulzBot Mini 1.04 by Aleph Objects together step by step: 93 steps in 3D, each with the parts you need."},
 {"build": "lulzbot-taz-1", "title": "Build the LulzBot TAZ 1", "about": "LulzBot's first TAZ, from 2013 in 134 steps, each with its parts", "card": "Put a LulzBot TAZ 1 by LulzBot together step by step: 134 steps in 3D, each with the parts you need."},
-{"build": "lulzbot-taz-pro", "title": "Build the LulzBot TAZ Pro", "about": "LulzBot's big printer of 2019 with two heads in 97 steps, each with its parts", "card": "Put a LulzBot TAZ Pro together step by step: 97 steps in 3D, each with the parts you need."}
+{"build": "lulzbot-taz-pro", "title": "Build the LulzBot TAZ Pro", "about": "LulzBot's big printer of 2019 with two heads in 97 steps, each with its parts", "card": "Put a LulzBot TAZ Pro together step by step: 97 steps in 3D, each with the parts you need."},
+{"build": "lulzbot-taz-6", "title": "Build the LulzBot TAZ 6", "about": "LulzBot's big printer of 2016 in the order of its factory in 140 steps, each with its parts", "card": "Put a LulzBot TAZ 6 together step by step: 140 steps in 3D, each with the parts you need."}
 ]
 }

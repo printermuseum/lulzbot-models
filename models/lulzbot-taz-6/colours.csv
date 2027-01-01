@@ -1,0 +1,23 @@
+group,material,finish,color,photo,location
+Frame and Y rails,aluminum,black anodized,black,TAZ_6_frontal_transpBG.png,frame and Y supports
+Brackets and fasteners,steel,black oxide or paint,black,TAZ_6_frontal_transpBG.png,frame corners
+Case,sheet metal,powder coat,charcoal,TAZ_6_RightQuarterTurn_FullRes.JPG,left tower
+Printed mounts and gears,plastic,printed,lime green,TAZ_6_frontal_transpBG.png,base and drive
+Head and ducts,plastic,printed,black,TAZ_6_frontal_transpBG.png,around nozzle
+Belts and boots,rubber,matte,black,TAZ_6_frontal_transpBG.png,across X
+Bed,PEI,smooth,amber brown,TAZ_6_RightQuarterTurn_FullRes.JPG,top
+Glass,borosilicate,smooth,pale green,TAZ_6_RightQuarterTurn_FullRes.JPG,edge estimated
+Washers and rods,steel,plain,silver,TAZ_6_RightQuarterTurn_FullRes.JPG,gantry and plate
+Loom,sleeve,matte,black,TAZ_6_RightQuarterTurn_FullRes.JPG,behind tool
+Feed tube,plastic,smooth,light gray,TAZ_6_frontal_transpBG.png,top arch
+LCD,glass,lit,white on blue,GLCD_TAZ_6_Ready.JPG,full panel
+Knob,plastic,printed,black,TAZ_6_frontal_transpBG.png,right of LCD
+Rocker,plastic,smooth,red,TAZ_6_frontal_transpBG.png,below LCD
+Board and parts,PCB and packages,solder mask,green and black,03_ControlBoxWiring-OHAI-T6-02.jpg,black housings and blue fuses
+PSU and socket,aluminum and steel,plain,silver,no detail photo,estimated
+Terminal strips,brass and insulating plastic,plain,gold and black,no detail photo,estimated
+Wiper,fiber,matte,cream,no detail photo,estimated
+Nozzle,brass,plain,gold,no detail photo,estimated
+Bushings,polymer,plain,tan,no detail photo,estimated
+Heater,silicone,matte,red brown,no detail photo,estimated
+Motor and fan housings,steel and plastic,dark paint and molded,black,TAZ_6_frontal_transpBG.png,tool and frame

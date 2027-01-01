@@ -1,0 +1,66 @@
+assembly_or_node,directory,file,shape,action,assembly_mm3,assembly_mm2,assembly_short,assembly_middle,assembly_long,release_mm3,release_mm2,release_short,release_middle,release_long,installed_mm3,installed_mm2,installed_short,installed_middle,installed_long
+15.00,12mm_double_bearing_holder,12mm_double_bearing_holder_v0.7.fcstd,PartShape63.brp,retained assembly,29986.603,18801.416,28.439,40.0,100.0,29671.692,18512.962,28.439,40.0,100.0,29986.603,18801.416,28.439,40.0,100.0
+16.00,12mm_single_bearing_holder,12mm_single_bearing_holder_v0.4.FCStd,PartShape47.brp,retained assembly,12299.021,7731.743,28.439,34.0,42.0,11971.964,7630.617,28.439,34.0,42.0,12299.021,7731.743,28.439,34.0,42.0
+22.13,bearing_holder,bearing_holder_v1.0.fcstd,PartShape30.brp,retained assembly,11544.556,8129.364,24.949,36.0,50.335,11545.633,8126.392,24.949,36.0,50.335,11544.556,8129.364,24.949,36.0,50.335
+22.14,bearing_holder,bearing_holder_v1.0.fcstd,PartShape30.brp,retained assembly,11544.583,8129.323,24.949,36.0,50.335,11545.633,8126.392,24.949,36.0,50.335,11544.583,8129.323,24.949,36.0,50.335
+22.15,bearing_holder,bearing_holder_v1.0.fcstd,PartShape30.brp,retained assembly,11544.672,8129.184,24.949,36.0,50.335,11545.633,8126.392,24.949,36.0,50.335,11544.672,8129.184,24.949,36.0,50.335
+22.16,bearing_holder,bearing_holder_v1.0.fcstd,PartShape30.brp,retained assembly,11544.636,8129.236,24.949,36.0,50.335,11545.633,8126.392,24.949,36.0,50.335,11544.636,8129.236,24.949,36.0,50.335
+22.17,bed_corner_taz6,bed_corner_taz6_v2.fcstd,PartShape3.brp,retained assembly,2352.298,1591.367,8.825,22.0,22.0,2352.299,1591.367,8.825,22.0,22.0,2352.298,1591.367,8.825,22.0,22.0
+22.18,bed_corner_taz6,bed_corner_taz6_v2.fcstd,PartShape3.brp,retained assembly,2352.298,1591.367,8.825,22.0,22.0,2352.299,1591.367,8.825,22.0,22.0,2352.298,1591.367,8.825,22.0,22.0
+22.19,bed_corner_taz6,bed_corner_taz6_v2.fcstd,PartShape3.brp,retained assembly,2352.298,1591.367,8.825,22.0,22.0,2352.299,1591.367,8.825,22.0,22.0,2352.298,1591.367,8.825,22.0,22.0
+22.20,bed_corner_taz6,bed_corner_taz6_v2.fcstd,PartShape3.brp,retained assembly,2352.299,1591.367,8.825,22.0,22.0,2352.299,1591.367,8.825,22.0,22.0,2352.299,1591.367,8.825,22.0,22.0
+06.00,bed_mount_chassis,bed_mount_chassis_v3.3_A.FCStd,PartShape47.brp,retained assembly,7194.525,3690.499,20.0,21.0,30.0,7193.588,3686.141,20.0,21.0,30.0,7194.525,3690.499,20.0,21.0,30.0
+07.00,bed_mount_chassis,bed_mount_chassis_v3.3_A.FCStd,PartShape47.brp,retained assembly,7194.525,3690.499,20.0,21.0,30.0,7193.588,3686.141,20.0,21.0,30.0,7194.525,3690.499,20.0,21.0,30.0
+08.00,bed_mount_chassis,bed_mount_chassis_v3.3_A.FCStd,PartShape47.brp,retained assembly,7194.529,3690.498,20.0,21.0,30.0,7193.588,3686.141,20.0,21.0,30.0,7194.529,3690.498,20.0,21.0,30.0
+09.00,bed_mount_chassis,bed_mount_chassis_v3.3_A.FCStd,PartShape47.brp,retained assembly,7194.529,3690.498,20.0,21.0,30.0,7193.588,3686.141,20.0,21.0,30.0,7194.529,3690.498,20.0,21.0,30.0
+10.00,bed_mount_table,bed_mount_table_v3.1.fcstd,PartShape16.brp,retained assembly,9021.35,4312.937,12.0,34.0,36.0,9021.353,4312.937,12.0,34.0,36.0,9021.35,4312.937,12.0,34.0,36.0
+11.00,bed_mount_table,bed_mount_table_v3.1.fcstd,PartShape16.brp,retained assembly,9021.35,4312.937,12.0,34.0,36.0,9021.353,4312.937,12.0,34.0,36.0,9021.35,4312.937,12.0,34.0,36.0
+12.00,bed_mount_table,bed_mount_table_v3.1.fcstd,PartShape16.brp,retained assembly,9021.353,4312.936,12.0,34.0,36.0,9021.353,4312.937,12.0,34.0,36.0,9021.353,4312.936,12.0,34.0,36.0
+13.00,bed_mount_table,bed_mount_table_v3.1.fcstd,PartShape16.brp,retained assembly,9021.353,4312.936,12.0,34.0,36.0,9021.353,4312.937,12.0,34.0,36.0,9021.353,4312.936,12.0,34.0,36.0
+02.04,electronics_case_mount,electronics_case_mount_v2.0.fcstd,PartShape12.brp,retained assembly,4989.487,3014.262,18.0,25.0,35.0,4989.487,3014.262,18.0,25.0,35.0,4989.487,3014.262,18.0,25.0,35.0
+02.05,electronics_case_mount,electronics_case_mount_v2.0.fcstd,PartShape12.brp,retained assembly,4989.487,3014.262,18.0,25.0,35.0,4989.487,3014.262,18.0,25.0,35.0,4989.487,3014.262,18.0,25.0,35.0
+02.06,electronics_case_mount,electronics_case_mount_v2.0.fcstd,PartShape12.brp,retained assembly,4989.487,3014.262,18.0,25.0,35.0,4989.487,3014.262,18.0,25.0,35.0,4989.487,3014.262,18.0,25.0,35.0
+02.07,electronics_case_mount,electronics_case_mount_v2.0.fcstd,PartShape12.brp,retained assembly,4989.487,3014.262,18.0,25.0,35.0,4989.487,3014.262,18.0,25.0,35.0,4989.487,3014.262,18.0,25.0,35.0
+14.17,extruder_body_hex,extruder_body_hex_v1.4.1.fcstd,PartShape259.brp,replaced,48501.121,21143.751,28.0,64.499,97.401,48193.526,21043.324,28.0,64.499,97.401,46961.908,17665.66,28.0,64.499,97.401
+14.12,extruder_idler_block,extruder_idler_block_v1.4.fcstd,PartShape68.brp,replaced,12756.255,6429.531,26.0,28.0,45.075,9745.305,5558.564,23.8,26.0,47.689,9745.312,5558.567,23.8,26.0,47.689
+14.13,extruder_latch,extruder_latch_v2.1.fcstd,PartShape4.brp,replaced,2704.528,2141.307,9.5,24.0,25.524,3182.643,1939.551,8.0,24.0,25.5,3182.644,1939.552,8.0,24.0,25.5
+14.15,extruder_mount_taz6,extruder_mount_taz6_v0.8.FCStd,PartShape300.brp,replaced,77063.601,30206.361,55.5,100.0,117.692,77015.372,30204.332,55.5,100.0,117.692,77015.377,30204.334,55.5,100.0,117.692
+,extruder_washer,jonaskuehling_gregs-wade-ao-v3-washer.fcstd,PartShape2.brp,no paired shell,,,,,,178.177,475.447,1.0,22.0,22.0,,,,,
+14.06,fan_duct_left,fan_duct_0.7.4.FCStd,PartShape102.brp,retained assembly,10599.011,11068.966,44.0,44.745,47.96,10555.284,11068.99,41.0,43.552,44.0,10599.011,11068.966,44.0,44.745,47.96
+14.02,fan_duct_right,fan_duct_0.7.4.FCStd,PartShape102.brp,retained assembly,10599.015,11068.965,44.0,44.745,47.96,10555.284,11068.99,41.0,43.552,44.0,10599.015,11068.965,44.0,44.745,47.96
+138,feed_tube_spinner,feed_tube_spinner_v3.0.FCStd,PartShape50.brp,added from release,,,,,,6313.09,4551.503,12.0,32.436,50.0,7446.114,5422.254,12.0,32.436,50.0
+878,flexy_bed_foot,flexy_bed_foot_v0.1.fcstd,PartShape2.brp,estimated counterpart,,,,,,696.844,613.271,7.0,13.0,13.0,2278.942,1183.64,6.35,19.0,19.0
+20.12,flexy_washer,flexy_washer_v0.1.fcstd,PartShape2.brp,retained assembly,2552.908,3023.135,2.0,45.0,45.0,2552.908,3023.135,2.0,45.0,45.0,2552.908,3023.135,2.0,45.0,45.0
+21.12,flexy_washer,flexy_washer_v0.1.fcstd,PartShape2.brp,retained assembly,2552.907,3023.135,2.0,45.0,45.0,2552.908,3023.135,2.0,45.0,45.0,2552.907,3023.135,2.0,45.0,45.0
+14.20,heatsink_fan,heatsink_fan_v0.6.FCStd,PartShape73.brp,replaced,11852.375,10740.396,38.5,40.0,50.75,11852.376,10740.397,38.5,40.0,50.75,11852.377,10740.396,38.5,40.0,50.75
+02.02,interconnect_housing,interconnect_housing_0.6.FCStd,PartShape48.brp,replaced,49116.577,45596.756,9.6,90.797,200.797,49116.119,45596.7,9.6,90.797,200.797,49116.112,45596.705,9.6,90.797,200.797
+19.00,lcd_bezel,lcd_bezel_v1.1.fcstd,PartShape17.brp,retained assembly,11459.575,10091.662,5.0,74.0,95.0,11459.574,10091.662,5.0,74.0,95.0,11459.575,10091.662,5.0,74.0,95.0
+26.00,lcd_knob,lcd_knob_v0.2.fcstd,PartShape17.brp,retained assembly,3525.373,1638.779,8.5,23.923,23.923,3525.378,1638.75,8.5,23.923,23.923,3525.373,1638.779,8.5,23.923,23.923
+738,lcd_spacer,lcd_spacer_v0.4.FCStd,PartShape28.brp,estimated counterpart,,,,,,428.178,1345.346,4.75,5.5,51.0,253.398,375.603,6.0,6.0,12.0
+1545,sd_card_bezel,sd_card_bezel_v0.8.fcstd,PartShape57.brp,added from release,,,,,,948.314,1413.06,7.0,11.66,35.0,783.0,1678.0,1.0,27.0,29.0
+136,spool_arm,spool_arm_v0.2.FCStd,PartShape25.brp,added from release,,,,,,25253.907,9770.363,15.0,37.0,180.0,25132.179,9764.198,15.0,37.0,180.0
+137,tippy_feed_tube_holder,tippy_feed_tube_holder_v0.6.fcstd,PartShape96.brp,added from release,,,,,,7021.678,3669.775,11.5,25.579,65.0,6880.844,3928.425,11.5,25.579,65.0
+22.34,wiper_mount,wiper_mount_v1.1.fcstd,PartShape49.brp,replaced,13496.047,7882.847,13.0,16.0,126.0,13496.047,7882.846,13.0,16.0,126.0,13496.047,7882.847,13.0,16.0,126.0
+17.00,x_carriage,x_carriage_taz6_v0.3.FCStd,PartShape55.brp,replaced,77602.417,34395.189,34.0,100.0,127.0,77613.074,34386.679,34.0,100.0,127.0,77613.082,34386.681,34.0,100.0,127.0
+1592,x_carriage_guide,x_carriage_guide_v2.fcstd,PartShape13.brp,added from release,,,,,,8451.277,5227.754,6.0,27.0,100.0,8451.277,5227.754,6.0,27.0,100.0
+1593,y_belt_clamp,Y_belt_clamp.fcstd,PartShape18.brp,added from release,,,,,,1795.014,1789.049,4.0,15.802,40.356,1795.013,1789.049,4.0,15.802,40.356
+27.00,y_belt_mount,y_belt_mount_v2.2.fcstd,PartShape93.brp,retained assembly,30011.303,14294.142,22.0,39.0,120.0,35139.151,14616.631,39.0,43.515,120.006,30011.303,14294.142,22.0,39.0,120.0
+22.02,y_corner_left,y_corner_v2.4.fcstd,PartShape43.brp,retained assembly,23080.368,8709.958,18.0,37.679,80.776,23080.628,8708.27,18.0,37.679,80.776,23080.368,8709.958,18.0,37.679,80.776
+22.03,y_corner_left,y_corner_v2.4.fcstd,PartShape43.brp,retained assembly,23080.364,8709.95,18.0,37.679,80.776,23080.628,8708.27,18.0,37.679,80.776,23080.364,8709.95,18.0,37.679,80.776
+22.00,y_corner_right,y_corner_v2.4.fcstd,PartShape42.brp,retained assembly,23080.362,8709.95,18.0,37.679,80.776,23080.673,8708.167,18.0,37.679,80.776,23080.362,8709.95,18.0,37.679,80.776
+22.01,y_corner_right,y_corner_v2.4.fcstd,PartShape42.brp,retained assembly,23080.305,8710.328,18.0,37.679,80.776,23080.673,8708.167,18.0,37.679,80.776,23080.305,8710.328,18.0,37.679,80.776
+22.10,y_idler_mount,y_idler_mount_v4.0.FCStd,PartShape57.brp,retained assembly,23693.546,11190.199,28.0,43.013,80.0,23731.724,11186.19,28.0,43.013,80.0,23693.546,11190.199,28.0,43.013,80.0
+22.11,y_motor_mount,y_motor_mount_v3.0.FCStd,PartShape30.brp,retained assembly,36826.689,15655.624,40.0,49.0,80.0,36826.637,15655.598,40.0,49.0,80.0,36826.689,15655.624,40.0,49.0,80.0
+22.31,z-min_switch_mount,z-min_switch_mount_v4.1.fcstd,PartShape43.brp,replaced,11228.97,6927.793,12.25,42.861,45.0,11216.994,6920.138,12.25,42.861,45.0,11228.97,6927.793,12.25,42.861,45.0
+21.08,z_carriage_idler,z_carriage_idler_v2.9.1.fcstd,PartShape4.brp,replaced,77833.462,25855.179,45.0,78.0,85.633,115944.191,36585.202,59.455,85.633,101.2,115944.181,36585.403,59.455,85.633,101.2
+21.09,z_carriage_idler,z_carriage_idler_v2.9.1.fcstd,PartShape4.brp,merged into 21.08,2384.717,1100.9,11.0,11.4,22.998,115944.191,36585.202,59.455,85.633,101.2,115944.181,36585.403,59.455,85.633,101.2
+21.10,z_carriage_idler,z_carriage_idler_v2.9.1.fcstd,PartShape4.brp,merged into 21.08,50732.762,15011.861,31.5,40.0,101.2,115944.191,36585.202,59.455,85.633,101.2,115944.181,36585.403,59.455,85.633,101.2
+20.11,z_carriage_motor,z_carriage_motor_v2.10.fcstd,PartShape9.brp,replaced,75864.919,24963.473,45.0,75.0,85.633,76214.349,24938.733,45.0,75.0,85.633,139156.056,42166.47,85.633,87.5,106.6
+20.09,z_carriage_motor,z_carriage_motor_v2.10.fcstd,PartShape14.brp,merged into 20.11,24388.553,9615.932,36.0,53.0,74.0,24397.711,9617.211,36.0,53.0,74.0,139156.056,42166.47,85.633,87.5,106.6
+20.10,z_carriage_motor,z_carriage_motor_v2.10.fcstd,PartShape31.brp,merged into 20.11,51019.732,15820.333,33.0,34.397,106.6,50584.238,15806.759,33.0,34.397,106.6,139156.056,42166.47,85.633,87.5,106.6
+20.00,z_lower_left,z_lower_left_v2.5.fcstd,PartShape103.brp,replaced,98785.735,39073.632,51.0,70.0,134.0,97455.103,39388.395,51.0,70.0,134.0,97455.103,39388.395,51.0,70.0,134.0
+21.11,z_lower_right,z_lower_right_v2.5.fcstd,PartShape103.brp,replaced,98785.258,39071.936,51.0,70.0,134.0,97455.179,39387.158,51.0,70.0,134.0,97455.176,39387.158,51.0,70.0,134.0
+20.01,z_upper,z_upper_v2.6.fcstd,PartShape33.brp,replaced,70010.017,37728.91,20.0,74.0,176.35,67957.755,38828.858,20.0,74.0,176.35,67957.754,38828.858,20.0,74.0,176.35
+21.00,z_upper,z_upper_v2.6.fcstd,PartShape33.brp,replaced,70009.929,37728.801,20.0,74.0,176.35,67957.755,38828.858,20.0,74.0,176.35,67957.758,38828.859,20.0,74.0,176.35
+14.24,herringbone_large_gear_grn,,,no released BREP located,25983.569,13588.188,13.75,72.947,72.956,,,,,,25983.569,13588.188,13.75,72.947,72.956
+14.25,herringbone_small_gear_grn,,,no released BREP located,3838.248,2669.559,20.0,20.0,21.25,,,,,,3838.248,2669.559,20.0,20.0,21.25

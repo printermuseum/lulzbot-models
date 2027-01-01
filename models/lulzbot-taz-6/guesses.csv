@@ -1,0 +1,64 @@
+item,assumption,likely_error_mm
+spool and feed supports,placement inferred from right quarter view,25
+bearing seats,centered in printed holders,5
+idler centers,from slot and bore centers,5
+LCD,active rectangle inside bezel,1
+status display,128 by 64 cell sampling from GLCD ready photo,1
+wiring,sleeve and feed paths and end seats,40
+Y belt,constant pitch loop and drive plane,5
+heater,spacing between plate and glass,1
+build origin,centered on glass,3
+feed,7 mm effective diameter and gear ratio,2
+fan rotor,library fan hub and outlet,3
+SD socket,sheet and spring positions,5
+support pivots,button screw and sleeve fit,2
+bushing,faceted sleeve at rod center,1
+switch lettering,position and scale from front view,3
+board pillars,post projection,3
+strain reliefs,diameter and length,5
+feed tube,free length and arch,100
+cable ties,intermediate stations,30
+RAMBo 1.3L,Eagle pin centers with inferred package outlines and stand-off heights,3
+RSP-500-24,226A case and mounting centers with estimated air holes and guard,3
+TB1 and TB2,terminal depth and shield shape,4
+chassis harnesses,03 case photos scaled by board width and 127 mm supply,18
+case interconnect,port depth and mating axes scaled from cover,12
+Faston and plugs,housing profile and breakout lengths,6
+ribbon and ferrites,03 display cable bends and choke placement,16
+switches,estimated half millimeter of button travel from first contact,1
+head bundle,05 pin assignment with estimated rear spiral path,24
+tool head,brass tip and drill centers inferred from assembly envelope,1
+wire leads,colors per circuit with estimated conductor diameter,0.4
+reel,optional loaded spool scaled from right frame and arm,18
+fasteners,seat direction and depth on slotted and countersunk mounts,3
+nuts,T-slot profile and nylon ring height,1
+inserts,knurl depth and blind hole offsets,1
+feet,pad centers scaled from end and case photos,10
+ground,4-40 head height and case lug seats,6
+Supply fan,library fan fitted to 32.6 mm square inside case 226A,4
+Thumb screws,grip outside a metric socket head,3
+Sleeve interiors,conductor positions represented by exposed branches only,5
+Driver cooler,U7 fin height and adhesive thickness,2
+LCD hardware,spacer and contact positions,3
+Probe bond,ring locations at plate screws,4
+Cable clips,rear rail and upper conduit strap clearance,5
+Feed axle,plain 8 mm by 19 mm pin through the idler roller,2
+Feed roller,22 mm envelope at the pivoted idler,2
+Interconnect,plug and shell registration on rear panel,2
+Wire seats,terminal exits near fitting faces including the 4.25 mm route adjustment,5
+Bed mat,286 mm heater and 292 mm film footprints,8
+Wiper and probe,1.2 mm outboard shift to pane edge,2
+Radial holes,two pairs of radial screw seats in the reconstructed coupling,2
+Idler axle,center from released seat,1
+X minimum,carriage meets button at -55.833 versus nominal -32.486 mm,24
+X maximum,button meets right end at 259.309 versus nominal 247.514 mm,12
+Y minimum,button meets motor end at 231.891 versus nominal 211.393 mm,21
+Y maximum,button meets idler at -94.110 versus nominal -68.607 mm,26
+Z maximum,button reaches upper plate at 135.9 versus nominal 115.826 mm and frame contact at 124.4,21
+Z probe,nozzle to button at -131.785 assumes X and Y aligned to probe,2
+X belt,32 mm bearing midplane and 262.5 mm clamp centers with upper return estimated at 269 mm,3
+Spring screws,0.65 degree rise toward the nut seats and small lateral offsets,1
+Latch,centered on filament with estimated spring compression,1
+Duct screws,5.75 mm from insert rim to outer face at 30 degrees,1
+Motor screws,release HD-BT0146 M3x12 supersedes M3x8 in operation 9.1,4
+Sleeve straps,estimated stations with 11.6 mm opening over 11 mm sleeve,3

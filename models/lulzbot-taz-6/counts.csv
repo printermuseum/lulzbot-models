@@ -1,0 +1,100 @@
+step,operation,item,expected,placed,difference
+01,Heat-set inserts,I2,10,10,0
+01,Heat-set inserts,I3,52,52,0
+01,Heat-set inserts,I5,4,4,0
+01,Heat-set inserts,J5,8,8,0
+03.03,Supply,F4x6,5,5,0
+03.05,Case fan,B3x20,4,4,0
+03.05,Case fan,W3,4,4,0
+03.05,Case fan,N3,4,4,0
+03.06,Controller,B3x8,4,4,0
+03.09,Graphic display,S2.5x12,4,4,0
+03.09,Graphic display,W2.5,4,4,0
+03.11,Power inlet,F3x10,2,2,0
+03.15,Dual connector,P2.844x6.35,3,3,0
+03.16,Cap strap,P2.844x6.35,1,1,0
+03.21,Inlet bond,A3,1,1,0
+03.21,Inlet bond,L3,1,1,0
+03.29,Logic bond,A3,1,1,0
+03.29,Logic bond,L3,1,1,0
+03.34,Interconnect,B3x12,6,6,0
+03.34,Interconnect,W3,6,6,0
+03.37,Side cover,B3x8,14,14,0
+03.37,Side cover,W3,14,14,0
+04,End plates and idler,B3x10,8,8,0
+04,End plates and idler,W3,8,8,0
+04,End plates and idler,B8x40,1,1,0
+04,End plates and idler,W8,4,4,0
+04,End plates and idler,L8,1,1,0
+05.20,X maximum,S2x6,2,2,0
+05.20,X maximum,W2,2,2,0
+05.30,Sink fan,S3x12,4,4,0
+05.50,Hot end,S3x12,2,2,0
+05.50,Hot end,N3,2,2,0
+05.60,Ground,H2.844x6.35,1,1,0
+05.70,Ducts,F3x12,4,4,0
+05.90,Both duct fans,S3x12,4,4,0
+05.130,Sink duct,S3x25,1,1,0
+05.130,Sink duct,W3,1,1,0
+06,Frame and captured nuts,B5x10,32,32,0
+06,Frame and captured nuts,W5,32,32,0
+06,Frame and captured nuts,T5,41,32,-9
+07.01,Corners and wipe mount,B3x8,10,10,0
+07.01,Corners and wipe mount,W3,10,10,0
+07.02,Linear bearing carriers,B3x8,16,16,0
+07.02,Linear bearing carriers,W3,16,16,0
+07.03,Probe mount,F3x16,1,1,0
+07.03,Probe mount,B3x10,1,1,0
+07.03,Probe mount,W3,1,1,0
+07.03,Probe mount,N3,1,1,0
+07.04,Belt block switches,S2x10,4,4,0
+07.04,Belt block switches,W2,4,4,0
+07.05,Belt block,B3x8,4,4,0
+07.05,Belt block,W3,4,4,0
+08.01,Corners and end plates,B5x10,16,16,0
+08.01,Corners and end plates,W5,16,16,0
+08.01,Corners and end plates,T5,8,8,0
+08.02,Table mounts and rod locks,B5x10,8,8,0
+08.02,Table mounts and rod locks,W5,8,8,0
+08.02,Table mounts and rod locks,T5,8,8,0
+08.02,Table mounts and rod locks,G3x6,4,4,0
+08.03,Motor and ground,B3x12,4,4,0
+08.03,Motor and ground,W3,4,4,0
+08.03,Motor and ground,G3x4,2,2,0
+08.03,Motor and ground,A3,1,1,0
+08.04,Belt ends and feet,B3x6,1,1,0
+08.04,Belt ends and feet,B3x10,1,1,0
+08.04,Belt ends and feet,B3x8,4,4,0
+08.04,Belt ends and feet,W3,6,6,0
+09.01,Lead nuts and X drive,S5x10,4,4,0
+09.01,Lead nuts and X drive,S2.5x6,4,4,0
+09.01,Lead nuts and X drive,W2.5,4,4,0
+09.01,Lead nuts and X drive,B3x12,4,4,0
+09.01,Lead nuts and X drive,W3,4,4,0
+09.01,Lead nuts and X drive,G3x4,2,2,0
+09.01,Lead nuts and X drive,G3x6,2,2,0
+09.02,X idler,B5x25,1,1,0
+09.02,X idler,W5,3,3,0
+09.02,X idler,L5,1,1,0
+09.03,Back and upper frame,B5x10,10,10,0
+09.03,Back and upper frame,W5,10,10,0
+09.03,Back and upper frame,T5,4,4,0
+09.04,Lower frame and guide rods,B5x10,8,8,0
+09.04,Lower frame and guide rods,W5,8,8,0
+09.04,Lower frame and guide rods,T5,3,8,5
+09.04,Lower frame and guide rods,G3x6,2,2,0
+09.05,Axis motors and belt,B3x6,2,2,0
+09.05,Axis motors and belt,B3x8,8,8,0
+09.05,Axis motors and belt,W3,10,10,0
+09.05,Axis motors and belt,G3x6,8,8,0
+10,Carriage guide and carriers,B3x6,12,12,0
+10,Carriage guide and carriers,W3,12,12,0
+11.01,Case mounts and bed mounts,B5x10,8,8,0
+11.01,Case mounts and bed mounts,B5x8,4,4,0
+11.01,Case mounts and bed mounts,W5,12,12,0
+11.01,Case mounts and bed mounts,S5x12,4,4,0
+11.01,Case mounts and bed mounts,T5,2,8,6
+11.04,Single head and feed supports,S3x12,1,1,0
+11.04,Single head and feed supports,S5x12,1,2,1
+11.04,Single head and feed supports,W5,1,2,1
+11.05,Probe targets,F3x14,4,4,0

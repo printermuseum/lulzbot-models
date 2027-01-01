@@ -1,0 +1,142 @@
+key,part,source,source_triangles,exported_triangles,bounds_delta_mm,comparison
+00.00,z frame assembly 01 00.00,PartShape.brp,304,304,0.0,00.00 matched source tessellation
+00.01,z frame assembly 01 00.01,PartShape.brp,304,304,0.0,00.01 matched source tessellation
+00.02,z frame assembly 01 00.02,PartShape.brp,304,304,0.0,00.02 matched source tessellation
+00.03,z frame assembly 01 00.03,PartShape.brp,304,304,0.0,00.03 matched source tessellation
+00.04,z frame assembly 01 00.04,PartShape.brp,480,480,0.0,00.04 matched source tessellation
+00.05,z frame assembly 01 00.05,PartShape.brp,480,480,0.0,00.05 matched source tessellation
+00.06,z frame assembly 01 00.06,PartShape.brp,480,480,0.0,00.06 matched source tessellation
+00.07,z frame assembly 01 00.07,PartShape.brp,480,480,0.0,00.07 matched source tessellation
+01.00,z frame assembly 02 01.00,PartShape1.brp,304,304,0.0,01.00 matched source tessellation
+01.01,z frame assembly 02 01.01,PartShape1.brp,304,304,0.0,01.01 matched source tessellation
+01.02,z frame assembly 02 01.02,PartShape1.brp,304,304,0.0,01.02 matched source tessellation
+01.03,z frame assembly 02 01.03,PartShape1.brp,304,304,0.0,01.03 matched source tessellation
+01.04,z frame assembly 02 01.04,PartShape1.brp,480,480,0.0,01.04 matched source tessellation
+01.05,z frame assembly 02 01.05,PartShape1.brp,480,480,0.0,01.05 matched source tessellation
+01.06,z frame assembly 02 01.06,PartShape1.brp,480,480,0.0,01.06 matched source tessellation
+01.07,z frame assembly 02 01.07,PartShape1.brp,480,480,0.0,01.07 matched source tessellation
+02.00,Electronics chassis,PartShape2.brp,13208,13208,0.0,02.00 matched source tessellation
+02.01,Side cover,PartShape2.brp,1472,1472,0.0,02.01 matched source tessellation
+02.02,Interconnect cover,PartShape2.brp,2650,2650,0.3,"Replaced with interconnect_housing 0.6, rear sheet datum"
+02.03,Interconnect panel,PartShape2.brp,484,484,0.3,Replaced with interconnect panel on housing
+02.04,electronics case assembly 01 02.04,PartShape2.brp,308,308,0.0,02.04 matched source tessellation
+02.05,electronics case assembly 01 02.05,PartShape2.brp,308,308,0.0,02.05 matched source tessellation
+02.06,electronics case assembly 01 02.06,PartShape2.brp,308,308,0.0,02.06 matched source tessellation
+02.07,electronics case assembly 01 02.07,PartShape2.brp,308,308,0.0,02.07 matched source tessellation
+03.00,Upper X rod,PartShape3.brp,92,92,0.0,03.00 matched source tessellation
+04.00,Lower X rod,PartShape4.brp,92,92,0.0,04.00 matched source tessellation
+05.00,X motor,PartShape5.brp,1036,1036,4.0,"Replaced with Assembly shell translated by [-0.0, -0.0, -4.0] mm"
+06.00,bed mount chassis v3 3 A 01 06.00,PartShape6.brp,1188,1188,0.0,06.00 matched source tessellation
+07.00,bed mount chassis v3 3 A 02 07.00,PartShape7.brp,1188,1188,0.0,07.00 matched source tessellation
+08.00,bed mount chassis v3 3 A 03 08.00,PartShape8.brp,1188,1188,0.0,08.00 matched source tessellation
+09.00,bed mount chassis v3 3 A 04 09.00,PartShape9.brp,1188,1188,0.0,09.00 matched source tessellation
+10.00,bed mount table v3 1 01 10.00,PartShape10.brp,716,716,0.0,10.00 matched source tessellation
+11.00,bed mount table v3 1 02 11.00,PartShape11.brp,716,716,0.0,11.00 matched source tessellation
+12.00,bed mount table v3 1 03 12.00,PartShape12.brp,716,716,0.0,12.00 matched source tessellation
+13.00,bed mount table v3 1 04 13.00,PartShape13.brp,716,716,0.0,13.00 matched source tessellation
+14.00,tilapia assy 01 14.00,PartShape14.brp,576,576,0.0,14.00 matched source tessellation
+14.01,Feed motor,PartShape14.brp,1038,1038,0.0,14.01 matched source tessellation
+14.02,tilapia assy 01 14.02,PartShape14.brp,1574,1574,0.0,14.02 matched source tessellation
+14.03,tilapia assy 01 14.03,PartShape14.brp,22,22,0.0,14.03 matched source tessellation
+14.04,tilapia assy 01 14.04,PartShape14.brp,22,22,0.0,14.04 matched source tessellation
+14.05,tilapia assy 01 14.05,PartShape14.brp,4,4,0.0,14.05 matched source tessellation
+14.06,tilapia assy 01 14.06,PartShape14.brp,1574,1574,0.0,14.06 matched source tessellation
+14.07,tilapia assy 01 14.07,PartShape14.brp,22,22,0.0,14.07 matched source tessellation
+14.08,tilapia assy 01 14.08,PartShape14.brp,22,22,0.0,14.08 matched source tessellation
+14.09,tilapia assy 01 14.09,PartShape14.brp,4,4,0.0,14.09 matched source tessellation
+14.10,Left duct fan,PartShape14.brp,1884,4508,0.0018,Library fan replacement
+14.11,Heat sink fan,PartShape14.brp,1884,4508,0.0,Library fan replacement
+14.12,tilapia assy 01 14.12,PartShape14.brp,1434,980,3.99999,Replaced with extruder_idler_block v1.4 at the pivot and roller axes
+14.13,tilapia assy 01 14.13,PartShape14.brp,780,220,2.26184,Replaced with extruder_latch v2.1 at the spring seats
+14.14,Right duct fan,PartShape14.brp,1884,4508,0.04695,Library fan replacement
+14.15,Tool head mount,PartShape14.brp,2832,2842,1e-05,Replaced with extruder_mount_taz6 v0.8
+14.16,tilapia assy 01 14.16,PartShape14.brp,24,24,0.0,14.16 matched source tessellation
+14.17,tilapia assy 01 14.17,PartShape14.brp,3716,2616,1e-05,Replaced with extruder_body_hex v1.4.1 without bearing and pivot infill pads
+14.18,Heat break,PartShape14.brp,1188,1188,0.0,14.18 matched source tessellation
+14.19,Hexagon heat sink,PartShape14.brp,896,896,0.0,14.19 matched source tessellation
+14.20,tilapia assy 01 14.20,PartShape14.brp,2220,2220,2e-05,Replaced with heatsink_fan v0.6
+14.21,Brass nozzle,PartShape14.brp,852,224,6.00002,Reconstructed nozzle or drilled heater replacement
+14.22,Nozzle stem,PartShape14.brp,852,256,5.99998,Reconstructed nozzle or drilled heater replacement
+14.23,Heater block,PartShape14.brp,288,328,2e-05,Reconstructed nozzle or drilled heater replacement
+14.24,Large gear,PartShape14.brp,18636,18636,0.0,14.24 matched source tessellation
+14.25,Pinion,PartShape14.brp,4060,4060,0.0,14.25 matched source tessellation
+14.26,X max switch,PartShape14.brp,508,508,0.0,14.26 matched source tessellation
+14.27,tilapia assy 01 14.27,PartShape14.brp,1024,1024,0.0,14.27 matched source tessellation
+14.28,tilapia assy 01 14.28,PartShape14.brp,1024,1024,0.0,14.28 matched source tessellation
+14.29,tilapia assy 01 14.29,PartShape14.brp,742,742,2.25,"Replaced with Assembly shell translated by [0.0, -2.25, 0.65] mm"
+14.30,tilapia assy 01 14.30,PartShape14.brp,736,736,2.25,"Replaced with Assembly shell translated by [0.0, -2.25, 0.65] mm"
+14.31,tilapia assy 01 14.31,PartShape14.brp,5824,5824,2.15,"Replaced with Assembly tension screw aligned with latch and nut, 0.65 degree rise"
+14.32,tilapia assy 01 14.32,PartShape14.brp,5824,5824,1.9,"Replaced with Assembly tension screw aligned with latch and nut, 0.65 degree rise"
+15.00, 2mm double bearing holder v0 7 01 15.00,PartShape15.brp,2444,2444,0.0,15.00 matched source tessellation
+16.00, 2mm single bearing holder v0 4 01 16.00,PartShape16.brp,1740,1740,0.0,16.00 matched source tessellation
+17.00,X carriage,PartShape17.brp,3164,3168,1e-05,Replaced with x_carriage v0.3
+18.00,Graphic display,PartShape18.brp,528,528,0.0,18.00 matched source tessellation
+19.00,Display bezel,PartShape19.brp,672,672,0.0,19.00 matched source tessellation
+20.00,z axis assembly left 01 20.00,PartShape20.brp,6058,6076,0.0,Replaced with z_lower_left v2.5
+20.01,z axis assembly left 01 20.01,PartShape20.brp,3434,2570,0.0,Replaced with z_upper v2.6
+20.02,z axis assembly left 01 20.02,PartShape20.brp,156,156,0.0,20.02 matched source tessellation
+20.03,z axis assembly left 01 20.03,PartShape20.brp,1024,1024,0.0,20.03 matched source tessellation
+20.04,z axis assembly left 01 20.04,PartShape20.brp,1024,1024,0.0,20.04 matched source tessellation
+20.05,Left Z motor,PartShape20.brp,1038,1038,0.0,20.05 matched source tessellation
+20.06,Left Z screw,PartShape20.brp,316,316,0.0,20.06 matched source tessellation
+20.07,Left coupling,PartShape20.brp,336,784,0.0,Replaced with estimated coupling with radial screw seats
+20.08,z axis assembly left 01 20.08,PartShape20.brp,1040,1040,0.0,20.08 matched source tessellation
+20.11,z axis assembly left 01 20.11,PartShape20.brp,1760,4730,42.5,"Replaced with z_carriage_motor v2.10, shapes 9 + 14 + 31"
+20.12,z axis assembly left 01 20.12,PartShape20.brp,408,408,0.0,20.12 matched source tessellation
+21.00,z axis assembly right 01 21.00,PartShape21.brp,3434,2570,0.0,Replaced with z_upper v2.6
+21.01,z axis assembly right 01 21.01,PartShape21.brp,156,156,0.0,21.01 matched source tessellation
+21.02,z axis assembly right 01 21.02,PartShape21.brp,1024,1024,0.0,21.02 matched source tessellation
+21.03,z axis assembly right 01 21.03,PartShape21.brp,1024,1024,0.0,21.03 matched source tessellation
+21.04,Right Z motor,PartShape21.brp,1036,1036,0.0,21.04 matched source tessellation
+21.05,Right Z screw,PartShape21.brp,316,316,0.0,21.05 matched source tessellation
+21.06,Right coupling,PartShape21.brp,336,784,0.0,Replaced with estimated coupling with radial screw seats
+21.07,z axis assembly right 01 21.07,PartShape21.brp,1052,1052,0.0,21.07 matched source tessellation
+21.08,z axis assembly right 01 21.08,PartShape21.brp,2592,3626,23.20001,"Replaced with z_carriage_idler v2.9.1, shape 4"
+21.11,z axis assembly right 01 21.11,PartShape21.brp,6072,6088,0.0,Replaced with z_lower_right v2.5
+21.12,z axis assembly right 01 21.12,PartShape21.brp,408,408,0.0,21.12 matched source tessellation
+22.00,y axis assembly 01 22.00,PartShape22.brp,1434,1434,0.0,22.00 matched source tessellation
+22.01,y axis assembly 01 22.01,PartShape22.brp,1434,1434,0.0,22.01 matched source tessellation
+22.02,y axis assembly 01 22.02,PartShape22.brp,1434,1434,0.0,22.02 matched source tessellation
+22.03,y axis assembly 01 22.03,PartShape22.brp,1434,1434,0.0,22.03 matched source tessellation
+22.04,y axis assembly 01 22.04,PartShape22.brp,156,156,0.0,22.04 matched source tessellation
+22.05,y axis assembly 01 22.05,PartShape22.brp,156,156,0.0,22.05 matched source tessellation
+22.06,y axis assembly 01 22.06,PartShape22.brp,780,780,0.0,22.06 matched source tessellation
+22.07,y axis assembly 01 22.07,PartShape22.brp,780,780,0.0,22.07 matched source tessellation
+22.08,y axis assembly 01 22.08,PartShape22.brp,304,304,0.0,22.08 matched source tessellation
+22.09,y axis assembly 01 22.09,PartShape22.brp,304,304,0.0,22.09 matched source tessellation
+22.10,y axis assembly 01 22.10,PartShape22.brp,1570,1570,0.0,22.10 matched source tessellation
+22.11,y axis assembly 01 22.11,PartShape22.brp,1044,1044,0.0,22.11 matched source tessellation
+22.12,Y motor,PartShape22.brp,1034,1034,0.0,22.12 matched source tessellation
+22.13,y axis assembly 01 22.13,PartShape22.brp,2120,2120,0.0,22.13 matched source tessellation
+22.14,y axis assembly 01 22.14,PartShape22.brp,2120,2120,0.0,22.14 matched source tessellation
+22.15,y axis assembly 01 22.15,PartShape22.brp,2120,2120,0.0,22.15 matched source tessellation
+22.16,y axis assembly 01 22.16,PartShape22.brp,2120,2120,0.0,22.16 matched source tessellation
+22.17,y axis assembly 01 22.17,PartShape22.brp,380,380,0.0,22.17 matched source tessellation
+22.18,y axis assembly 01 22.18,PartShape22.brp,380,380,0.0,22.18 matched source tessellation
+22.19,y axis assembly 01 22.19,PartShape22.brp,376,376,0.0,22.19 matched source tessellation
+22.20,y axis assembly 01 22.20,PartShape22.brp,374,374,0.0,22.20 matched source tessellation
+22.21,y axis assembly 01 22.21,PartShape22.brp,288,288,0.0,22.21 matched source tessellation
+22.22,y axis assembly 01 22.22,PartShape22.brp,288,288,0.0,22.22 matched source tessellation
+22.23,y axis assembly 01 22.23,PartShape22.brp,288,288,0.0,22.23 matched source tessellation
+22.24,y axis assembly 01 22.24,PartShape22.brp,288,288,0.0,22.24 matched source tessellation
+22.25,Bed plate,PartShape22.brp,7664,7664,0.0,22.25 matched source tessellation
+22.26,Leveling washer 1,PartShape22.brp,208,208,0.0,22.26 matched source tessellation
+22.27,Leveling washer 2,PartShape22.brp,208,208,0.0,22.27 matched source tessellation
+22.28,Leveling washer 3,PartShape22.brp,208,208,0.0,22.28 matched source tessellation
+22.29,Leveling washer 4,PartShape22.brp,208,208,0.0,22.29 matched source tessellation
+22.30,Borosilicate glass,PartShape22.brp,12,12,2.075,"Replaced with HD-MS0002-3 stock, 300 by 300 by 3.175 mm"
+22.31,y axis assembly 01 22.31,PartShape22.brp,2378,2378,1.2,Replaced with probe mount at pane edge
+22.32,y axis assembly 01 22.32,PartShape22.brp,316,316,1.2,Replaced with probe switch at pane edge
+22.33,Wipe pad,PartShape22.brp,12,12,1.2,Replaced with pad in moved holder
+22.34,Wipe holder,PartShape22.brp,768,768,1.2,Replaced with wiper holder at pane edge
+23.00,Y pulley,PartShape23.brp,400,400,4.0,Replaced with Y pulley centered in idler bearing plane
+24.00,X pulley,PartShape24.brp,400,400,4.0,"Replaced with Assembly shell translated by [0.0, 2.56, -4.0] mm"
+25.00,Power switch,PartShape25.brp,260,260,0.0,25.00 matched source tessellation
+26.00,Knob,PartShape26.brp,1124,1124,0.0,26.00 matched source tessellation
+27.00,y belt mount 0 75 01 27.00,PartShape27.brp,3226,3226,0.0,27.00 matched source tessellation
+27.01,y belt mount 0 75 01 27.01,PartShape27.brp,60,60,0.0,27.01 matched source tessellation
+spool_arm,Spool arm,spool_arm.fcstd,854,854,0.0,"spool_arm matched source tessellation, assumed pose"
+tippy_feed_tube_holder,Feed tube holder,tippy_feed_tube_holder.fcstd,814,814,0.0,"tippy_feed_tube_holder matched source tessellation, assumed pose"
+feed_tube_spinner,Feed tube spinner,feed_tube_spinner.fcstd,1388,1388,0.0,"feed_tube_spinner matched source tessellation, assumed pose"
+guide,Carriage guide,x_carriage_guide_v2.fcstd,406,406,0,Released print at screw centers
+clamp,Bed belt clamp,Y_belt_clamp.fcstd,476,476,0,Released print at screw centers

@@ -1,0 +1,1605 @@
+node,part,step,title,tile
+0,z frame assembly 01 00.00,68,Rear frame rails,Upright
+1,z frame assembly 01 00.01,68,Rear frame rails,Crossbar
+2,z frame assembly 01 00.02,68,Rear frame rails,Crossbar
+3,z frame assembly 01 00.03,68,Rear frame rails,Upright
+4,z frame assembly 01 00.04,70,Square the rear frame,Gusset
+5,z frame assembly 01 00.05,70,Square the rear frame,Gusset
+6,z frame assembly 01 00.06,70,Square the rear frame,Gusset
+7,z frame assembly 01 00.07,70,Square the rear frame,Gusset
+8,z frame assembly 02 01.00,71,Front frame rails,Upright
+9,z frame assembly 02 01.01,71,Front frame rails,Crossbar
+10,z frame assembly 02 01.02,71,Front frame rails,Crossbar
+11,z frame assembly 02 01.03,71,Front frame rails,Upright
+12,z frame assembly 02 01.04,73,Square the front frame,Gusset
+13,z frame assembly 02 01.05,73,Square the front frame,Gusset
+14,z frame assembly 02 01.06,73,Square the front frame,Gusset
+15,z frame assembly 02 01.07,73,Square the front frame,Gusset
+16,Electronics chassis,13,Seat the supply,Chassis
+17,Side cover,46,Side cover,Cover
+18,Interconnect cover,39,Rear housing,Housing
+19,Interconnect panel,45,Close the rear panel,Panel
+20,electronics case assembly 01 02.04,121,Case brackets,Bracket
+21,electronics case assembly 01 02.05,121,Case brackets,Bracket
+22,electronics case assembly 01 02.06,121,Case brackets,Bracket
+23,electronics case assembly 01 02.07,121,Case brackets,Bracket
+24,Upper X rod,113,Bridge rods,X rod
+25,Lower X rod,113,Bridge rods,X rod
+26,X motor,103,X drive pulley,Motor
+27,bed mount chassis v3 3 A 01 06.00,123,Bed anchors,Anchor
+28,bed mount chassis v3 3 A 02 07.00,123,Bed anchors,Anchor
+29,bed mount chassis v3 3 A 03 08.00,123,Bed anchors,Anchor
+30,bed mount chassis v3 3 A 04 09.00,123,Bed anchors,Anchor
+31,bed mount table v3 1 01 10.00,82,Table mounts,Mount
+32,bed mount table v3 1 02 11.00,82,Table mounts,Mount
+33,bed mount table v3 1 03 12.00,82,Table mounts,Mount
+34,bed mount table v3 1 04 13.00,82,Table mounts,Mount
+35,tilapia assy 01 14.00,60,Clamp the hot end,Clamp
+36,Feed motor,54,Feed motor,Motor
+37,tilapia assy 01 14.02,62,Cooling ducts,Right duct
+38,tilapia assy 01 14.03,62,Cooling ducts,Right duct
+39,tilapia assy 01 14.04,62,Cooling ducts,Right duct
+40,tilapia assy 01 14.05,62,Cooling ducts,Right duct
+41,tilapia assy 01 14.06,62,Cooling ducts,Left duct
+42,tilapia assy 01 14.07,62,Cooling ducts,Left duct
+43,tilapia assy 01 14.08,62,Cooling ducts,Left duct
+44,tilapia assy 01 14.09,62,Cooling ducts,Left duct
+45,Left duct fan,63,Left fan,Fan
+46,Heat sink fan,58,Heat sink cooling,Fan
+47,tilapia assy 01 14.12,53,Pressure arm,Arm
+48,tilapia assy 01 14.13,53,Pressure arm,Latch
+49,Right duct fan,64,Right fan,Fan
+50,Tool head mount,60,Clamp the hot end,Mount
+51,tilapia assy 01 14.16,60,Clamp the hot end,Mount
+52,tilapia assy 01 14.17,52,Feed block,Feed body
+53,Heat break,56,Hot end,Hot end
+54,Hexagon heat sink,56,Hot end,Hot end
+55,tilapia assy 01 14.20,58,Heat sink cooling,Duct
+56,Brass nozzle,56,Hot end,Hot end
+57,Nozzle stem,56,Hot end,Hot end
+58,Heater block,56,Hot end,Hot end
+59,Large gear,55,Mesh the gears,Gear
+60,Pinion,55,Mesh the gears,Pinion
+61,X max switch,57,X travel switch,X switch
+62,tilapia assy 01 14.27,52,Feed block,Bearing
+63,tilapia assy 01 14.28,52,Feed block,Bearing
+64,tilapia assy 01 14.29,53,Pressure arm,Washer
+65,tilapia assy 01 14.30,53,Pressure arm,Washer
+66,tilapia assy 01 14.31,53,Pressure arm,Spring
+67,tilapia assy 01 14.32,53,Pressure arm,Spring
+68, 2mm double bearing holder v0 7 01 15.00,95,Upper sleeves,Holder
+69, 2mm single bearing holder v0 4 01 16.00,94,Lower sleeve,Holder
+70,X carriage,93,X slide,Carriage
+71,Graphic display,21,Fasten the display,LCD unit
+72,Display bezel,19,Align the display,Bezel
+73,z axis assembly left 01 20.00,99,Left lower mount,Z foot
+74,z axis assembly left 01 20.01,116,Top bridges,Z top
+75,z axis assembly left 01 20.02,99,Left lower mount,Z rod
+76,z axis assembly left 01 20.03,99,Left lower mount,Bearing
+77,z axis assembly left 01 20.04,100,Left upper bearing,Bearing
+78,Left Z motor,119,Left Z drive,Z motor
+79,Left Z screw,97,Left lift screw,Z screw
+80,Left coupling,119,Left Z drive,Coupling
+81,z axis assembly left 01 20.08,97,Left lift screw,Lead nut
+82,z axis assembly left 01 20.11,98,Left slide,X end
+83,z axis assembly left 01 20.12,98,Left slide,Washer
+84,z axis assembly right 01 21.00,116,Top bridges,Z top
+85,z axis assembly right 01 21.01,107,Right lower mount,Z rod
+86,z axis assembly right 01 21.02,107,Right lower mount,Bearing
+87,z axis assembly right 01 21.03,108,Right upper bearing,Bearing
+88,Right Z motor,120,Right Z drive,Z motor
+89,Right Z screw,105,Right lift screw,Z screw
+90,Right coupling,120,Right Z drive,Coupling
+91,z axis assembly right 01 21.07,105,Right lift screw,Lead nut
+92,z axis assembly right 01 21.08,106,Right slide,X end
+93,z axis assembly right 01 21.11,107,Right lower mount,Z foot
+94,z axis assembly right 01 21.12,106,Right slide,Washer
+95,y axis assembly 01 22.00,81,Y rails,Corner
+96,y axis assembly 01 22.01,81,Y rails,Corner
+97,y axis assembly 01 22.02,81,Y rails,Corner
+98,y axis assembly 01 22.03,81,Y rails,Corner
+99,y axis assembly 01 22.04,83,Guide rods,Y rod
+100,y axis assembly 01 22.05,83,Guide rods,Y rod
+101,y axis assembly 01 22.06,49,Motor plate,Rear plate
+102,y axis assembly 01 22.07,50,Idler plate,End plate
+103,y axis assembly 01 22.08,81,Y rails,Rail
+104,y axis assembly 01 22.09,81,Y rails,Rail
+105,y axis assembly 01 22.10,50,Idler plate,Mount
+106,y axis assembly 01 22.11,49,Motor plate,Mount
+107,Y motor,87,Y drive,Y motor
+108,y axis assembly 01 22.13,77,Linear bearings,Carrier
+109,y axis assembly 01 22.14,77,Linear bearings,Carrier
+110,y axis assembly 01 22.15,77,Linear bearings,Carrier
+111,y axis assembly 01 22.16,77,Linear bearings,Carrier
+112,y axis assembly 01 22.17,75,Corner supports,Corner
+113,y axis assembly 01 22.18,75,Corner supports,Corner
+114,y axis assembly 01 22.19,75,Corner supports,Corner
+115,y axis assembly 01 22.20,75,Corner supports,Corner
+116,y axis assembly 01 22.21,75,Corner supports,Spacer
+117,y axis assembly 01 22.22,75,Corner supports,Spacer
+118,y axis assembly 01 22.23,75,Corner supports,Spacer
+119,y axis assembly 01 22.24,75,Corner supports,Spacer
+120,Bed plate,74,Bed plate,Bed plate
+121,Leveling washer 1,138,Probe targets,Target
+122,Leveling washer 2,138,Probe targets,Target
+123,Leveling washer 3,138,Probe targets,Target
+124,Leveling washer 4,138,Probe targets,Target
+125,Borosilicate glass,137,Glass and surface,Glass
+126,y axis assembly 01 22.31,78,Probe switch,Bracket
+127,y axis assembly 01 22.32,78,Probe switch,Probe
+128,Wipe pad,76,Wiper,Wipe pad
+129,Wipe holder,76,Wiper,Holder
+130,Y pulley,88,Y pulley,Y pulley
+131,X pulley,103,X drive pulley,X pulley
+132,Power switch,22,Fit the rocker,Switch
+133,Knob,47,Fit the knob,Knob
+134,y belt mount 0 75 01 27.00,79,Y travel switches,Y mount
+135,y belt mount 0 75 01 27.01,79,Y travel switches,Y mount
+136,Spool arm,133,Spool arm,Arm
+137,Feed tube holder,134,Tube support,Support
+138,Feed tube spinner,134,Tube support,Spinner
+139,Silicone heater,136,Bed heater,Heater
+140,Adhesive,137,Glass and surface,Adhesive
+141,PEI film,137,Glass and surface,PEI sheet
+142,Board pillar 3.81 3.81,16,Check board supports,Pillar
+143,Board pillar 3.81 99.06,16,Check board supports,Pillar
+144,Board pillar 100.33 3.81,16,Check board supports,Pillar
+145,Board pillar 100.33 99.06,16,Check board supports,Pillar
+146,Controller PCB,17,Install RAMBo,RAMBo
+147,RAMBo copper under mask,17,Install RAMBo,RAMBo
+148,RAMBo X18 header,17,Install RAMBo,RAMBo
+149,RAMBo X18 header pins,17,Install RAMBo,RAMBo
+150,RAMBo LED7,17,Install RAMBo,RAMBo
+151,RAMBo C6,17,Install RAMBo,RAMBo
+152,RAMBo C9,17,Install RAMBo,RAMBo
+153,RAMBo U2,17,Install RAMBo,RAMBo
+154,RAMBo C8,17,Install RAMBo,RAMBo
+155,RAMBo C7,17,Install RAMBo,RAMBo
+156,RAMBo C1,17,Install RAMBo,RAMBo
+157,RAMBo C11,17,Install RAMBo,RAMBo
+158,RAMBo LED10,17,Install RAMBo,RAMBo
+159,RAMBo LED9,17,Install RAMBo,RAMBo
+160,RAMBo X2,17,Install RAMBo,RAMBo
+161,RAMBo USB contacts,17,Install RAMBo,RAMBo
+162,RAMBo F1,17,Install RAMBo,RAMBo
+163,RAMBo C15,17,Install RAMBo,RAMBo
+164,RAMBo LED1,17,Install RAMBo,RAMBo
+165,RAMBo C10,17,Install RAMBo,RAMBo
+166,RAMBo JP2,17,Install RAMBo,RAMBo
+167,RAMBo C16,17,Install RAMBo,RAMBo
+168,RAMBo U1,17,Install RAMBo,RAMBo
+169,RAMBo X17 header,17,Install RAMBo,RAMBo
+170,RAMBo X17 header pins,17,Install RAMBo,RAMBo
+171,RAMBo Z1,17,Install RAMBo,RAMBo
+172,RAMBo Z2,17,Install RAMBo,RAMBo
+173,RAMBo RN5,17,Install RAMBo,RAMBo
+174,RAMBo C13,17,Install RAMBo,RAMBo
+175,RAMBo C12,17,Install RAMBo,RAMBo
+176,RAMBo C14,17,Install RAMBo,RAMBo
+177,RAMBo Y2,17,Install RAMBo,RAMBo
+178,RAMBo D4,17,Install RAMBo,RAMBo
+179,RAMBo D5,17,Install RAMBo,RAMBo
+180,RAMBo X8 header,17,Install RAMBo,RAMBo
+181,RAMBo X8 header pins,17,Install RAMBo,RAMBo
+182,RAMBo X8 plug,25,X drive and limits,X loom
+183,RAMBo X8 plug pins,25,X drive and limits,X loom
+184,RAMBo R4,17,Install RAMBo,RAMBo
+185,RAMBo R7,17,Install RAMBo,RAMBo
+186,RAMBo C27,17,Install RAMBo,RAMBo
+187,RAMBo C28,17,Install RAMBo,RAMBo
+188,RAMBo C29,17,Install RAMBo,RAMBo
+189,RAMBo C31,17,Install RAMBo,RAMBo
+190,RAMBo R18,17,Install RAMBo,RAMBo
+191,RAMBo X4 header,17,Install RAMBo,RAMBo
+192,RAMBo X4 header pins,17,Install RAMBo,RAMBo
+193,RAMBo X4 plug,24,Y and Z drives,Y/Z loom
+194,RAMBo X4 plug pins,24,Y and Z drives,Y/Z loom
+195,RAMBo R8,17,Install RAMBo,RAMBo
+196,RAMBo R10,17,Install RAMBo,RAMBo
+197,RAMBo C32,17,Install RAMBo,RAMBo
+198,RAMBo C33,17,Install RAMBo,RAMBo
+199,RAMBo C34,17,Install RAMBo,RAMBo
+200,RAMBo C36,17,Install RAMBo,RAMBo
+201,RAMBo R12,17,Install RAMBo,RAMBo
+202,RAMBo X14 header,17,Install RAMBo,RAMBo
+203,RAMBo X14 header pins,17,Install RAMBo,RAMBo
+204,RAMBo X14 plug,24,Y and Z drives,Y/Z loom
+205,RAMBo X14 plug pins,24,Y and Z drives,Y/Z loom
+206,RAMBo R14,17,Install RAMBo,RAMBo
+207,RAMBo R15,17,Install RAMBo,RAMBo
+208,RAMBo C37,17,Install RAMBo,RAMBo
+209,RAMBo C38,17,Install RAMBo,RAMBo
+210,RAMBo C39,17,Install RAMBo,RAMBo
+211,RAMBo C41,17,Install RAMBo,RAMBo
+212,RAMBo R17,17,Install RAMBo,RAMBo
+213,RAMBo X6 header,17,Install RAMBo,RAMBo
+214,RAMBo X6 header pins,17,Install RAMBo,RAMBo
+215,RAMBo X6 plug,29,Tool harness,Tool loom
+216,RAMBo X6 plug pins,29,Tool harness,Tool loom
+217,RAMBo R19,17,Install RAMBo,RAMBo
+218,RAMBo R20,17,Install RAMBo,RAMBo
+219,RAMBo C42,17,Install RAMBo,RAMBo
+220,RAMBo C43,17,Install RAMBo,RAMBo
+221,RAMBo C44,17,Install RAMBo,RAMBo
+222,RAMBo C46,17,Install RAMBo,RAMBo
+223,RAMBo R22,17,Install RAMBo,RAMBo
+224,RAMBo X7 header,17,Install RAMBo,RAMBo
+225,RAMBo X7 header pins,17,Install RAMBo,RAMBo
+226,RAMBo X7 plug,27,Second tool socket,Aux loom
+227,RAMBo X7 plug pins,27,Second tool socket,Aux loom
+228,RAMBo R23,17,Install RAMBo,RAMBo
+229,RAMBo R24,17,Install RAMBo,RAMBo
+230,RAMBo C47,17,Install RAMBo,RAMBo
+231,RAMBo C48,17,Install RAMBo,RAMBo
+232,RAMBo C49,17,Install RAMBo,RAMBo
+233,RAMBo C51,17,Install RAMBo,RAMBo
+234,RAMBo R26,17,Install RAMBo,RAMBo
+235,RAMBo X21 header,17,Install RAMBo,RAMBo
+236,RAMBo X21 header pins,17,Install RAMBo,RAMBo
+237,RAMBo X21 plug,26,Bed signals,Bed loom
+238,RAMBo X21 plug pins,26,Bed signals,Bed loom
+239,RAMBo X22 header,17,Install RAMBo,RAMBo
+240,RAMBo X22 header pins,17,Install RAMBo,RAMBo
+241,RAMBo X22 plug,26,Bed signals,Bed loom
+242,RAMBo X22 plug pins,26,Bed signals,Bed loom
+243,RAMBo X23 header,17,Install RAMBo,RAMBo
+244,RAMBo X23 header pins,17,Install RAMBo,RAMBo
+245,RAMBo X23 plug,25,X drive and limits,X loom
+246,RAMBo X23 plug pins,25,X drive and limits,X loom
+247,RAMBo X24 header,17,Install RAMBo,RAMBo
+248,RAMBo X24 header pins,17,Install RAMBo,RAMBo
+249,RAMBo X24 plug,25,X drive and limits,X loom
+250,RAMBo X24 plug pins,25,X drive and limits,X loom
+251,RAMBo X25 header,17,Install RAMBo,RAMBo
+252,RAMBo X25 header pins,17,Install RAMBo,RAMBo
+253,RAMBo X25 plug,26,Bed signals,Bed loom
+254,RAMBo X25 plug pins,26,Bed signals,Bed loom
+255,RAMBo X26 header,17,Install RAMBo,RAMBo
+256,RAMBo X26 header pins,17,Install RAMBo,RAMBo
+257,RAMBo X26 plug,29,Tool harness,Tool loom
+258,RAMBo X26 plug pins,29,Tool harness,Tool loom
+259,RAMBo Q1,17,Install RAMBo,RAMBo
+260,RAMBo Q2,17,Install RAMBo,RAMBo
+261,RAMBo Q3,17,Install RAMBo,RAMBo
+262,RAMBo Q5,17,Install RAMBo,RAMBo
+263,RAMBo F3,17,Install RAMBo,RAMBo
+264,RAMBo F2,17,Install RAMBo,RAMBo
+265,RAMBo X27 header,17,Install RAMBo,RAMBo
+266,RAMBo X27 header pins,17,Install RAMBo,RAMBo
+267,RAMBo X27 plug,29,Tool harness,Tool loom
+268,RAMBo X27 plug pins,29,Tool harness,Tool loom
+269,RAMBo X28 header,17,Install RAMBo,RAMBo
+270,RAMBo X28 header pins,17,Install RAMBo,RAMBo
+271,RAMBo X28 plug,27,Second tool socket,Aux loom
+272,RAMBo X28 plug pins,27,Second tool socket,Aux loom
+273,RAMBo X29 header,17,Install RAMBo,RAMBo
+274,RAMBo X29 header pins,17,Install RAMBo,RAMBo
+275,RAMBo X29 plug,26,Bed signals,Bed loom
+276,RAMBo X29 plug pins,26,Bed signals,Bed loom
+277,RAMBo X30 header,17,Install RAMBo,RAMBo
+278,RAMBo X30 header pins,17,Install RAMBo,RAMBo
+279,RAMBo X33 header,17,Install RAMBo,RAMBo
+280,RAMBo X33 header pins,17,Install RAMBo,RAMBo
+281,RAMBo X33 plug,35,DC power bundle,DC loom
+282,RAMBo X33 plug pins,35,DC power bundle,DC loom
+283,RAMBo U4,17,Install RAMBo,RAMBo
+284,RAMBo R30,17,Install RAMBo,RAMBo
+285,RAMBo C55,17,Install RAMBo,RAMBo
+286,RAMBo R31,17,Install RAMBo,RAMBo
+287,RAMBo C57,17,Install RAMBo,RAMBo
+288,RAMBo C58,17,Install RAMBo,RAMBo
+289,RAMBo C59,17,Install RAMBo,RAMBo
+290,RAMBo R33,17,Install RAMBo,RAMBo
+291,RAMBo R35,17,Install RAMBo,RAMBo
+292,RAMBo R36,17,Install RAMBo,RAMBo
+293,RAMBo C56,17,Install RAMBo,RAMBo
+294,RAMBo R38,17,Install RAMBo,RAMBo
+295,RAMBo C64,17,Install RAMBo,RAMBo
+296,RAMBo X12 header,17,Install RAMBo,RAMBo
+297,RAMBo X12 header pins,17,Install RAMBo,RAMBo
+298,RAMBo X12 plug,30,Display ribbon 1,Ribbon
+299,RAMBo X12 plug pins,30,Display ribbon 1,Ribbon
+300,RAMBo LED2,17,Install RAMBo,RAMBo
+301,RAMBo R40,17,Install RAMBo,RAMBo
+302,RAMBo R41,17,Install RAMBo,RAMBo
+303,RAMBo R42,17,Install RAMBo,RAMBo
+304,RAMBo R43,17,Install RAMBo,RAMBo
+305,RAMBo X20 header,17,Install RAMBo,RAMBo
+306,RAMBo X20 header pins,17,Install RAMBo,RAMBo
+307,RAMBo X20 plug,29,Tool harness,Tool loom
+308,RAMBo X20 plug pins,29,Tool harness,Tool loom
+309,RAMBo X31 header,17,Install RAMBo,RAMBo
+310,RAMBo X31 header pins,17,Install RAMBo,RAMBo
+311,RAMBo X31 plug,29,Tool harness,Tool loom
+312,RAMBo X31 plug pins,29,Tool harness,Tool loom
+313,RAMBo X32 header,17,Install RAMBo,RAMBo
+314,RAMBo X32 header pins,17,Install RAMBo,RAMBo
+315,RAMBo R44,17,Install RAMBo,RAMBo
+316,RAMBo R45,17,Install RAMBo,RAMBo
+317,RAMBo R46,17,Install RAMBo,RAMBo
+318,RAMBo R47,17,Install RAMBo,RAMBo
+319,RAMBo X34 header,17,Install RAMBo,RAMBo
+320,RAMBo X34 header pins,17,Install RAMBo,RAMBo
+321,RAMBo R48,17,Install RAMBo,RAMBo
+322,RAMBo R49,17,Install RAMBo,RAMBo
+323,RAMBo LED3,17,Install RAMBo,RAMBo
+324,RAMBo R50,17,Install RAMBo,RAMBo
+325,RAMBo R51,17,Install RAMBo,RAMBo
+326,RAMBo R52,17,Install RAMBo,RAMBo
+327,RAMBo LED4,17,Install RAMBo,RAMBo
+328,RAMBo R53,17,Install RAMBo,RAMBo
+329,RAMBo R54,17,Install RAMBo,RAMBo
+330,RAMBo LED5,17,Install RAMBo,RAMBo
+331,RAMBo R55,17,Install RAMBo,RAMBo
+332,RAMBo R56,17,Install RAMBo,RAMBo
+333,RAMBo R57,17,Install RAMBo,RAMBo
+334,RAMBo LED6,17,Install RAMBo,RAMBo
+335,RAMBo R58,17,Install RAMBo,RAMBo
+336,RAMBo C65,17,Install RAMBo,RAMBo
+337,RAMBo C65 vent,17,Install RAMBo,RAMBo
+338,RAMBo C66,17,Install RAMBo,RAMBo
+339,RAMBo C66 vent,17,Install RAMBo,RAMBo
+340,RAMBo Y1,17,Install RAMBo,RAMBo
+341,RAMBo R59,17,Install RAMBo,RAMBo
+342,RAMBo R60,17,Install RAMBo,RAMBo
+343,RAMBo R61,17,Install RAMBo,RAMBo
+344,RAMBo R62,17,Install RAMBo,RAMBo
+345,RAMBo R63,17,Install RAMBo,RAMBo
+346,RAMBo X13 header,17,Install RAMBo,RAMBo
+347,RAMBo X13 header pins,17,Install RAMBo,RAMBo
+348,RAMBo X13 plug,31,Display ribbon 2,Ribbon
+349,RAMBo X13 plug pins,31,Display ribbon 2,Ribbon
+350,RAMBo X1 header,17,Install RAMBo,RAMBo
+351,RAMBo X1 header pins,17,Install RAMBo,RAMBo
+352,RAMBo TP22,17,Install RAMBo,RAMBo
+353,RAMBo TP21,17,Install RAMBo,RAMBo
+354,RAMBo TP20,17,Install RAMBo,RAMBo
+355,RAMBo X10 header,17,Install RAMBo,RAMBo
+356,RAMBo X10 header pins,17,Install RAMBo,RAMBo
+357,RAMBo R1,17,Install RAMBo,RAMBo
+358,RAMBo R2,17,Install RAMBo,RAMBo
+359,RAMBo C2,17,Install RAMBo,RAMBo
+360,RAMBo X15 header,17,Install RAMBo,RAMBo
+361,RAMBo X15 header pins,17,Install RAMBo,RAMBo
+362,RAMBo X15 plug,24,Y and Z drives,Y/Z loom
+363,RAMBo X15 plug pins,24,Y and Z drives,Y/Z loom
+364,RAMBo X5 header,17,Install RAMBo,RAMBo
+365,RAMBo X5 header pins,17,Install RAMBo,RAMBo
+366,RAMBo X3 header,17,Install RAMBo,RAMBo
+367,RAMBo X3 header pins,17,Install RAMBo,RAMBo
+368,RAMBo R27,17,Install RAMBo,RAMBo
+369,RAMBo C3,17,Install RAMBo,RAMBo
+370,RAMBo TP23,17,Install RAMBo,RAMBo
+371,RAMBo C4,17,Install RAMBo,RAMBo
+372,RAMBo C17,17,Install RAMBo,RAMBo
+373,RAMBo C18,17,Install RAMBo,RAMBo
+374,RAMBo C23,17,Install RAMBo,RAMBo
+375,RAMBo C24,17,Install RAMBo,RAMBo
+376,RAMBo X35 header,17,Install RAMBo,RAMBo
+377,RAMBo X35 header pins,17,Install RAMBo,RAMBo
+378,RAMBo X36 header,17,Install RAMBo,RAMBo
+379,RAMBo X36 header pins,17,Install RAMBo,RAMBo
+380,RAMBo X37 header,17,Install RAMBo,RAMBo
+381,RAMBo X37 header pins,17,Install RAMBo,RAMBo
+382,RAMBo X38 header,17,Install RAMBo,RAMBo
+383,RAMBo X38 header pins,17,Install RAMBo,RAMBo
+384,RAMBo D7,17,Install RAMBo,RAMBo
+385,RAMBo X39 header,17,Install RAMBo,RAMBo
+386,RAMBo X39 header pins,17,Install RAMBo,RAMBo
+387,RAMBo X16 header,17,Install RAMBo,RAMBo
+388,RAMBo X16 header pins,17,Install RAMBo,RAMBo
+389,RAMBo R29,17,Install RAMBo,RAMBo
+390,RAMBo R65,17,Install RAMBo,RAMBo
+391,RAMBo R66,17,Install RAMBo,RAMBo
+392,RAMBo R67,17,Install RAMBo,RAMBo
+393,RAMBo R68,17,Install RAMBo,RAMBo
+394,RAMBo F4,17,Install RAMBo,RAMBo
+395,RAMBo X11 header,17,Install RAMBo,RAMBo
+396,RAMBo X11 header pins,17,Install RAMBo,RAMBo
+397,RAMBo X11 plug,29,Tool harness,Tool loom
+398,RAMBo X11 plug pins,29,Tool harness,Tool loom
+399,RAMBo U5,17,Install RAMBo,RAMBo
+400,RAMBo U6,17,Install RAMBo,RAMBo
+401,RAMBo U7,17,Install RAMBo,RAMBo
+402,RAMBo U8,17,Install RAMBo,RAMBo
+403,RAMBo U9,17,Install RAMBo,RAMBo
+404,RAMBo C25,17,Install RAMBo,RAMBo
+405,RAMBo C26,17,Install RAMBo,RAMBo
+406,RAMBo C52,17,Install RAMBo,RAMBo
+407,RAMBo C53,17,Install RAMBo,RAMBo
+408,RAMBo C54,17,Install RAMBo,RAMBo
+409,RAMBo C60,17,Install RAMBo,RAMBo
+410,RAMBo C62,17,Install RAMBo,RAMBo
+411,RAMBo X9 header,17,Install RAMBo,RAMBo
+412,RAMBo X9 header pins,17,Install RAMBo,RAMBo
+413,RAMBo X9 plug,32,Fan connection,Fan lead
+414,RAMBo X9 plug pins,32,Fan connection,Fan lead
+415,RAMBo Q8,17,Install RAMBo,RAMBo
+416,RAMBo Q4,17,Install RAMBo,RAMBo
+417,RAMBo LED8,17,Install RAMBo,RAMBo
+418,RAMBo R69,17,Install RAMBo,RAMBo
+419,RAMBo R70,17,Install RAMBo,RAMBo
+420,RAMBo R71,17,Install RAMBo,RAMBo
+421,RAMBo D1,17,Install RAMBo,RAMBo
+422,RAMBo D3,17,Install RAMBo,RAMBo
+423,RAMBo D6,17,Install RAMBo,RAMBo
+424,RAMBo D10,17,Install RAMBo,RAMBo
+425,RAMBo U10,17,Install RAMBo,RAMBo
+426,RAMBo R72,17,Install RAMBo,RAMBo
+427,RAMBo R34,17,Install RAMBo,RAMBo
+428,RAMBo C71,17,Install RAMBo,RAMBo
+429,RAMBo C72,17,Install RAMBo,RAMBo
+430,RAMBo C73,17,Install RAMBo,RAMBo
+431,RAMBo C74,17,Install RAMBo,RAMBo
+432,RAMBo C75,17,Install RAMBo,RAMBo
+433,RAMBo D12,17,Install RAMBo,RAMBo
+434,RAMBo D13,17,Install RAMBo,RAMBo
+435,RAMBo R73,17,Install RAMBo,RAMBo
+436,RAMBo D11,17,Install RAMBo,RAMBo
+437,RAMBo R32,17,Install RAMBo,RAMBo
+438,RAMBo D14,17,Install RAMBo,RAMBo
+439,RAMBo D15,17,Install RAMBo,RAMBo
+440,RAMBo R37,17,Install RAMBo,RAMBo
+441,RAMBo D16,17,Install RAMBo,RAMBo
+442,RAMBo D17,17,Install RAMBo,RAMBo
+443,RAMBo D18,17,Install RAMBo,RAMBo
+444,RAMBo D19,17,Install RAMBo,RAMBo
+445,RAMBo R28,17,Install RAMBo,RAMBo
+446,RAMBo R39,17,Install RAMBo,RAMBo
+447,RAMBo X40 header,17,Install RAMBo,RAMBo
+448,RAMBo X40 header pins,17,Install RAMBo,RAMBo
+449,RAMBo L2,17,Install RAMBo,RAMBo
+450,RAMBo C76,17,Install RAMBo,RAMBo
+451,RAMBo C76 vent,17,Install RAMBo,RAMBo
+452,RAMBo U3,17,Install RAMBo,RAMBo
+453,RAMBo L3,17,Install RAMBo,RAMBo
+454,RAMBo C30,17,Install RAMBo,RAMBo
+455,RAMBo C35,17,Install RAMBo,RAMBo
+456,RAMBo C40,17,Install RAMBo,RAMBo
+457,RAMBo C45,17,Install RAMBo,RAMBo
+458,RAMBo R11,17,Install RAMBo,RAMBo
+459,RAMBo R13,17,Install RAMBo,RAMBo
+460,RAMBo D20,17,Install RAMBo,RAMBo
+461,RAMBo D2,17,Install RAMBo,RAMBo
+462,RAMBo D8,17,Install RAMBo,RAMBo
+463,RAMBo R3,17,Install RAMBo,RAMBo
+464,RAMBo C63,17,Install RAMBo,RAMBo
+465,RAMBo D9,17,Install RAMBo,RAMBo
+466,RAMBo D21,17,Install RAMBo,RAMBo
+467,RAMBo D22,17,Install RAMBo,RAMBo
+468,RAMBo D23,17,Install RAMBo,RAMBo
+469,RAMBo D24,17,Install RAMBo,RAMBo
+470,RAMBo D25,17,Install RAMBo,RAMBo
+471,RAMBo D26,17,Install RAMBo,RAMBo
+472,RAMBo D27,17,Install RAMBo,RAMBo
+473,RAMBo D28,17,Install RAMBo,RAMBo
+474,RAMBo D29,17,Install RAMBo,RAMBo
+475,RAMBo D30,17,Install RAMBo,RAMBo
+476,RAMBo D31,17,Install RAMBo,RAMBo
+477,RAMBo D32,17,Install RAMBo,RAMBo
+478,RAMBo D33,17,Install RAMBo,RAMBo
+479,RAMBo D34,17,Install RAMBo,RAMBo
+480,RAMBo D35,17,Install RAMBo,RAMBo
+481,RAMBo D36,17,Install RAMBo,RAMBo
+482,RAMBo D37,17,Install RAMBo,RAMBo
+483,RAMBo D38,17,Install RAMBo,RAMBo
+484,RAMBo D39,17,Install RAMBo,RAMBo
+485,RAMBo D40,17,Install RAMBo,RAMBo
+486,RAMBo C5,17,Install RAMBo,RAMBo
+487,RAMBo C19,17,Install RAMBo,RAMBo
+488,RAMBo C20,17,Install RAMBo,RAMBo
+489,RAMBo C21,17,Install RAMBo,RAMBo
+490,RAMBo CF1,17,Install RAMBo,RAMBo
+491,RAMBo CF2,17,Install RAMBo,RAMBo
+492,RAMBo CF3,17,Install RAMBo,RAMBo
+493,RAMBo CF4,17,Install RAMBo,RAMBo
+494,RAMBo CF5,17,Install RAMBo,RAMBo
+495,RAMBo CF6,17,Install RAMBo,RAMBo
+496,RAMBo CF7,17,Install RAMBo,RAMBo
+497,RAMBo CF8,17,Install RAMBo,RAMBo
+498,RAMBo CF9,17,Install RAMBo,RAMBo
+499,RAMBo CF10,17,Install RAMBo,RAMBo
+500,RAMBo CF11,17,Install RAMBo,RAMBo
+501,RAMBo CF12,17,Install RAMBo,RAMBo
+502,RAMBo CF13,17,Install RAMBo,RAMBo
+503,RAMBo CF14,17,Install RAMBo,RAMBo
+504,RAMBo CF15,17,Install RAMBo,RAMBo
+505,RAMBo CF16,17,Install RAMBo,RAMBo
+506,RAMBo CF17,17,Install RAMBo,RAMBo
+507,RAMBo CF18,17,Install RAMBo,RAMBo
+508,RAMBo CF19,17,Install RAMBo,RAMBo
+509,RAMBo CF20,17,Install RAMBo,RAMBo
+510,RAMBo L1,17,Install RAMBo,RAMBo
+511,RAMBo L4,17,Install RAMBo,RAMBo
+512,Z driver heat sink,18,Cool the Z driver,Heat sink
+513,RAMBo solder lands,17,Install RAMBo,RAMBo
+514,RAMBo legend,17,Install RAMBo,RAMBo
+515,RAMBo print X8,17,Install RAMBo,RAMBo
+516,RAMBo print X4,17,Install RAMBo,RAMBo
+517,RAMBo print X14,17,Install RAMBo,RAMBo
+518,RAMBo print X15,17,Install RAMBo,RAMBo
+519,RAMBo print X6,17,Install RAMBo,RAMBo
+520,RAMBo print X7,17,Install RAMBo,RAMBo
+521,RAMBo print X11,17,Install RAMBo,RAMBo
+522,RAMBo print X33,17,Install RAMBo,RAMBo
+523,RAMBo print X12,17,Install RAMBo,RAMBo
+524,RAMBo print X13,17,Install RAMBo,RAMBo
+525,RSP-500-24 enclosure,12,Identify the supply,Power unit
+526,Supply circuit board,12,Identify the supply,Power unit
+527,Supply fan,12,Identify the supply,Power unit
+528,Supply fan rotor,12,Identify the supply,Power unit
+529,Supply guard,12,Identify the supply,Power unit
+530,Supply marking,12,Identify the supply,Power unit
+531,Supply contact 0,12,Identify the supply,Power unit
+532,Supply barrier 0,12,Identify the supply,Power unit
+533,Terminal clamp 0,12,Identify the supply,Power unit
+534,Supply contact 1,12,Identify the supply,Power unit
+535,Supply barrier 1,12,Identify the supply,Power unit
+536,Terminal clamp 1,12,Identify the supply,Power unit
+537,Supply contact 2,12,Identify the supply,Power unit
+538,Supply barrier 2,12,Identify the supply,Power unit
+539,Terminal clamp 2,12,Identify the supply,Power unit
+540,Supply contact 3,12,Identify the supply,Power unit
+541,Supply barrier 3,12,Identify the supply,Power unit
+542,Terminal clamp 3,12,Identify the supply,Power unit
+543,Supply contact 4,12,Identify the supply,Power unit
+544,Supply barrier 4,12,Identify the supply,Power unit
+545,Terminal clamp 4,12,Identify the supply,Power unit
+546,Supply contact 5,12,Identify the supply,Power unit
+547,Supply barrier 5,12,Identify the supply,Power unit
+548,Terminal clamp 5,12,Identify the supply,Power unit
+549,Supply contact 6,12,Identify the supply,Power unit
+550,Supply barrier 6,12,Identify the supply,Power unit
+551,Terminal clamp 6,12,Identify the supply,Power unit
+552,Supply contact 7,12,Identify the supply,Power unit
+553,Supply barrier 7,12,Identify the supply,Power unit
+554,Terminal clamp 7,12,Identify the supply,Power unit
+555,Supply contact 8,12,Identify the supply,Power unit
+556,Supply barrier 8,12,Identify the supply,Power unit
+557,Terminal clamp 8,12,Identify the supply,Power unit
+558,Terminal shield,12,Identify the supply,Power unit
+559,0088 case connector,24,Y and Z drives,Y/Z loom
+560,0088 case connector pins,24,Y and Z drives,Y/Z loom
+561,0088 external mate,40,Lift connection,Lift plug
+562,0088 external mate pins,40,Lift connection,Lift plug
+563,EL-HR0091 lead 1,40,Lift connection,Lift plug
+564,EL-HR0091 lead 2,40,Lift connection,Lift plug
+565,EL-HR0091 lead 3,40,Lift connection,Lift plug
+566,EL-HR0091 lead 4,40,Lift connection,Lift plug
+567,EL-HR0091 lead 5,40,Lift connection,Lift plug
+568,EL-HR0091 lead 6,40,Lift connection,Lift plug
+569,EL-HR0091 lead 7,40,Lift connection,Lift plug
+570,EL-HR0091 lead 8,40,Lift connection,Lift plug
+571,EL-HR0091 lead 9,40,Lift connection,Lift plug
+572,EL-HR0091 lead 10,40,Lift connection,Lift plug
+573,EL-HR0091 lead 11,40,Lift connection,Lift plug
+574,EL-HR0091 lead 12,40,Lift connection,Lift plug
+575,EL-HR0091 lead 13,40,Lift connection,Lift plug
+576,EL-HR0091 lead 14,40,Lift connection,Lift plug
+577,EL-HR0091 lead 15,40,Lift connection,Lift plug
+578,0084 case connector,25,X drive and limits,X loom
+579,0084 case connector pins,25,X drive and limits,X loom
+580,0084 external mate,41,X connection,X plug
+581,0084 external mate pins,41,X connection,X plug
+582,EL-HR0075 lead 16,41,X connection,X plug
+583,EL-HR0075 lead 17,41,X connection,X plug
+584,EL-HR0075 lead 18,41,X connection,X plug
+585,EL-HR0075 lead 19,41,X connection,X plug
+586,EL-HR0075 lead 20,41,X connection,X plug
+587,EL-HR0075 lead 21,41,X connection,X plug
+588,EL-HR0075 lead 22,41,X connection,X plug
+589,EL-HR0075 lead 23,41,X connection,X plug
+590,EL-HR0075 lead 24,41,X connection,X plug
+591,0081 case connector,26,Bed signals,Bed loom
+592,0081 case connector pins,26,Bed signals,Bed loom
+593,0081 external mate,42,Bed connection,Bed plug
+594,0081 external mate pins,42,Bed connection,Bed plug
+595,EL-HR0089 lead 25,42,Bed connection,Bed plug
+596,EL-HR0089 lead 26,42,Bed connection,Bed plug
+597,EL-HR0089 lead 27,42,Bed connection,Bed plug
+598,EL-HR0089 lead 28,42,Bed connection,Bed plug
+599,EL-HR0089 lead 29,42,Bed connection,Bed plug
+600,EL-HR0089 lead 30,42,Bed connection,Bed plug
+601,EL-HR0089 lead 31,42,Bed connection,Bed plug
+602,EL-HR0089 lead 32,42,Bed connection,Bed plug
+603,EL-HR0089 lead 33,42,Bed connection,Bed plug
+604,EL-HR0089 lead 34,42,Bed connection,Bed plug
+605,0087 case connector,29,Tool harness,Tool loom
+606,0087 case connector pins,29,Tool harness,Tool loom
+607,0087 external mate,43,Head connection,Head plug
+608,0087 external mate pins,43,Head connection,Head plug
+609,EL-HR0092 lead 35,43,Head connection,Head plug
+610,EL-HR0092 lead 36,43,Head connection,Head plug
+611,EL-HR0092 lead 37,43,Head connection,Head plug
+612,EL-HR0092 lead 38,43,Head connection,Head plug
+613,EL-HR0092 lead 39,43,Head connection,Head plug
+614,EL-HR0092 lead 40,43,Head connection,Head plug
+615,EL-HR0092 lead 41,43,Head connection,Head plug
+616,EL-HR0092 lead 42,43,Head connection,Head plug
+617,EL-HR0092 lead 43,43,Head connection,Head plug
+618,EL-HR0092 lead 44,43,Head connection,Head plug
+619,EL-HR0092 lead 45,43,Head connection,Head plug
+620,EL-HR0092 lead 46,43,Head connection,Head plug
+621,EL-HR0092 lead 47,43,Head connection,Head plug
+622,EL-HR0092 lead 48,43,Head connection,Head plug
+623,EL-HR0092 lead 49,43,Head connection,Head plug
+624,EL-HR0092 lead 50,43,Head connection,Head plug
+625,0082 case connector,33,Bed power,Heat lead
+626,0082 case connector pins,33,Bed power,Heat lead
+627,0082 external mate,44,Heat connection,Heat plug
+628,0082 external mate pins,44,Heat connection,Heat plug
+629,EL-HR0083 lead 51,44,Heat connection,Heat plug
+630,EL-HR0083 lead 52,44,Heat connection,Heat plug
+631,Auxiliary flange,27,Second tool socket,Aux loom
+632,Dual head connector,27,Second tool socket,Aux loom
+633,Dual head connector pins,27,Second tool socket,Aux loom
+634,Dual head cap,28,Seal the spare port,Port cap
+635,Cap knurl,28,Seal the spare port,Port cap
+636,EL-HR0088 lead 53,24,Y and Z drives,Y/Z loom
+637,EL-HR0088 lead 54,24,Y and Z drives,Y/Z loom
+638,EL-HR0088 lead 55,24,Y and Z drives,Y/Z loom
+639,EL-HR0088 lead 56,24,Y and Z drives,Y/Z loom
+640,EL-HR0088 lead 57,24,Y and Z drives,Y/Z loom
+641,EL-HR0088 lead 58,24,Y and Z drives,Y/Z loom
+642,EL-HR0088 lead 59,24,Y and Z drives,Y/Z loom
+643,EL-HR0088 lead 60,24,Y and Z drives,Y/Z loom
+644,EL-HR0088 lead 61,24,Y and Z drives,Y/Z loom
+645,EL-HR0088 lead 62,24,Y and Z drives,Y/Z loom
+646,EL-HR0088 lead 63,24,Y and Z drives,Y/Z loom
+647,EL-HR0088 lead 64,24,Y and Z drives,Y/Z loom
+648,EL-HR0084 lead 65,25,X drive and limits,X loom
+649,EL-HR0084 lead 66,25,X drive and limits,X loom
+650,EL-HR0084 lead 67,25,X drive and limits,X loom
+651,EL-HR0084 lead 68,25,X drive and limits,X loom
+652,EL-HR0084 lead 69,25,X drive and limits,X loom
+653,EL-HR0084 lead 70,25,X drive and limits,X loom
+654,EL-HR0084 lead 71,25,X drive and limits,X loom
+655,EL-HR0084 lead 72,25,X drive and limits,X loom
+656,EL-HR0081 lead 73,26,Bed signals,Bed loom
+657,EL-HR0081 lead 74,26,Bed signals,Bed loom
+658,EL-HR0081 lead 75,26,Bed signals,Bed loom
+659,EL-HR0081 lead 76,26,Bed signals,Bed loom
+660,EL-HR0081 lead 77,26,Bed signals,Bed loom
+661,EL-HR0081 lead 78,26,Bed signals,Bed loom
+662,EL-HR0081 lead 79,26,Bed signals,Bed loom
+663,EL-HR0081 lead 80,26,Bed signals,Bed loom
+664,EL-HR0081 lead 81,26,Bed signals,Bed loom
+665,EL-HR0087 lead 82,29,Tool harness,Tool loom
+666,EL-HR0087 lead 83,29,Tool harness,Tool loom
+667,EL-HR0087 lead 84,29,Tool harness,Tool loom
+668,EL-HR0087 lead 85,29,Tool harness,Tool loom
+669,EL-HR0087 lead 86,29,Tool harness,Tool loom
+670,EL-HR0087 lead 87,29,Tool harness,Tool loom
+671,EL-HR0087 lead 88,29,Tool harness,Tool loom
+672,EL-HR0087 lead 89,29,Tool harness,Tool loom
+673,EL-HR0087 lead 90,29,Tool harness,Tool loom
+674,EL-HR0087 lead 91,29,Tool harness,Tool loom
+675,EL-HR0087 lead 92,29,Tool harness,Tool loom
+676,EL-HR0087 lead 93,29,Tool harness,Tool loom
+677,EL-HR0087 lead 94,29,Tool harness,Tool loom
+678,EL-HR0087 lead 95,29,Tool harness,Tool loom
+679,EL-HR0087 lead 96,29,Tool harness,Tool loom
+680,EL-HR0101 lead 97,27,Second tool socket,Aux loom
+681,EL-HR0101 lead 98,27,Second tool socket,Aux loom
+682,EL-HR0101 lead 99,27,Second tool socket,Aux loom
+683,EL-HR0101 lead 100,27,Second tool socket,Aux loom
+684,EL-HR0101 lead 101,27,Second tool socket,Aux loom
+685,EL-HR0101 lead 102,27,Second tool socket,Aux loom
+686,EL-HR0101 lead 103,27,Second tool socket,Aux loom
+687,EL-HR0101 lead 104,27,Second tool socket,Aux loom
+688,EL-HR0101 lead 105,27,Second tool socket,Aux loom
+689,EL-HR0101 lead 106,27,Second tool socket,Aux loom
+690,EL-HR0101 lead 107,27,Second tool socket,Aux loom
+691,EL-HR0101 lead 108,27,Second tool socket,Aux loom
+692,EL-HR0082 lead 109,33,Bed power,Heat lead
+693,EL-HR0082 lead 110,33,Bed power,Heat lead
+694,Bond eye 0,38,Upper ground stud,Ring lug
+695,EL-HR0088 lead 111,24,Y and Z drives,Y/Z loom
+696,Bond eye 1,38,Upper ground stud,Ring lug
+697,EL-HR0088 lead 112,24,Y and Z drives,Y/Z loom
+698,Bond eye 2,38,Upper ground stud,Ring lug
+699,EL-HR0088 lead 113,24,Y and Z drives,Y/Z loom
+700,Bond eye 3,38,Upper ground stud,Ring lug
+701,EL-HR0084 lead 114,25,X drive and limits,X loom
+702,Bond eye 4,38,Upper ground stud,Ring lug
+703,EL-HR0081 lead 115,26,Bed signals,Bed loom
+704,Bond eye 5,38,Upper ground stud,Ring lug
+705,EL-HR0087 lead 116,29,Tool harness,Tool loom
+706,Bond eye 6,38,Upper ground stud,Ring lug
+707,EL-HR0101 lead 117,27,Second tool socket,Aux loom
+708,Display EXP1,30,Display ribbon 1,Ribbon
+709,Display EXP1 pins,30,Display ribbon 1,Ribbon
+710,EL-HR0097 lead 118,30,Display ribbon 1,Ribbon
+711,EL-HR0097 lead 119,30,Display ribbon 1,Ribbon
+712,EL-HR0097 lead 120,30,Display ribbon 1,Ribbon
+713,EL-HR0097 lead 121,30,Display ribbon 1,Ribbon
+714,EL-HR0097 lead 122,30,Display ribbon 1,Ribbon
+715,EL-HR0097 lead 123,30,Display ribbon 1,Ribbon
+716,EL-HR0097 lead 124,30,Display ribbon 1,Ribbon
+717,EL-HR0097 lead 125,30,Display ribbon 1,Ribbon
+718,LCD ferrite 0,30,Display ribbon 1,Ribbon
+719,Display EXP2,31,Display ribbon 2,Ribbon
+720,Display EXP2 pins,31,Display ribbon 2,Ribbon
+721,EL-HR0097 lead 126,31,Display ribbon 2,Ribbon
+722,EL-HR0097 lead 127,31,Display ribbon 2,Ribbon
+723,EL-HR0097 lead 128,31,Display ribbon 2,Ribbon
+724,EL-HR0097 lead 129,31,Display ribbon 2,Ribbon
+725,EL-HR0097 lead 130,31,Display ribbon 2,Ribbon
+726,EL-HR0097 lead 131,31,Display ribbon 2,Ribbon
+727,EL-HR0097 lead 132,31,Display ribbon 2,Ribbon
+728,EL-HR0097 lead 133,31,Display ribbon 2,Ribbon
+729,LCD ferrite 1,31,Display ribbon 2,Ribbon
+730,EL-FA0036 lead 134,32,Fan connection,Fan lead
+731,EL-FA0036 lead 135,32,Fan connection,Fan lead
+732,EL-HR0074 lead 136,35,DC power bundle,DC loom
+733,EL-HR0074 lead 137,35,DC power bundle,DC loom
+734,EL-HR0074 lead 138,35,DC power bundle,DC loom
+735,EL-HR0074 lead 139,35,DC power bundle,DC loom
+736,EL-HR0074 lead 140,35,DC power bundle,DC loom
+737,EL-HR0074 lead 141,35,DC power bundle,DC loom
+738,LCD spacer -34.3 419.35,20,Space the display,Spacer
+739,LCD spacer -122.3 419.35,20,Space the display,Spacer
+740,LCD spacer -34.3 354.35,20,Space the display,Spacer
+741,LCD spacer -122.3 354.35,20,Space the display,Spacer
+742,Power tie 0,14,Set the cable ties,Cable tie
+743,Power tie 1,14,Set the cable ties,Cable tie
+744,Power tie 2,14,Set the cable ties,Cable tie
+745,Power inlet,23,Fit the power inlet,Inlet
+746,IEC blades,23,Fit the power inlet,Inlet
+747,Faston 0 0,37,Inlet leads,AC loom
+748,Faston 0 1,37,Inlet leads,AC loom
+749,EL-HR0080 lead 142,37,Inlet leads,AC loom
+750,EL-HR0076 lead 143,36,Switch leads,AC pair
+751,Faston 1 0,37,Inlet leads,AC loom
+752,Faston 1 1,37,Inlet leads,AC loom
+753,EL-HR0080 lead 144,37,Inlet leads,AC loom
+754,EL-HR0077 lead 145,36,Switch leads,AC pair
+755,Line ferrite,37,Inlet leads,AC loom
+756,Earth eye 0,34,Lower ground stud,Bond pair
+757,EL-HR0078 lead 146,34,Lower ground stud,Bond pair
+758,Earth eye 1,34,Lower ground stud,Bond pair
+759,EL-HR0079 lead 147,34,Lower ground stud,Bond pair
+760,Tool Molex 16,59,Tool connector,Socket
+761,Tool Molex 16 pins,59,Tool connector,Socket
+762,Tool mating plug,132,Tool connection,Head loom
+763,Tool mating plug pins,132,Tool connection,Head loom
+764,EL-HR0092 lead 148,132,Tool connection,Head loom
+765,EL-HR0092 lead 149,132,Tool connection,Head loom
+766,EL-HR0092 lead 150,132,Tool connection,Head loom
+767,EL-HR0092 lead 151,132,Tool connection,Head loom
+768,EL-HR0092 lead 152,132,Tool connection,Head loom
+769,EL-HR0092 lead 153,132,Tool connection,Head loom
+770,EL-HR0092 lead 154,132,Tool connection,Head loom
+771,EL-HR0092 lead 155,132,Tool connection,Head loom
+772,EL-HR0092 lead 156,132,Tool connection,Head loom
+773,EL-HR0092 lead 157,132,Tool connection,Head loom
+774,EL-HR0092 lead 158,132,Tool connection,Head loom
+775,EL-HR0092 lead 159,132,Tool connection,Head loom
+776,EL-HR0092 lead 160,132,Tool connection,Head loom
+777,EL-HR0092 lead 161,132,Tool connection,Head loom
+778,EL-HR0092 lead 162,132,Tool connection,Head loom
+779,Pin one mark,59,Tool connector,Socket
+780,Heater cartridge,56,Hot end,Hot end
+781,Hot end thermistor,56,Hot end,Hot end
+782,Hot end ground ring,61,Hot end bond,Ring lug
+783,Ground star washer,61,Hot end bond,Star ring
+784,Panduit spiral,67,Wrap the branch,Wrap
+785,Panduit tie,67,Wrap the branch,Tie
+786,Tool pin 1 lead 163,66,Tool leads,Head loom
+787,Tool pin 2 lead 164,66,Tool leads,Head loom
+788,Tool pin 3 lead 165,66,Tool leads,Head loom
+789,Tool pin 4 lead 166,66,Tool leads,Head loom
+790,Tool pin 5 lead 167,66,Tool leads,Head loom
+791,Tool pin 6 lead 168,66,Tool leads,Head loom
+792,Tool pin 7 lead 169,66,Tool leads,Head loom
+793,EL-HR0095 lead 170,65,Retain the fan pair,Fan pair
+794,Tool pin 8 lead 171,66,Tool leads,Head loom
+795,EL-HR0095 lead 172,65,Retain the fan pair,Fan pair
+796,Tool pin 9 lead 173,66,Tool leads,Head loom
+797,Tool pin 10 lead 174,66,Tool leads,Head loom
+798,Tool pin 11 lead 175,66,Tool leads,Head loom
+799,Tool pin 12 lead 176,66,Tool leads,Head loom
+800,Tool pin 14 lead 177,66,Tool leads,Head loom
+801,Tool pin 15 lead 178,66,Tool leads,Head loom
+802,Tool pin 16 lead 179,66,Tool leads,Head loom
+803,X motor connector,128,Moving X loom,X loom
+804,X motor connector pins,128,Moving X loom,X loom
+805,EL-HR0075 lead 180,128,Moving X loom,X loom
+806,EL-HR0075 lead 181,128,Moving X loom,X loom
+807,EL-HR0075 lead 182,128,Moving X loom,X loom
+808,EL-HR0075 lead 183,128,Moving X loom,X loom
+809,Z max connector,128,Moving X loom,X loom
+810,Z max connector pins,128,Moving X loom,X loom
+811,EL-HR0075 lead 184,128,Moving X loom,X loom
+812,EL-HR0075 lead 185,128,Moving X loom,X loom
+813,X min connector,128,Moving X loom,X loom
+814,X min connector pins,128,Moving X loom,X loom
+815,EL-HR0075 lead 186,128,Moving X loom,X loom
+816,EL-HR0075 lead 187,128,Moving X loom,X loom
+817,Z min connector,89,Bed switch leads,Bed loom
+818,Z min connector pins,89,Bed switch leads,Bed loom
+819,EL-HR0089 lead 188,89,Bed switch leads,Bed loom
+820,EL-HR0089 lead 189,89,Bed switch leads,Bed loom
+821,Y min connector,89,Bed switch leads,Bed loom
+822,Y min connector pins,89,Bed switch leads,Bed loom
+823,EL-HR0089 lead 190,89,Bed switch leads,Bed loom
+824,EL-HR0089 lead 191,89,Bed switch leads,Bed loom
+825,Y max connector,89,Bed switch leads,Bed loom
+826,Y max connector pins,89,Bed switch leads,Bed loom
+827,EL-HR0089 lead 192,89,Bed switch leads,Bed loom
+828,EL-HR0089 lead 193,89,Bed switch leads,Bed loom
+829,Bed sensor connector,129,Moving bed loom,Bed loom
+830,Bed sensor connector pins,129,Moving bed loom,Bed loom
+831,EL-HR0089 lead 194,129,Moving bed loom,Bed loom
+832,EL-HR0089 lead 195,129,Moving bed loom,Bed loom
+833,Bed heat connector,129,Moving bed loom,Bed loom
+834,Bed heat connector pins,129,Moving bed loom,Bed loom
+835,EL-HR0089 lead 196,129,Moving bed loom,Bed loom
+836,EL-HR0089 lead 197,129,Moving bed loom,Bed loom
+837,Left Z connector,125,Left Z motor lead,Motor lead
+838,Left Z connector pins,125,Left Z motor lead,Motor lead
+839,EL-HR0091 lead 198,125,Left Z motor lead,Motor lead
+840,EL-HR0091 lead 199,125,Left Z motor lead,Motor lead
+841,EL-HR0091 lead 200,125,Left Z motor lead,Motor lead
+842,EL-HR0091 lead 201,125,Left Z motor lead,Motor lead
+843,Right Z connector,126,Right Z motor lead,Motor lead
+844,Right Z connector pins,126,Right Z motor lead,Motor lead
+845,EL-HR0091 lead 202,126,Right Z motor lead,Motor lead
+846,EL-HR0091 lead 203,126,Right Z motor lead,Motor lead
+847,EL-HR0091 lead 204,126,Right Z motor lead,Motor lead
+848,EL-HR0091 lead 205,126,Right Z motor lead,Motor lead
+849,Y motor connector,127,Y motor lead,Motor lead
+850,Y motor connector pins,127,Y motor lead,Motor lead
+851,EL-HR0091 lead 206,127,Y motor lead,Motor lead
+852,EL-HR0091 lead 207,127,Y motor lead,Motor lead
+853,EL-HR0091 lead 208,127,Y motor lead,Motor lead
+854,EL-HR0091 lead 209,127,Y motor lead,Motor lead
+855,EL-HR0089 lead 210,90,Corner returns,Bond loom
+856,Probe bond ring,90,Corner returns,Bond loom
+857,Corner eye 103 -249.89,90,Corner returns,Bond loom
+858,EL-HR0083 lead 211,90,Corner returns,Bond loom
+859,Corner eye 103 58.11,90,Corner returns,Bond loom
+860,EL-HR0083 lead 212,90,Corner returns,Bond loom
+861,Corner eye 411 -249.89,90,Corner returns,Bond loom
+862,EL-HR0083 lead 213,90,Corner returns,Bond loom
+863,Corner eye 411 58.11,90,Corner returns,Bond loom
+864,EL-HR0083 lead 214,90,Corner returns,Bond loom
+865,Reel flange -1,139,Optional reel,Reel
+866,Reel flange 1,139,Optional reel,Reel
+867,Reel core,139,Optional reel,Reel
+868,Reel winding,139,Optional reel,Reel
+869,Reel filament,139,Optional reel,Reel
+870,Reel leader,139,Optional reel,Reel
+871,Harness tie 0,130,Upper harness,Tie
+872,Harness tie 1,130,Upper harness,Tie
+873,Harness tie 2,130,Upper harness,Tie
+874,Harness tie 3,130,Upper harness,Tie
+875,Harness tie 4,130,Upper harness,Tie
+876,Harness tie 5,130,Upper harness,Tie
+877,Harness tie 6,130,Upper harness,Tie
+878,Rubber foot -18 -75,118,Frame pads,Pad
+879,Rubber foot -18 75,118,Frame pads,Pad
+880,Rubber foot 512 75,118,Frame pads,Pad
+881,Rubber foot 512 -75,118,Frame pads,Pad
+882,Rubber foot -51 52,48,Case feet,Pad
+883,Rubber foot -107 52,48,Case feet,Pad
+884,Rubber foot -81 -56,48,Case feet,Pad
+885,W5 06 1,73,Square the front frame,M5 washer
+886,B5x10 06 2,73,Square the front frame,M5×10 button screw
+887,T5 06 3,72,Capture the slot nuts,M5 slot nut
+888,W5 06 4,73,Square the front frame,M5 washer
+889,B5x10 06 5,73,Square the front frame,M5×10 button screw
+890,T5 06 6,72,Capture the slot nuts,M5 slot nut
+891,W5 06 7,73,Square the front frame,M5 washer
+892,B5x10 06 8,73,Square the front frame,M5×10 button screw
+893,T5 06 9,72,Capture the slot nuts,M5 slot nut
+894,W5 06 10,73,Square the front frame,M5 washer
+895,B5x10 06 11,73,Square the front frame,M5×10 button screw
+896,T5 06 12,72,Capture the slot nuts,M5 slot nut
+897,W5 06 13,73,Square the front frame,M5 washer
+898,B5x10 06 14,73,Square the front frame,M5×10 button screw
+899,T5 06 15,72,Capture the slot nuts,M5 slot nut
+900,W5 06 16,73,Square the front frame,M5 washer
+901,B5x10 06 17,73,Square the front frame,M5×10 button screw
+902,T5 06 18,72,Capture the slot nuts,M5 slot nut
+903,W5 06 19,73,Square the front frame,M5 washer
+904,B5x10 06 20,73,Square the front frame,M5×10 button screw
+905,T5 06 21,72,Capture the slot nuts,M5 slot nut
+906,W5 06 22,73,Square the front frame,M5 washer
+907,B5x10 06 23,73,Square the front frame,M5×10 button screw
+908,T5 06 24,72,Capture the slot nuts,M5 slot nut
+909,W5 06 25,73,Square the front frame,M5 washer
+910,B5x10 06 26,73,Square the front frame,M5×10 button screw
+911,T5 06 27,72,Capture the slot nuts,M5 slot nut
+912,W5 06 28,73,Square the front frame,M5 washer
+913,B5x10 06 29,73,Square the front frame,M5×10 button screw
+914,T5 06 30,72,Capture the slot nuts,M5 slot nut
+915,W5 06 31,73,Square the front frame,M5 washer
+916,B5x10 06 32,73,Square the front frame,M5×10 button screw
+917,T5 06 33,72,Capture the slot nuts,M5 slot nut
+918,W5 06 34,73,Square the front frame,M5 washer
+919,B5x10 06 35,73,Square the front frame,M5×10 button screw
+920,T5 06 36,72,Capture the slot nuts,M5 slot nut
+921,W5 06 37,73,Square the front frame,M5 washer
+922,B5x10 06 38,73,Square the front frame,M5×10 button screw
+923,T5 06 39,72,Capture the slot nuts,M5 slot nut
+924,W5 06 40,73,Square the front frame,M5 washer
+925,B5x10 06 41,73,Square the front frame,M5×10 button screw
+926,T5 06 42,72,Capture the slot nuts,M5 slot nut
+927,W5 06 43,73,Square the front frame,M5 washer
+928,B5x10 06 44,73,Square the front frame,M5×10 button screw
+929,T5 06 45,72,Capture the slot nuts,M5 slot nut
+930,W5 06 46,73,Square the front frame,M5 washer
+931,B5x10 06 47,73,Square the front frame,M5×10 button screw
+932,T5 06 48,72,Capture the slot nuts,M5 slot nut
+933,W5 06 49,70,Square the rear frame,M5 washer
+934,B5x10 06 50,70,Square the rear frame,M5×10 button screw
+935,T5 06 51,69,Capture the slot nuts,M5 slot nut
+936,W5 06 52,70,Square the rear frame,M5 washer
+937,B5x10 06 53,70,Square the rear frame,M5×10 button screw
+938,T5 06 54,69,Capture the slot nuts,M5 slot nut
+939,W5 06 55,70,Square the rear frame,M5 washer
+940,B5x10 06 56,70,Square the rear frame,M5×10 button screw
+941,T5 06 57,69,Capture the slot nuts,M5 slot nut
+942,W5 06 58,70,Square the rear frame,M5 washer
+943,B5x10 06 59,70,Square the rear frame,M5×10 button screw
+944,T5 06 60,69,Capture the slot nuts,M5 slot nut
+945,W5 06 61,70,Square the rear frame,M5 washer
+946,B5x10 06 62,70,Square the rear frame,M5×10 button screw
+947,T5 06 63,69,Capture the slot nuts,M5 slot nut
+948,W5 06 64,70,Square the rear frame,M5 washer
+949,B5x10 06 65,70,Square the rear frame,M5×10 button screw
+950,T5 06 66,69,Capture the slot nuts,M5 slot nut
+951,W5 06 67,70,Square the rear frame,M5 washer
+952,B5x10 06 68,70,Square the rear frame,M5×10 button screw
+953,T5 06 69,69,Capture the slot nuts,M5 slot nut
+954,W5 06 70,70,Square the rear frame,M5 washer
+955,B5x10 06 71,70,Square the rear frame,M5×10 button screw
+956,T5 06 72,69,Capture the slot nuts,M5 slot nut
+957,W5 06 73,70,Square the rear frame,M5 washer
+958,B5x10 06 74,70,Square the rear frame,M5×10 button screw
+959,T5 06 75,69,Capture the slot nuts,M5 slot nut
+960,W5 06 76,70,Square the rear frame,M5 washer
+961,B5x10 06 77,70,Square the rear frame,M5×10 button screw
+962,T5 06 78,69,Capture the slot nuts,M5 slot nut
+963,W5 06 79,70,Square the rear frame,M5 washer
+964,B5x10 06 80,70,Square the rear frame,M5×10 button screw
+965,T5 06 81,69,Capture the slot nuts,M5 slot nut
+966,W5 06 82,70,Square the rear frame,M5 washer
+967,B5x10 06 83,70,Square the rear frame,M5×10 button screw
+968,T5 06 84,69,Capture the slot nuts,M5 slot nut
+969,W5 06 85,70,Square the rear frame,M5 washer
+970,B5x10 06 86,70,Square the rear frame,M5×10 button screw
+971,T5 06 87,69,Capture the slot nuts,M5 slot nut
+972,W5 06 88,70,Square the rear frame,M5 washer
+973,B5x10 06 89,70,Square the rear frame,M5×10 button screw
+974,T5 06 90,69,Capture the slot nuts,M5 slot nut
+975,W5 06 91,70,Square the rear frame,M5 washer
+976,B5x10 06 92,70,Square the rear frame,M5×10 button screw
+977,T5 06 93,69,Capture the slot nuts,M5 slot nut
+978,W5 06 94,70,Square the rear frame,M5 washer
+979,B5x10 06 95,70,Square the rear frame,M5×10 button screw
+980,T5 06 96,69,Capture the slot nuts,M5 slot nut
+981,B3x8 03.06 97,17,Install RAMBo,M3×8 button screw
+982,B3x8 03.06 98,17,Install RAMBo,M3×8 button screw
+983,B3x8 03.06 99,17,Install RAMBo,M3×8 button screw
+984,B3x8 03.06 100,17,Install RAMBo,M3×8 button screw
+985,W2.5 03.09 101,21,Fasten the display,M2.5 washer
+986,S2.5x12 03.09 102,21,Fasten the display,M2.5×12 socket screw
+987,W2.5 03.09 103,21,Fasten the display,M2.5 washer
+988,S2.5x12 03.09 104,21,Fasten the display,M2.5×12 socket screw
+989,W2.5 03.09 105,21,Fasten the display,M2.5 washer
+990,S2.5x12 03.09 106,21,Fasten the display,M2.5×12 socket screw
+991,W2.5 03.09 107,21,Fasten the display,M2.5 washer
+992,S2.5x12 03.09 108,21,Fasten the display,M2.5×12 socket screw
+993,W3 03.05 109,15,Mount the case fan,M3 washer
+994,B3x20 03.05 110,15,Mount the case fan,M3×20 button screw
+995,N3 03.05 111,15,Mount the case fan,M3 nut
+996,W3 03.05 112,15,Mount the case fan,M3 washer
+997,B3x20 03.05 113,15,Mount the case fan,M3×20 button screw
+998,N3 03.05 114,15,Mount the case fan,M3 nut
+999,W3 03.05 115,15,Mount the case fan,M3 washer
+1000,B3x20 03.05 116,15,Mount the case fan,M3×20 button screw
+1001,N3 03.05 117,15,Mount the case fan,M3 nut
+1002,W3 03.05 118,15,Mount the case fan,M3 washer
+1003,B3x20 03.05 119,15,Mount the case fan,M3×20 button screw
+1004,N3 03.05 120,15,Mount the case fan,M3 nut
+1005,W3 03.37 121,46,Side cover,M3 washer
+1006,B3x8 03.37 122,46,Side cover,M3×8 button screw
+1007,W3 03.37 123,46,Side cover,M3 washer
+1008,B3x8 03.37 124,46,Side cover,M3×8 button screw
+1009,W3 03.37 125,46,Side cover,M3 washer
+1010,B3x8 03.37 126,46,Side cover,M3×8 button screw
+1011,W3 03.37 127,46,Side cover,M3 washer
+1012,B3x8 03.37 128,46,Side cover,M3×8 button screw
+1013,W3 03.37 129,46,Side cover,M3 washer
+1014,B3x8 03.37 130,46,Side cover,M3×8 button screw
+1015,W3 03.37 131,46,Side cover,M3 washer
+1016,B3x8 03.37 132,46,Side cover,M3×8 button screw
+1017,W3 03.37 133,46,Side cover,M3 washer
+1018,B3x8 03.37 134,46,Side cover,M3×8 button screw
+1019,W3 03.37 135,46,Side cover,M3 washer
+1020,B3x8 03.37 136,46,Side cover,M3×8 button screw
+1021,W3 03.37 137,46,Side cover,M3 washer
+1022,B3x8 03.37 138,46,Side cover,M3×8 button screw
+1023,W3 03.37 139,46,Side cover,M3 washer
+1024,B3x8 03.37 140,46,Side cover,M3×8 button screw
+1025,W3 03.37 141,46,Side cover,M3 washer
+1026,B3x8 03.37 142,46,Side cover,M3×8 button screw
+1027,W3 03.37 143,46,Side cover,M3 washer
+1028,B3x8 03.37 144,46,Side cover,M3×8 button screw
+1029,W3 03.37 145,46,Side cover,M3 washer
+1030,B3x8 03.37 146,46,Side cover,M3×8 button screw
+1031,W3 03.37 147,46,Side cover,M3 washer
+1032,B3x8 03.37 148,46,Side cover,M3×8 button screw
+1033,W3 03.34 149,45,Close the rear panel,M3 washer
+1034,B3x12 03.34 150,45,Close the rear panel,M3×12 button screw
+1035,W3 03.34 151,45,Close the rear panel,M3 washer
+1036,B3x12 03.34 152,45,Close the rear panel,M3×12 button screw
+1037,W3 03.34 153,45,Close the rear panel,M3 washer
+1038,B3x12 03.34 154,45,Close the rear panel,M3×12 button screw
+1039,W3 03.34 155,45,Close the rear panel,M3 washer
+1040,B3x12 03.34 156,45,Close the rear panel,M3×12 button screw
+1041,W3 03.34 157,45,Close the rear panel,M3 washer
+1042,B3x12 03.34 158,45,Close the rear panel,M3×12 button screw
+1043,W3 03.34 159,45,Close the rear panel,M3 washer
+1044,B3x12 03.34 160,45,Close the rear panel,M3×12 button screw
+1045,W5 11.01 161,121,Case brackets,M5 washer
+1046,B5x10 11.01 162,121,Case brackets,M5×10 button screw
+1047,T5 11.01 163,121,Case brackets,M5 slot nut
+1048,W5 11.01 164,121,Case brackets,M5 washer
+1049,B5x10 11.01 165,121,Case brackets,M5×10 button screw
+1050,W5 11.01 166,121,Case brackets,M5 washer
+1051,B5x10 11.01 167,121,Case brackets,M5×10 button screw
+1052,T5 11.01 168,121,Case brackets,M5 slot nut
+1053,W5 11.01 169,121,Case brackets,M5 washer
+1054,B5x10 11.01 170,121,Case brackets,M5×10 button screw
+1055,W5 11.01 171,121,Case brackets,M5 washer
+1056,B5x10 11.01 172,121,Case brackets,M5×10 button screw
+1057,T5 11.01 173,121,Case brackets,M5 slot nut
+1058,W5 11.01 174,121,Case brackets,M5 washer
+1059,B5x10 11.01 175,121,Case brackets,M5×10 button screw
+1060,W5 11.01 176,121,Case brackets,M5 washer
+1061,B5x10 11.01 177,121,Case brackets,M5×10 button screw
+1062,T5 11.01 178,121,Case brackets,M5 slot nut
+1063,W5 11.01 179,121,Case brackets,M5 washer
+1064,B5x10 11.01 180,121,Case brackets,M5×10 button screw
+1065,W5 11.01 181,123,Bed anchors,M5 washer
+1066,B5x8 11.01 182,123,Bed anchors,M5×8 button screw
+1067,T5 11.01 183,123,Bed anchors,M5 slot nut
+1068,W5 11.01 184,123,Bed anchors,M5 washer
+1069,B5x8 11.01 185,123,Bed anchors,M5×8 button screw
+1070,T5 11.01 186,123,Bed anchors,M5 slot nut
+1071,W5 11.01 187,123,Bed anchors,M5 washer
+1072,B5x8 11.01 188,123,Bed anchors,M5×8 button screw
+1073,T5 11.01 189,123,Bed anchors,M5 slot nut
+1074,W5 11.01 190,123,Bed anchors,M5 washer
+1075,B5x8 11.01 191,123,Bed anchors,M5×8 button screw
+1076,T5 11.01 192,123,Bed anchors,M5 slot nut
+1077,W5 08.02 193,82,Table mounts,M5 washer
+1078,B5x10 08.02 194,82,Table mounts,M5×10 button screw
+1079,T5 08.02 195,82,Table mounts,M5 slot nut
+1080,W5 08.02 196,82,Table mounts,M5 washer
+1081,B5x10 08.02 197,82,Table mounts,M5×10 button screw
+1082,T5 08.02 198,82,Table mounts,M5 slot nut
+1083,J5 01 199,9,Prepare the bed mounts,M5 long boss
+1084,S5x12 11.01 200,124,Center the Y base,M5×12 socket screw
+1085,Thumb grip 365.0 75.0,124,Center the Y base,Grip
+1086,W5 08.02 201,82,Table mounts,M5 washer
+1087,B5x10 08.02 202,82,Table mounts,M5×10 button screw
+1088,T5 08.02 203,82,Table mounts,M5 slot nut
+1089,W5 08.02 204,82,Table mounts,M5 washer
+1090,B5x10 08.02 205,82,Table mounts,M5×10 button screw
+1091,T5 08.02 206,82,Table mounts,M5 slot nut
+1092,J5 01 207,9,Prepare the bed mounts,M5 long boss
+1093,S5x12 11.01 208,124,Center the Y base,M5×12 socket screw
+1094,Thumb grip 365.0 -75.0,124,Center the Y base,Grip
+1095,W5 08.02 209,82,Table mounts,M5 washer
+1096,B5x10 08.02 210,82,Table mounts,M5×10 button screw
+1097,T5 08.02 211,82,Table mounts,M5 slot nut
+1098,W5 08.02 212,82,Table mounts,M5 washer
+1099,B5x10 08.02 213,82,Table mounts,M5×10 button screw
+1100,T5 08.02 214,82,Table mounts,M5 slot nut
+1101,J5 01 215,9,Prepare the bed mounts,M5 long boss
+1102,S5x12 11.01 216,124,Center the Y base,M5×12 socket screw
+1103,Thumb grip 149.0 -75.0,124,Center the Y base,Grip
+1104,W5 08.02 217,82,Table mounts,M5 washer
+1105,B5x10 08.02 218,82,Table mounts,M5×10 button screw
+1106,T5 08.02 219,82,Table mounts,M5 slot nut
+1107,W5 08.02 220,82,Table mounts,M5 washer
+1108,B5x10 08.02 221,82,Table mounts,M5×10 button screw
+1109,T5 08.02 222,82,Table mounts,M5 slot nut
+1110,J5 01 223,9,Prepare the bed mounts,M5 long boss
+1111,S5x12 11.01 224,124,Center the Y base,M5×12 socket screw
+1112,Thumb grip 149.0 75.0,124,Center the Y base,Grip
+1113,W2 05.20 225,57,X travel switch,M2 washer
+1114,S2x6 05.20 226,57,X travel switch,M2×6 socket screw
+1115,I2 01 227,4,Prepare the head,M2 insert
+1116,W2 05.20 228,57,X travel switch,M2 washer
+1117,S2x6 05.20 229,57,X travel switch,M2×6 socket screw
+1118,I2 01 230,4,Prepare the head,M2 insert
+1119,I3 01 231,3,Prepare the X slide,M3 insert
+1120,I3 01 232,3,Prepare the X slide,M3 insert
+1121,W3 10 233,95,Upper sleeves,M3 washer
+1122,B3x6 10 234,95,Upper sleeves,M3×6 button screw
+1123,I3 01 235,3,Prepare the X slide,M3 insert
+1124,W3 10 236,95,Upper sleeves,M3 washer
+1125,B3x6 10 237,95,Upper sleeves,M3×6 button screw
+1126,I3 01 238,3,Prepare the X slide,M3 insert
+1127,W3 10 239,95,Upper sleeves,M3 washer
+1128,B3x6 10 240,95,Upper sleeves,M3×6 button screw
+1129,I3 01 241,3,Prepare the X slide,M3 insert
+1130,W3 10 242,95,Upper sleeves,M3 washer
+1131,B3x6 10 243,95,Upper sleeves,M3×6 button screw
+1132,I3 01 244,3,Prepare the X slide,M3 insert
+1133,W3 10 245,94,Lower sleeve,M3 washer
+1134,B3x6 10 246,94,Lower sleeve,M3×6 button screw
+1135,I3 01 247,3,Prepare the X slide,M3 insert
+1136,W3 10 248,94,Lower sleeve,M3 washer
+1137,B3x6 10 249,94,Lower sleeve,M3×6 button screw
+1138,I3 01 250,3,Prepare the X slide,M3 insert
+1139,W3 09.05 251,117,X belt,M3 washer
+1140,B3x6 09.05 252,117,X belt,M3×6 button screw
+1141,I3 01 253,3,Prepare the X slide,M3 insert
+1142,W3 09.05 254,117,X belt,M3 washer
+1143,B3x6 09.05 255,117,X belt,M3×6 button screw
+1144,I3 01 256,3,Prepare the X slide,M3 insert
+1145,W3 10 257,96,Lower guide screws,M3 washer
+1146,B3x6 10 258,96,Lower guide screws,M3×6 button screw
+1147,I3 01 259,3,Prepare the X slide,M3 insert
+1148,W3 10 260,96,Lower guide screws,M3 washer
+1149,B3x6 10 261,96,Lower guide screws,M3×6 button screw
+1150,I3 01 262,3,Prepare the X slide,M3 insert
+1151,W3 10 263,96,Lower guide screws,M3 washer
+1152,B3x6 10 264,96,Lower guide screws,M3×6 button screw
+1153,I3 01 265,3,Prepare the X slide,M3 insert
+1154,W3 10 266,96,Lower guide screws,M3 washer
+1155,B3x6 10 267,96,Lower guide screws,M3×6 button screw
+1156,I3 01 268,3,Prepare the X slide,M3 insert
+1157,W3 10 269,94,Lower sleeve,M3 washer
+1158,B3x6 10 270,94,Lower sleeve,M3×6 button screw
+1159,I3 01 271,3,Prepare the X slide,M3 insert
+1160,W3 10 272,94,Lower sleeve,M3 washer
+1161,B3x6 10 273,94,Lower sleeve,M3×6 button screw
+1162,W3 09.05 274,119,Left Z drive,M3 washer
+1163,B3x8 09.05 275,119,Left Z drive,M3×8 button screw
+1164,W3 09.05 276,119,Left Z drive,M3 washer
+1165,B3x8 09.05 277,119,Left Z drive,M3×8 button screw
+1166,W3 09.05 278,119,Left Z drive,M3 washer
+1167,B3x8 09.05 279,119,Left Z drive,M3×8 button screw
+1168,W3 09.05 280,119,Left Z drive,M3 washer
+1169,B3x8 09.05 281,119,Left Z drive,M3×8 button screw
+1170,W5 09.03 282,116,Top bridges,M5 washer
+1171,B5x10 09.03 283,116,Top bridges,M5×10 button screw
+1172,T5 09.03 284,116,Top bridges,M5 slot nut
+1173,W5 09.03 285,116,Top bridges,M5 washer
+1174,B5x10 09.03 286,116,Top bridges,M5×10 button screw
+1175,W5 09.03 287,116,Top bridges,M5 washer
+1176,B5x10 09.03 288,116,Top bridges,M5×10 button screw
+1177,T5 09.03 289,116,Top bridges,M5 slot nut
+1178,W5 09.03 290,116,Top bridges,M5 washer
+1179,B5x10 09.03 291,116,Top bridges,M5×10 button screw
+1180,W3 09.01 292,104,Secure the X motor,M3 washer
+1181,B3x12 09.01 293,104,Secure the X motor,M3×12 button screw
+1182,W3 09.01 294,104,Secure the X motor,M3 washer
+1183,B3x12 09.01 295,104,Secure the X motor,M3×12 button screw
+1184,W3 09.01 296,104,Secure the X motor,M3 washer
+1185,B3x12 09.01 297,104,Secure the X motor,M3×12 button screw
+1186,W3 09.01 298,104,Secure the X motor,M3 washer
+1187,B3x12 09.01 299,104,Secure the X motor,M3×12 button screw
+1188,W5 09.03 300,116,Top bridges,M5 washer
+1189,B5x10 09.03 301,116,Top bridges,M5×10 button screw
+1190,T5 09.03 302,116,Top bridges,M5 slot nut
+1191,W5 09.03 303,116,Top bridges,M5 washer
+1192,B5x10 09.03 304,116,Top bridges,M5×10 button screw
+1193,W5 09.03 305,116,Top bridges,M5 washer
+1194,B5x10 09.03 306,116,Top bridges,M5×10 button screw
+1195,T5 09.03 307,116,Top bridges,M5 slot nut
+1196,W5 09.03 308,116,Top bridges,M5 washer
+1197,B5x10 09.03 309,116,Top bridges,M5×10 button screw
+1198,W3 09.05 310,120,Right Z drive,M3 washer
+1199,B3x8 09.05 311,120,Right Z drive,M3×8 button screw
+1200,W3 09.05 312,120,Right Z drive,M3 washer
+1201,B3x8 09.05 313,120,Right Z drive,M3×8 button screw
+1202,W3 09.05 314,120,Right Z drive,M3 washer
+1203,B3x8 09.05 315,120,Right Z drive,M3×8 button screw
+1204,W3 09.05 316,120,Right Z drive,M3 washer
+1205,B3x8 09.05 317,120,Right Z drive,M3×8 button screw
+1206,I3 01 318,8,Prepare the rail ends,M3 insert
+1207,W3 08.04 319,92,Y corner screws,M3 washer
+1208,B3x8 08.04 320,92,Y corner screws,M3×8 button screw
+1209,I3 01 321,8,Prepare the rail ends,M3 insert
+1210,G3x6 08.02 322,84,Slide on the bed,M3×6 set screw
+1211,W5 08.01 323,81,Y rails,M5 washer
+1212,B5x10 08.01 324,81,Y rails,M5×10 button screw
+1213,T5 08.01 325,81,Y rails,M5 slot nut
+1214,W5 08.01 326,81,Y rails,M5 washer
+1215,B5x10 08.01 327,81,Y rails,M5×10 button screw
+1216,T5 08.01 328,81,Y rails,M5 slot nut
+1217,I3 01 329,8,Prepare the rail ends,M3 insert
+1218,W3 08.04 330,92,Y corner screws,M3 washer
+1219,B3x8 08.04 331,92,Y corner screws,M3×8 button screw
+1220,I3 01 332,8,Prepare the rail ends,M3 insert
+1221,G3x6 08.02 333,84,Slide on the bed,M3×6 set screw
+1222,W5 08.01 334,81,Y rails,M5 washer
+1223,B5x10 08.01 335,81,Y rails,M5×10 button screw
+1224,T5 08.01 336,81,Y rails,M5 slot nut
+1225,W5 08.01 337,81,Y rails,M5 washer
+1226,B5x10 08.01 338,81,Y rails,M5×10 button screw
+1227,T5 08.01 339,81,Y rails,M5 slot nut
+1228,I3 01 340,8,Prepare the rail ends,M3 insert
+1229,W3 08.04 341,92,Y corner screws,M3 washer
+1230,B3x8 08.04 342,92,Y corner screws,M3×8 button screw
+1231,I3 01 343,8,Prepare the rail ends,M3 insert
+1232,G3x6 08.02 344,84,Slide on the bed,M3×6 set screw
+1233,W5 08.01 345,81,Y rails,M5 washer
+1234,B5x10 08.01 346,81,Y rails,M5×10 button screw
+1235,T5 08.01 347,81,Y rails,M5 slot nut
+1236,W5 08.01 348,81,Y rails,M5 washer
+1237,B5x10 08.01 349,81,Y rails,M5×10 button screw
+1238,T5 08.01 350,81,Y rails,M5 slot nut
+1239,I3 01 351,8,Prepare the rail ends,M3 insert
+1240,W3 08.04 352,92,Y corner screws,M3 washer
+1241,B3x8 08.04 353,92,Y corner screws,M3×8 button screw
+1242,I3 01 354,8,Prepare the rail ends,M3 insert
+1243,G3x6 08.02 355,84,Slide on the bed,M3×6 set screw
+1244,W5 08.01 356,81,Y rails,M5 washer
+1245,B5x10 08.01 357,81,Y rails,M5×10 button screw
+1246,T5 08.01 358,81,Y rails,M5 slot nut
+1247,W5 08.01 359,81,Y rails,M5 washer
+1248,B5x10 08.01 360,81,Y rails,M5×10 button screw
+1249,T5 08.01 361,81,Y rails,M5 slot nut
+1250,W3 04 362,49,Motor plate,M3 washer
+1251,B3x10 04 363,49,Motor plate,M3×10 button screw
+1252,W3 04 364,49,Motor plate,M3 washer
+1253,B3x10 04 365,49,Motor plate,M3×10 button screw
+1254,W5 08.01 366,85,Rear drive plate,M5 washer
+1255,B5x10 08.01 367,85,Rear drive plate,M5×10 button screw
+1256,W5 08.01 368,85,Rear drive plate,M5 washer
+1257,B5x10 08.01 369,85,Rear drive plate,M5×10 button screw
+1258,W3 04 370,49,Motor plate,M3 washer
+1259,B3x10 04 371,49,Motor plate,M3×10 button screw
+1260,W3 04 372,49,Motor plate,M3 washer
+1261,B3x10 04 373,49,Motor plate,M3×10 button screw
+1262,W5 08.01 374,85,Rear drive plate,M5 washer
+1263,B5x10 08.01 375,85,Rear drive plate,M5×10 button screw
+1264,W5 08.01 376,85,Rear drive plate,M5 washer
+1265,B5x10 08.01 377,85,Rear drive plate,M5×10 button screw
+1266,W3 04 378,50,Idler plate,M3 washer
+1267,B3x10 04 379,50,Idler plate,M3×10 button screw
+1268,W3 04 380,50,Idler plate,M3 washer
+1269,B3x10 04 381,50,Idler plate,M3×10 button screw
+1270,W5 08.01 382,86,Front return plate,M5 washer
+1271,B5x10 08.01 383,86,Front return plate,M5×10 button screw
+1272,W5 08.01 384,86,Front return plate,M5 washer
+1273,B5x10 08.01 385,86,Front return plate,M5×10 button screw
+1274,W3 04 386,50,Idler plate,M3 washer
+1275,B3x10 04 387,50,Idler plate,M3×10 button screw
+1276,W3 04 388,50,Idler plate,M3 washer
+1277,B3x10 04 389,50,Idler plate,M3×10 button screw
+1278,W5 08.01 390,86,Front return plate,M5 washer
+1279,B5x10 08.01 391,86,Front return plate,M5×10 button screw
+1280,W5 08.01 392,86,Front return plate,M5 washer
+1281,B5x10 08.01 393,86,Front return plate,M5×10 button screw
+1282,I3 01 394,5,Prepare the idler plate,M3 insert
+1283,I3 01 395,5,Prepare the idler plate,M3 insert
+1284,I3 01 396,5,Prepare the idler plate,M3 insert
+1285,I3 01 397,5,Prepare the idler plate,M3 insert
+1286,W3 08.03 398,87,Y drive,M3 washer
+1287,B3x12 08.03 399,87,Y drive,M3×12 button screw
+1288,W3 08.03 400,87,Y drive,M3 washer
+1289,B3x12 08.03 401,87,Y drive,M3×12 button screw
+1290,W3 08.03 402,87,Y drive,M3 washer
+1291,B3x12 08.03 403,87,Y drive,M3×12 button screw
+1292,W3 08.03 404,87,Y drive,M3 washer
+1293,B3x12 08.03 405,87,Y drive,M3×12 button screw
+1294,I3 01 406,6,Prepare the motor plate,M3 insert
+1295,I3 01 407,6,Prepare the motor plate,M3 insert
+1296,I3 01 408,6,Prepare the motor plate,M3 insert
+1297,I3 01 409,6,Prepare the motor plate,M3 insert
+1298,W3 07.01 410,75,Corner supports,M3 washer
+1299,B3x8 07.01 411,75,Corner supports,M3×8 button screw
+1300,W3 07.01 412,76,Wiper,M3 washer
+1301,B3x8 07.01 413,76,Wiper,M3×8 button screw
+1302,W3 07.01 414,76,Wiper,M3 washer
+1303,B3x8 07.01 415,76,Wiper,M3×8 button screw
+1304,W3 07.05 416,80,Belt mount,M3 washer
+1305,B3x8 07.05 417,80,Belt mount,M3×8 button screw
+1306,W3 07.05 418,80,Belt mount,M3 washer
+1307,B3x8 07.05 419,80,Belt mount,M3×8 button screw
+1308,W3 07.02 420,77,Linear bearings,M3 washer
+1309,B3x8 07.02 421,77,Linear bearings,M3×8 button screw
+1310,W3 07.02 422,77,Linear bearings,M3 washer
+1311,B3x8 07.02 423,77,Linear bearings,M3×8 button screw
+1312,W3 07.02 424,77,Linear bearings,M3 washer
+1313,B3x8 07.02 425,77,Linear bearings,M3×8 button screw
+1314,W3 07.05 426,80,Belt mount,M3 washer
+1315,B3x8 07.05 427,80,Belt mount,M3×8 button screw
+1316,W3 07.02 428,77,Linear bearings,M3 washer
+1317,B3x8 07.02 429,77,Linear bearings,M3×8 button screw
+1318,W3 07.01 430,75,Corner supports,M3 washer
+1319,B3x8 07.01 431,75,Corner supports,M3×8 button screw
+1320,W3 07.02 432,77,Linear bearings,M3 washer
+1321,B3x8 07.02 433,77,Linear bearings,M3×8 button screw
+1322,W3 07.02 434,77,Linear bearings,M3 washer
+1323,B3x8 07.02 435,77,Linear bearings,M3×8 button screw
+1324,W3 07.02 436,77,Linear bearings,M3 washer
+1325,B3x8 07.02 437,77,Linear bearings,M3×8 button screw
+1326,W3 07.02 438,77,Linear bearings,M3 washer
+1327,B3x8 07.02 439,77,Linear bearings,M3×8 button screw
+1328,W3 07.05 440,80,Belt mount,M3 washer
+1329,B3x8 07.05 441,80,Belt mount,M3×8 button screw
+1330,W3 07.01 442,75,Corner supports,M3 washer
+1331,B3x8 07.01 443,75,Corner supports,M3×8 button screw
+1332,W3 07.01 444,75,Corner supports,M3 washer
+1333,B3x8 07.01 445,75,Corner supports,M3×8 button screw
+1334,W3 07.02 446,77,Linear bearings,M3 washer
+1335,B3x8 07.02 447,77,Linear bearings,M3×8 button screw
+1336,W3 07.02 448,77,Linear bearings,M3 washer
+1337,B3x8 07.02 449,77,Linear bearings,M3×8 button screw
+1338,W3 07.02 450,77,Linear bearings,M3 washer
+1339,B3x8 07.02 451,77,Linear bearings,M3×8 button screw
+1340,W3 07.02 452,77,Linear bearings,M3 washer
+1341,B3x8 07.02 453,77,Linear bearings,M3×8 button screw
+1342,W3 07.02 454,77,Linear bearings,M3 washer
+1343,B3x8 07.02 455,77,Linear bearings,M3×8 button screw
+1344,W3 07.02 456,77,Linear bearings,M3 washer
+1345,B3x8 07.02 457,77,Linear bearings,M3×8 button screw
+1346,W3 07.02 458,77,Linear bearings,M3 washer
+1347,B3x8 07.02 459,77,Linear bearings,M3×8 button screw
+1348,W3 07.02 460,77,Linear bearings,M3 washer
+1349,B3x8 07.02 461,77,Linear bearings,M3×8 button screw
+1350,W3 07.01 462,75,Corner supports,M3 washer
+1351,B3x8 07.01 463,75,Corner supports,M3×8 button screw
+1352,W3 07.01 464,75,Corner supports,M3 washer
+1353,B3x8 07.01 465,75,Corner supports,M3×8 button screw
+1354,W3 07.01 466,75,Corner supports,M3 washer
+1355,B3x8 07.01 467,75,Corner supports,M3×8 button screw
+1356,W3 07.01 468,75,Corner supports,M3 washer
+1357,B3x8 07.01 469,75,Corner supports,M3×8 button screw
+1358,I3 01 470,7,Prepare the bed clamp,M3 insert
+1359,W3 08.04 471,91,Y belt,M3 washer
+1360,B3x10 08.04 472,91,Y belt,M3×10 button screw
+1361,W2 07.04 473,79,Y travel switches,M2 washer
+1362,S2x10 07.04 474,79,Y travel switches,M2×10 socket screw
+1363,I2 01 475,7,Prepare the bed clamp,M2 insert
+1364,W2 07.04 476,79,Y travel switches,M2 washer
+1365,S2x10 07.04 477,79,Y travel switches,M2×10 socket screw
+1366,I2 01 478,7,Prepare the bed clamp,M2 insert
+1367,I3 01 479,7,Prepare the bed clamp,M3 insert
+1368,W3 08.04 480,91,Y belt,M3 washer
+1369,B3x6 08.04 481,91,Y belt,M3×6 button screw
+1370,W2 07.04 482,79,Y travel switches,M2 washer
+1371,S2x10 07.04 483,79,Y travel switches,M2×10 socket screw
+1372,I2 01 484,7,Prepare the bed clamp,M2 insert
+1373,W2 07.04 485,79,Y travel switches,M2 washer
+1374,S2x10 07.04 486,79,Y travel switches,M2×10 socket screw
+1375,I2 01 487,7,Prepare the bed clamp,M2 insert
+1376,S5x10 09.01 488,98,Left slide,M5×10 socket screw
+1377,W5 09.04 489,115,Close the frame,M5 washer
+1378,B5x10 09.04 490,115,Close the frame,M5×10 button screw
+1379,T5 09.04 491,115,Close the frame,M5 slot nut
+1380,W5 09.04 492,115,Close the frame,M5 washer
+1381,B5x10 09.04 493,115,Close the frame,M5×10 button screw
+1382,T5 09.04 494,115,Close the frame,M5 slot nut
+1383,S5x10 09.01 495,98,Left slide,M5×10 socket screw
+1384,W5 09.04 496,111,Install the left end,M5 washer
+1385,B5x10 09.04 497,111,Install the left end,M5×10 button screw
+1386,T5 09.04 498,111,Install the left end,M5 slot nut
+1387,W5 09.04 499,111,Install the left end,M5 washer
+1388,B5x10 09.04 500,111,Install the left end,M5×10 button screw
+1389,T5 09.04 501,111,Install the left end,M5 slot nut
+1390,G3x6 09.05 502,119,Left Z drive,M3×6 set screw
+1391,G3x6 09.05 503,119,Left Z drive,M3×6 set screw
+1392,G3x6 09.05 504,119,Left Z drive,M3×6 set screw
+1393,G3x6 09.05 505,119,Left Z drive,M3×6 set screw
+1394,G3x6 09.01 506,99,Left lower mount,M3×6 set screw
+1395,I3 01 507,10,Prepare the left foot,M3 insert
+1396,S5x10 09.01 508,106,Right slide,M5×10 socket screw
+1397,W5 09.04 509,115,Close the frame,M5 washer
+1398,B5x10 09.04 510,115,Close the frame,M5×10 button screw
+1399,T5 09.04 511,115,Close the frame,M5 slot nut
+1400,W5 09.04 512,115,Close the frame,M5 washer
+1401,B5x10 09.04 513,115,Close the frame,M5×10 button screw
+1402,T5 09.04 514,115,Close the frame,M5 slot nut
+1403,S5x10 09.01 515,106,Right slide,M5×10 socket screw
+1404,W5 09.04 516,112,Install the right end,M5 washer
+1405,B5x10 09.04 517,112,Install the right end,M5×10 button screw
+1406,T5 09.04 518,112,Install the right end,M5 slot nut
+1407,W5 09.04 519,112,Install the right end,M5 washer
+1408,B5x10 09.04 520,112,Install the right end,M5×10 button screw
+1409,T5 09.04 521,112,Install the right end,M5 slot nut
+1410,G3x6 09.05 522,120,Right Z drive,M3×6 set screw
+1411,G3x6 09.05 523,120,Right Z drive,M3×6 set screw
+1412,G3x6 09.05 524,120,Right Z drive,M3×6 set screw
+1413,G3x6 09.05 525,120,Right Z drive,M3×6 set screw
+1414,G3x6 09.01 526,107,Right lower mount,M3×6 set screw
+1415,I3 01 527,11,Prepare the right foot,M3 insert
+1416,G3x4 09.01 528,103,X drive pulley,M3×4 set screw
+1417,G3x4 09.01 529,103,X drive pulley,M3×4 set screw
+1418,G3x4 08.03 530,88,Y pulley,M3×4 set screw
+1419,G3x4 08.03 531,88,Y pulley,M3×4 set screw
+1420,G3x6 09.04 532,114,Load the carriage,M3×6 set screw
+1421,G3x6 09.04 533,114,Load the carriage,M3×6 set screw
+1422,W5 09.02 534,109,X return roller,M5 washer
+1423,B5x25 09.02 535,109,X return roller,M5×25 button screw
+1424,W5 09.02 536,109,X return roller,M5 washer
+1425,W5 09.02 537,109,X return roller,M5 washer
+1426,L5 09.02 538,109,X return roller,M5 locknut
+1427,W8 04 539,51,Y return roller,M8 washer
+1428,B8x40 04 540,51,Y return roller,M8×40 button screw
+1429,W8 04 541,51,Y return roller,M8 washer
+1430,W8 04 542,51,Y return roller,M8 washer
+1431,W8 04 543,51,Y return roller,M8 washer
+1432,L8 04 544,51,Y return roller,M8 locknut
+1433,F3x14 11.05 545,138,Probe targets,M3×14 flat screw
+1434,F3x14 11.05 546,138,Probe targets,M3×14 flat screw
+1435,F3x14 11.05 547,138,Probe targets,M3×14 flat screw
+1436,F3x14 11.05 548,138,Probe targets,M3×14 flat screw
+1437,W5 11.04 549,133,Spool arm,M5 washer
+1438,S5x12 11.04 550,133,Spool arm,M5×12 socket screw
+1439,W5 11.04 551,134,Tube support,M5 washer
+1440,S5x12 11.04 552,134,Tube support,M5×12 socket screw
+1441,L3 03.29 553,38,Upper ground stud,M3 locknut
+1442,L3 03.21 554,34,Lower ground stud,M3 locknut
+1443,F4x6 03.03 555,13,Seat the supply,M4×6 flat screw
+1444,F4x6 03.03 556,13,Seat the supply,M4×6 flat screw
+1445,F4x6 03.03 557,13,Seat the supply,M4×6 flat screw
+1446,F4x6 03.03 558,13,Seat the supply,M4×6 flat screw
+1447,F4x6 03.03 559,13,Seat the supply,M4×6 flat screw
+1448,F3x10 03.11 560,23,Fit the power inlet,M3×10 flat screw
+1449,F3x10 03.11 561,23,Fit the power inlet,M3×10 flat screw
+1450,W2.5 09.01 562,101,Z upper limit,M2.5 washer
+1451,S2.5x6 09.01 563,101,Z upper limit,M2.5×6 socket screw
+1452,W2.5 09.01 564,101,Z upper limit,M2.5 washer
+1453,S2.5x6 09.01 565,101,Z upper limit,M2.5×6 socket screw
+1454,W2.5 09.01 566,102,X lower limit,M2.5 washer
+1455,S2.5x6 09.01 567,102,X lower limit,M2.5×6 socket screw
+1456,W2.5 09.01 568,102,X lower limit,M2.5 washer
+1457,S2.5x6 09.01 569,102,X lower limit,M2.5×6 socket screw
+1458,S3x12 05.90 570,63,Left fan,M3×12 socket screw
+1459,I3 01 571,4,Prepare the head,M3 insert
+1460,S3x12 05.90 572,63,Left fan,M3×12 socket screw
+1461,I3 01 573,4,Prepare the head,M3 insert
+1462,S3x12 05.30 574,58,Heat sink cooling,M3×12 socket screw
+1463,I3 01 575,4,Prepare the head,M3 insert
+1464,S3x12 05.30 576,58,Heat sink cooling,M3×12 socket screw
+1465,I3 01 577,4,Prepare the head,M3 insert
+1466,S3x12 05.30 578,58,Heat sink cooling,M3×12 socket screw
+1467,I3 01 579,4,Prepare the head,M3 insert
+1468,S3x12 05.30 580,58,Heat sink cooling,M3×12 socket screw
+1469,I3 01 581,4,Prepare the head,M3 insert
+1470,S3x12 05.90 582,64,Right fan,M3×12 socket screw
+1471,I3 01 583,4,Prepare the head,M3 insert
+1472,S3x12 05.90 584,64,Right fan,M3×12 socket screw
+1473,I3 01 585,4,Prepare the head,M3 insert
+1474,S3x12 05.50 586,60,Clamp the hot end,M3×12 socket screw
+1475,N3 05.50 587,60,Clamp the hot end,M3 nut
+1476,S3x12 05.50 588,60,Clamp the hot end,M3×12 socket screw
+1477,N3 05.50 589,60,Clamp the hot end,M3 nut
+1478,F3x12 05.70 590,62,Cooling ducts,M3×12 flat screw
+1479,I3 01 591,4,Prepare the head,M3 insert
+1480,F3x12 05.70 592,62,Cooling ducts,M3×12 flat screw
+1481,I3 01 593,4,Prepare the head,M3 insert
+1482,F3x12 05.70 594,62,Cooling ducts,M3×12 flat screw
+1483,I3 01 595,4,Prepare the head,M3 insert
+1484,F3x12 05.70 596,62,Cooling ducts,M3×12 flat screw
+1485,I3 01 597,4,Prepare the head,M3 insert
+1486,W3 05.130 598,65,Retain the fan pair,M3 washer
+1487,S3x25 05.130 599,65,Retain the fan pair,M3×25 socket screw
+1488,S3x12 11.04 600,131,Seat the tool head,M3×12 socket screw
+1489,F3x16 07.03 601,78,Probe switch,M3×16 flat screw
+1490,N3 07.03 602,78,Probe switch,M3 nut
+1491,W3 07.03 603,78,Probe switch,M3 washer
+1492,B3x10 07.03 604,78,Probe switch,M3×10 button screw
+1493,P2.844x6.35 03.15 605,27,Second tool socket,4-40 screw
+1494,P2.844x6.35 03.15 606,27,Second tool socket,4-40 screw
+1495,P2.844x6.35 03.15 607,27,Second tool socket,4-40 screw
+1496,P2.844x6.35 03.16 608,28,Seal the spare port,4-40 screw
+1497,A3 03.21 609,34,Lower ground stud,M3 star ring
+1498,A3 03.29 610,38,Upper ground stud,M3 star ring
+1499,A3 08.03 611,90,Corner returns,M3 star ring
+1500,H2.844x6.35 05.60 612,61,Hot end bond,4-40 screw
+1501,I3 01 613,4,Prepare the head,M3 insert
+1502,I3 01 614,1,Prepare the motor end,M3 insert
+1503,I3 01 615,1,Prepare the motor end,M3 insert
+1504,I3 01 616,2,Prepare the idler end,M3 insert
+1505,I3 01 617,2,Prepare the idler end,M3 insert
+1506,W5 09.03 618,116,Top bridges,M5 washer
+1507,B5x10 09.03 619,116,Top bridges,M5×10 button screw
+1508,W5 09.03 620,116,Top bridges,M5 washer
+1509,B5x10 09.03 621,116,Top bridges,M5×10 button screw
+1510,I5 01 622,1,Prepare the motor end,M5 insert
+1511,I5 01 623,1,Prepare the motor end,M5 insert
+1512,I5 01 624,2,Prepare the idler end,M5 insert
+1513,I5 01 625,2,Prepare the idler end,M5 insert
+1514,I2 01 626,1,Prepare the motor end,M2 insert
+1515,I2 01 627,1,Prepare the motor end,M2 insert
+1516,I2 01 628,1,Prepare the motor end,M2 insert
+1517,I2 01 629,1,Prepare the motor end,M2 insert
+1518,J5 01 630,8,Prepare the rail ends,M5 long boss
+1519,J5 01 631,8,Prepare the rail ends,M5 long boss
+1520,J5 01 632,8,Prepare the rail ends,M5 long boss
+1521,J5 01 633,8,Prepare the rail ends,M5 long boss
+1522,X idler -1,109,X return roller,Bearing
+1523,X idler 1,109,X return roller,Bearing
+1524,Y idler -1,51,Y return roller,Bearing
+1525,Y idler 1,51,Y return roller,Bearing
+1526,Z bushing 0 231.4,98,Left slide,Bushing
+1527,Z bushing 0 273.4,98,Left slide,Bushing
+1528,Z bushing 494 231.4,106,Right slide,Bushing
+1529,Z bushing 494 273.4,106,Right slide,Bushing
+1530,Y bushing 119 -44.4,77,Linear bearings,Sleeve
+1531,Y bushing 119 -147.4,77,Linear bearings,Sleeve
+1532,Y bushing 184 -44.4,77,Linear bearings,Sleeve
+1533,Y bushing 184 -147.4,77,Linear bearings,Sleeve
+1534,X bushing 119,95,Upper sleeves,Sleeve
+1535,X bushing 185,95,Upper sleeves,Sleeve
+1536,X bushing 169.6,94,Lower sleeve,Sleeve
+1537,Left duct fan rotor,63,Left fan,Fan
+1538,Heat sink fan rotor,58,Heat sink cooling,Fan
+1539,Right duct fan rotor,64,Right fan,Fan
+1540,Case fan,15,Mount the case fan,Case fan
+1541,Case fan rotor,15,Mount the case fan,Case fan
+1542,Feed support pivot 0,133,Spool arm,Pivot
+1543,Feed support pivot 1,134,Tube support,Pivot
+1544,SD card cage,21,Fasten the display,LCD unit
+1545,Card guide,21,Fasten the display,LCD unit
+1546,Card spring 0,21,Fasten the display,LCD unit
+1547,Card spring 1,21,Fasten the display,LCD unit
+1548,Card spring 2,21,Fasten the display,LCD unit
+1549,Card spring 3,21,Fasten the display,LCD unit
+1550,Card spring 4,21,Fasten the display,LCD unit
+1551,Card spring 5,21,Fasten the display,LCD unit
+1552,Card spring 6,21,Fasten the display,LCD unit
+1553,Card spring 7,21,Fasten the display,LCD unit
+1554,Card spring 8,21,Fasten the display,LCD unit
+1555,X bulkhead,41,X connection,X plug
+1556,X tail,128,Moving X loom,X loom
+1557,Bed bulkhead,42,Bed connection,Bed plug
+1558,Bed tail,89,Bed switch leads,Bed loom
+1559,Top tie,130,Upper harness,Trunk
+1560,Tool tail,132,Tool connection,Head loom
+1561,Tube ferrule,135,Guide tube,Feed tube
+1562,Feed throat,135,Guide tube,Feed tube
+1563,Tool bulkhead,43,Head connection,Head plug
+1564,Lift bulkhead,40,Lift connection,Lift plug
+1565,Left motor tail,125,Left Z motor lead,Motor lead
+1566,Y bulkhead,40,Lift connection,Lift plug
+1567,Y motor tail,127,Y motor lead,Motor lead
+1568,Right bulkhead,40,Lift connection,Lift plug
+1569,Right motor tail,126,Right Z motor lead,Motor lead
+1570,X min switch,102,X lower limit,X switch
+1571,X min blades,102,X lower limit,X switch
+1572,X min button,102,X lower limit,X switch
+1573,X max button,57,X travel switch,X switch
+1574,Y min switch,79,Y travel switches,Switch
+1575,Y min blades,79,Y travel switches,Switch
+1576,Y min button,79,Y travel switches,Switch
+1577,Y max switch,79,Y travel switches,Switch
+1578,Y max blades,79,Y travel switches,Switch
+1579,Y max button,79,Y travel switches,Switch
+1580,Z min button,78,Probe switch,Probe
+1581,Z max switch,101,Z upper limit,Z switch
+1582,Z max blades,101,Z upper limit,Z switch
+1583,Z max button,101,Z upper limit,Z switch
+1584,X drive belt,117,X belt,X belt
+1585,Y drive belt,91,Y belt,Y belt
+1586,LCD glass,21,Fasten the display,LCD unit
+1587,LCD status pixels,21,Fasten the display,LCD unit
+1588,Panel ink 0,22,Fit the rocker,Switch
+1589,Panel ink 1,22,Fit the rocker,Switch
+1590,Panel ink 2,22,Fit the rocker,Switch
+1591,Panel ink 3,22,Fit the rocker,Switch
+1592,Carriage guide,96,Lower guide screws,Guide
+1593,Bed belt clamp,91,Y belt,Clamp
+1594,Feed roller,53,Pressure arm,Roller
+1595,Feed axle,53,Pressure arm,Axle
+1596,Sleeve X,128,Moving X loom,X loom
+1597,Sleeve bed,129,Moving bed loom,Bed loom
+1598,Sleeve tool,132,Tool connection,Head loom
+1599,Feed tube,135,Guide tube,Feed tube
+1600,Tool trunk,130,Upper harness,Trunk
+1601,Left lift,125,Left Z motor lead,Motor lead
+1602,Y drive,127,Y motor lead,Motor lead
+1603,Right lift,126,Right Z motor lead,Motor lead

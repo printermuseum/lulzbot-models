@@ -1,0 +1,530 @@
+row,level,parent,number,description,per_parent,unit,maker,reference,material,evidence
+3,0,,KT-PR0041NA,"LulzBot TAZ 3D Printer, v6.0 Boxed for Retail, NA",1,PCE,,,unknown,NA OCA BOM
+4,1,KT-PR0041NA,AS-PR0001,"TAZ6, Olive Oil, Calibrated Assembly",1,PCE,,,unknown,NA OCA BOM
+5,2,AS-PR0001,AS-PR0002,"TAZ6, Print Bed Assembly",1,PCE,,,unknown,NA OCA BOM
+6,3,AS-PR0002,HD-MS0349,"PEI (10mil) with 3M 468 adhesive attached, heat-treated, TAZ",1,PCE,,,PEI,NA OCA BOM
+7,4,HD-MS0349,HD-MS0310,"TAPE3M468MP.005X26.000X60YD .005"" THK 3M ADHESIVE 468MP 26"" WIDE X 60 YARDS",1024,cm²,,,unknown,NA OCA BOM
+8,4,HD-MS0349,HD-MS0311,SULT1000NA.010X26.000X90FT - 0.010 X 26.000 WIDE X 90 FT NAT ULTEM 1000 FILM,1024,cm²,,,unknown,NA OCA BOM
+9,3,AS-PR0002,HD-MS0002-3,"Borosilicate Glass Bed 300mm x 300mm x 1/8""",1,PCE,,,Glass,NA OCA BOM
+10,3,AS-PR0002,PC-BD0027,"Silicon Heater, 24V ,360W, 298mm x 298mm, Self Adhesive, w/ connectors",1,PCE,National Plastic Heater,NPH PC-BD0027,unknown,NA OCA BOM
+11,3,AS-PR0002,EL-MS0073,"Tubing Corrugated Loom .25"", Black, 3200' Box",60,mm,,88-00011,unknown,NA OCA BOM
+12,3,AS-PR0002,HD-MS0058,"Wire Tie, 8"" Black, pk 1000",1,PCE,,APU-08-18-0-M,unknown,NA OCA BOM
+13,2,AS-PR0001,AS-PR0003,"TAZ6, Olive Oil, Final Mechanical Assembly",1,PCE,,,unknown,NA OCA BOM
+14,3,AS-PR0003,AS-TH0014,"TAZ6, Olive Oil, Extruder Assembly",1,PCE,,,unknown,NA OCA BOM
+15,4,AS-TH0014,AS-CB0005,40mm 5v Low Flow Fan-150mm Harness,1,PCE,,,unknown,NA OCA BOM
+16,5,AS-CB0005,EL-FA0034,Pelonis FAN 5V 40x40x10mm Low flow,1,PCE,,C4010L05BPLB1b-7,unknown,NA OCA BOM
+17,5,AS-CB0005,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,2,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+18,4,AS-TH0014,AS-CB0006,X-Max-185mm Purple Harness,2,PCE,,,unknown,NA OCA BOM
+19,5,AS-CB0006,EL-MS0142,Conn Recept Faston 22-26AWG .110 - Reel of 3K,1,PCE,,7-520365-2,unknown,NA OCA BOM
+20,5,AS-CB0006,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,1,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+21,5,AS-CB0006,EL-WR0120,24AWG Stranded Wire – Purple,185,mm,,,unknown,NA OCA BOM
+22,4,AS-TH0014,AS-HE0002,".50mm Hot End Assembly, for single",1,PCE,,,unknown,NA OCA BOM
+23,5,AS-HE0002,AS-CB0007,Heater Cartridge 180mm Harness,1,PCE,,,unknown,NA OCA BOM
+24,6,AS-CB0007,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,2,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+25,6,AS-CB0007,EL-MS0377,"24V 30W Heater Cartridge, 23cm Leads (with no connectors on end)",1,PCE,Reprapdiscount / PLUG IT LTD,,unknown,NA OCA BOM
+26,5,AS-HE0002,AS-CB0008,Thermistor 150mm Harness,1,PCE,,,unknown,NA OCA BOM
+27,6,AS-CB0008,EL-MS0212,"Molex-CONN PIN 24-30AWG Crimp Tin, 20,000 Unit Reel",2,PCE,,16-02-0105,unknown,NA OCA BOM
+28,6,AS-CB0008,EL-TH0011,Semitec GT2 Thermistor (100kOhm type) Leads with no connectors on end.,1,PCE,Reprapdiscount / PLUG IT LTD,,unknown,NA OCA BOM
+29,5,AS-HE0002,AS-CB0009,Zero Sense 155mm Harness,1,PCE,,,unknown,NA OCA BOM
+30,6,AS-CB0009,EL-MS0141,Term Ring Non Ins 26-22AWG #4 Order Bulk Only,1,PCE,Panduit,P22-4R-M,unknown,NA OCA BOM
+31,6,AS-CB0009,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,1,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+32,6,AS-CB0009,EL-WR0040,"Wire - Single Conductor 20AWG SOLID PTFE, RED",155,mm,Thermax,M16878/4BGA-2,unknown,NA OCA BOM
+33,5,AS-HE0002,HD-BT0104,"M3 x 8 Bolt, BHCS, SST",2,PCE,,MB2510008A20000,SST,NA OCA BOM
+34,5,AS-HE0002,HD-BT0172,M3 x 4 Setscrew (Heater Cartridge Set Screw),1,PCE,Reprapdiscount / PLUG IT LTD,,unknown,NA OCA BOM
+35,5,AS-HE0002,HD-MS0230,"Black Class 12.9 Socket Head Cap Screw, Alloy Steel, M2 Thread, 6mm Length, 0.4mm Pitch",1,PCE,,0134596,Steel,NA OCA BOM
+36,5,AS-HE0002,HD-WA0035,"Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick",1,PCE,,11511313,Steel,NA OCA BOM
+37,5,AS-HE0002,PP-MP0133,Hexagon Heatsink for 3mm Filament,1,PCE,Reprapdiscount / PLUG IT LTD,,unknown,NA OCA BOM
+38,5,AS-HE0002,PP-MP0134,Hexagon Heater Block with Holes for Retention Plate and Hexagon Logo Laser Etched on Front,1,PCE,Reprapdiscount / PLUG IT LTD,,unknown,NA OCA BOM
+39,5,AS-HE0002,PP-MP0135,0.5mm Nozzle for 3mm Filament,1,PCE,Reprapdiscount / PLUG IT LTD,,unknown,NA OCA BOM
+40,5,AS-HE0002,PP-MP0136,Thermistor Retention Plate,1,PCE,Reprapdiscount / PLUG IT LTD,,unknown,NA OCA BOM
+41,4,AS-TH0014,AS-TH0003,"Large Herringbone, Green with Hob Bolt Assembly",1,PCE,,,unknown,NA OCA BOM
+42,5,AS-TH0003,PP-GP0191,"Herringbone Large Gear v1.3, Lulzbot green",1,PCE,,,unknown,NA OCA BOM
+43,6,PP-GP0191,RM-AB0104,"Chroma Strand ABS Filament, Lulzbot Green 2.85mm, 5 lb reel",23.71,g,"Chroma Strand Labs, LLC",,ABS,NA OCA BOM
+44,5,AS-TH0003,HD-BT0108,"Hobbed Bolt, M8 x 50mm Hex head, 26mm offset, Stainless Steel",1,PCE,,,Steel,NA OCA BOM
+45,4,AS-TH0014,AS-TH0004,Extruder Idler Block with Bearing Assembly,1,PCE,,,unknown,NA OCA BOM
+46,5,AS-TH0004,PP-GP0193,"Extruder Idler Block v1.4c, Taz & Mini",1,PCE,,,unknown,NA OCA BOM
+47,6,PP-GP0193,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",9.3,g,,,ABS,NA OCA BOM
+48,5,AS-TH0004,HD-MS0282,608-2RS ABEC3/C3 Rubber Sealed Bearing - BLACK,1,PCE,JSB Great Bearings,608-2RS ABEC3/C3,Rubber,NA OCA BOM
+49,5,AS-TH0004,HD-RD0004,"8mm Smooth Rod x 18-19mm, Stainless Steel (Nubbin)",1,PCE,"Igus, Inc.",EWMR-08-19,Steel,NA OCA BOM
+50,4,AS-TH0014,AS-TH0005,Extruder Thumb Screw assembly,2,PCE,,,unknown,NA OCA BOM
+51,5,AS-TH0005,HD-BT0052,"Metric Class 12.9 Socket Head Cap Screw M4 Thread, 55mm Length, 0.70mm Pitch",1,PCE,,ZT2530055PF0000,unknown,NA OCA BOM
+52,5,AS-TH0005,HD-MS0031,"Metric Press-Fit Plastic Thumb Screw Head Knurled, Black, Fits M4 Screw, 13mm A, 5.5mm B",1,PCE,,11102951,unknown,NA OCA BOM
+53,4,AS-TH0014,AS-TH0015,"TAZ6, Extruder Mount with Inserts",1,PCE,,,unknown,NA OCA BOM
+54,5,AS-TH0015,PP-GP0208,Extruder Mount TAZ6 v0.8,1,PCE,,,unknown,NA OCA BOM
+55,6,PP-GP0208,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",62.7,g,,,ABS,NA OCA BOM
+56,5,AS-TH0015,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",5,PCE,,,Brass,NA OCA BOM
+57,4,AS-TH0014,AS-TH0016,Extruder Heatsink Fan duct with Insert Assembly,1,PCE,,,unknown,NA OCA BOM
+58,5,AS-TH0016,PP-GP0232,heatsink-fan-duct_black_v0.6,1,PCE,,,unknown,NA OCA BOM
+59,6,PP-GP0232,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",11.07,g,,,ABS,NA OCA BOM
+60,5,AS-TH0016,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",4,PCE,,,Brass,NA OCA BOM
+61,4,AS-TH0014,AS-TH0017,"TAZ6, Fan Duct Left",1,PCE,,,unknown,NA OCA BOM
+62,5,AS-TH0017,PP-GP0211,Fan duct left v0.7.4,1,PCE,,,unknown,NA OCA BOM
+63,6,PP-GP0211,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",9.51,g,,,ABS,NA OCA BOM
+64,5,AS-TH0017,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,Brass,NA OCA BOM
+65,4,AS-TH0014,AS-TH0018,"TAZ6, Fan Duct Right",1,PCE,,,unknown,NA OCA BOM
+66,5,AS-TH0018,PP-GP0212,Fan duct right v0.7.4,1,PCE,,,unknown,NA OCA BOM
+67,6,PP-GP0212,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",9.51,g,,,ABS,NA OCA BOM
+68,5,AS-TH0018,PP-MP0066,"Metric Brass Heat-Set Insert for Plastics, Tapered, M2-.4 Internal Thread, 2.9MM Length",2,PCE,,,Brass,NA OCA BOM
+69,5,AS-TH0018,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,Brass,NA OCA BOM
+70,4,AS-TH0014,EL-HR0095,"Extruder Fan Harness TAZ 6, v0.1",1,PCE,,,unknown,NA OCA BOM
+71,5,EL-HR0095,EL-FA0032,Pelonis FAN 24V 40mmx40mmx10mm Low flow,2,PCE,,C4010L24BPLB1b-7,unknown,NA OCA BOM
+72,5,EL-HR0095,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,2,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+73,5,EL-HR0095,EL-WR0107,24AWG Stranded – White,115,mm,,,unknown,NA OCA BOM
+74,5,EL-HR0095,EL-WR0111,24AWG Stranded – Blue,115,mm,,,unknown,NA OCA BOM
+75,5,EL-HR0095,EL-MS0416,"Solder Sleeve B155-9002, Clear 0.105"" one step",2,PCE,TE Connectivity,B-155-9002,unknown,NA OCA BOM
+76,4,AS-TH0014,EL-HR0096,RevB Stepper Motor JST 115mm Harness,1,PCE,,,unknown,NA OCA BOM
+77,5,EL-HR0096,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,4,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+78,5,EL-HR0096,EL-MS0251,CONN HOUSING 16POS .100 DUAL,1,PCE,Molex,22552161,unknown,NA OCA BOM
+79,5,EL-HR0096,EL-MS0351,"JST - CONN TERM CRIMP PH 24-30AWG - 8,000 Unit Reel",4,PCE,JST Sales America,SPH-002T-P0.5S,unknown,NA OCA BOM
+80,5,EL-HR0096,EL-MS0355,CONN HOUSING PH 6POS 2MM WHITE,1,PCE,JST Sales America,PHR-6,unknown,NA OCA BOM
+81,5,EL-HR0096,EL-WR0103,24AWG Stranded – Red,115,mm,,,unknown,NA OCA BOM
+82,5,EL-HR0096,EL-WR0105,24AWG Stranded – Black,115,mm,,,unknown,NA OCA BOM
+83,5,EL-HR0096,EL-WR0107,24AWG Stranded – White,115,mm,,,unknown,NA OCA BOM
+84,5,EL-HR0096,EL-WR0119,24AWG Stranded Wire – Green,115,mm,,,unknown,NA OCA BOM
+85,4,AS-TH0014,PP-GP0060,"Extruder Washer v3.0, Taz",1,PCE,,,unknown,NA OCA BOM
+86,5,PP-GP0060,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",0.2,g,,,ABS,NA OCA BOM
+87,4,AS-TH0014,PP-GP0091,Extruder Latch v2.1,1,PCE,,,unknown,NA OCA BOM
+88,5,PP-GP0091,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",2.46,g,,,ABS,NA OCA BOM
+89,4,AS-TH0014,PP-GP0186,extruder body hex black v1.4.1,1,PCE,,,unknown,NA OCA BOM
+90,5,PP-GP0186,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",32.82,g,,,ABS,NA OCA BOM
+91,4,AS-TH0014,PP-GP0192,"Herringbone Small Gear v1.1, Lulzbot green",1,PCE,,,unknown,NA OCA BOM
+92,5,PP-GP0192,RM-AB0104,"Chroma Strand ABS Filament, Lulzbot Green 2.85mm, 5 lb reel",3.47,g,"Chroma Strand Labs, LLC",,ABS,NA OCA BOM
+93,4,AS-TH0014,PP-MP0137,Standard Hexagon Mount Plate,1,PCE,Reprapdiscount / PLUG IT LTD,,unknown,NA OCA BOM
+94,4,AS-TH0014,DC-LB0094,"Serial number label sheets (blank) 100/pk 105 up - 1.25"" x 0.375""",1,PCE,,,unknown,NA OCA BOM
+95,4,AS-TH0014,DC-LB0104,Tool Head Wiring Connector Alignment Label,1,PCE,,,unknown,NA OCA BOM
+96,4,AS-TH0014,EL-MS0139,"Tubing Corrugated Loom 3/8"" ID, Black, 1900' Box",100,mm,,88-00012,unknown,NA OCA BOM
+97,4,AS-TH0014,EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",1,PCE,,MS17HD6P4150-01-B,unknown,NA OCA BOM
+98,4,AS-TH0014,EL-SW0022,SWITCH BASIC SPDT 3A .110QC 125V,1,PCE,,SS-3GPT,unknown,NA OCA BOM
+99,4,AS-TH0014,HD-BT0010,"M4 x 20 Bolt, SHCS Black-oxide",2,PCE,,,unknown,NA OCA BOM
+100,4,AS-TH0014,HD-BT0012,M3 Set Screw (Grub Screw),1,PCE,,40818,unknown,NA OCA BOM
+101,4,AS-TH0014,HD-BT0039,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 12MM Length, 0.50MM Pitch",11,PCE,,39505,Steel,NA OCA BOM
+102,4,AS-TH0014,HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",2,PCE,,39508,Steel,NA OCA BOM
+103,4,AS-TH0014,HD-BT0107,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",2,PCE,,0134599,Steel,NA OCA BOM
+104,4,AS-TH0014,HD-BT0118,"M3 x 14 Bolt FHCS, Black-Oxide",4,PCE,,40925,unknown,NA OCA BOM
+105,4,AS-TH0014,HD-MS0027,"Extruder Comp Spring - Music Wire, Extruder, 6mm OD, 0.8mm WD, 9.7mm FL",2,PCE,,C02400320380M,unknown,NA OCA BOM
+106,4,AS-TH0014,HD-MS0058,"Wire Tie, 8"" Black, pk 1000",2,PCE,,APU-08-18-0-M,unknown,NA OCA BOM
+107,4,AS-TH0014,HD-MS0282,608-2RS ABEC3/C3 Rubber Sealed Bearing - BLACK,2,PCE,JSB Great Bearings,608-2RS ABEC3/C3,Rubber,NA OCA BOM
+108,4,AS-TH0014,HD-NT0002,"M8 Nyloc Nut, Zinc Plated",1,PCE,,40163,unknown,NA OCA BOM
+109,4,AS-TH0014,HD-NT0004,"M3 Nut, Steel, Zinc Plated",2,PCE,,40302,Steel,NA OCA BOM
+110,4,AS-TH0014,HD-NT0011,"M4 Nut, Steel, Zinc Plated",4,PCE,,40303,Steel,NA OCA BOM
+111,4,AS-TH0014,HD-WA0006,"M8 Washer, Steel, Zinc Plated",3,PCE,,,Steel,NA OCA BOM
+112,4,AS-TH0014,HD-WA0008,"Metric Spring Steel Shim - DIN 988 0.5mm Thick, 8mm ID, 14mm OD",1,PCE,,11511045,Steel,NA OCA BOM
+113,4,AS-TH0014,HD-WA0009,"Metric Spring Steel Shim - DIN 988 1.0mm Thick, 8mm ID, 14mm OD",1,PCE,,11511046,Steel,NA OCA BOM
+114,4,AS-TH0014,HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",2,PCE,,40350,Steel,NA OCA BOM
+115,4,AS-TH0014,HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",5,PCE,,,Steel,NA OCA BOM
+116,4,AS-TH0014,HD-WA0039,"Black-Oxide 18-8 Stainless Steel Flat Washer, M4 Screw Size, 4.3mm ID, 9.0mm OD",6,PCE,,,Steel,NA OCA BOM
+117,3,AS-PR0003,AS-PR0004,"TAZ6, Olive Oil, Control Box Assembly",1,PCE,,,unknown,NA OCA BOM
+118,4,AS-PR0004,AS-CB0068,TAZ6_CB_LCD_Harness_V2,2,PCE,,,unknown,NA OCA BOM
+119,5,AS-CB0068,EL-CA0078,"Flat Cables .050"" 10C 10 COLOR 28AWG STRANDED",170,mm,,3302/10-300,unknown,NA OCA BOM
+120,5,AS-CB0068,PC-CN0010,"Conn Socket IDC, 10POS DUAL 30AU,",2,PCE,,71600-010LF,unknown,NA OCA BOM
+121,4,AS-PR0004,EL-FA0036,TAZ 6 CB Case Fan Assembly v1.0,1,PCE,,,unknown,NA OCA BOM
+122,5,EL-FA0036,EL-FA0033,Pelonis FAN 24V 80x80x15mm Low flow,1,PCE,,C8015L24BPLP1b-7,unknown,NA OCA BOM
+123,5,EL-FA0036,EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,2,PCE,Molex,16-02-0086,unknown,NA OCA BOM
+124,5,EL-FA0036,PC-CN0001,Molex-Conn Housing 2POS .100 W/Latch,1,PCE,Molex,050579402,unknown,NA OCA BOM
+125,4,AS-PR0004,EL-HR0074,DC Power Harness v1.0 TAZ 6,1,PCE,,,unknown,NA OCA BOM
+126,5,EL-HR0074,EL-WR0121,16AWG Stranded Wire – Black,1650,mm,,,unknown,NA OCA BOM
+127,5,EL-HR0074,EL-WR0106,16AWG Stranded – Red,1650,mm,,,unknown,NA OCA BOM
+128,5,EL-HR0074,EL-MS0361,16 AWG 6.0mm Pin Length Power Phase Black Single Wire - Insulated Ferrule,6,PCE,Panduit,FSD78-6-D,unknown,NA OCA BOM
+129,5,EL-HR0074,EL-MS0248,"CONN RING 14-16 AWG #10 PIDG - 5,000 Unit Reel",6,PCE,TYCO ELECTRONICS,2-36160-1,unknown,NA OCA BOM
+130,5,EL-HR0074,PC-CN0036,Term Block Plug 6POS STR 5.08mm,1,PCE,,39530-0006,unknown,NA OCA BOM
+131,4,AS-PR0004,EL-HR0075,X Harness External TAZ 6,1,PCE,,,unknown,NA OCA BOM
+132,5,EL-HR0075,EL-MS0073,"Tubing Corrugated Loom .25"", Black, 3200' Box",270,mm,,88-00011,unknown,NA OCA BOM
+133,5,EL-HR0075,EL-MS0142,Conn Recept Faston 22-26AWG .110 - Reel of 3K,4,PCE,,7-520365-2,unknown,NA OCA BOM
+134,5,EL-HR0075,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,9,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+135,5,EL-HR0075,EL-MS0351,"JST - CONN TERM CRIMP PH 24-30AWG - 8,000 Unit Reel",4,PCE,JST Sales America,SPH-002T-P0.5S,unknown,NA OCA BOM
+136,5,EL-HR0075,EL-MS0355,CONN HOUSING PH 6POS 2MM WHITE,1,PCE,JST Sales America,PHR-6,unknown,NA OCA BOM
+137,5,EL-HR0075,EL-WR0099,Shielded 22AWG UL2464 4 COND,285,mm,,,unknown,NA OCA BOM
+138,5,EL-HR0075,EL-WR0107,24AWG Stranded – White,700,mm,,,unknown,NA OCA BOM
+139,5,EL-HR0075,EL-WR0109,24AWG Stranded – Yellow,720,mm,,,unknown,NA OCA BOM
+140,5,EL-HR0075,PC-CN0053,Headers & Wire Housings HSG 12P W/O Ears Single Row,1,PCE,Molex,70107-0011,unknown,NA OCA BOM
+141,4,AS-PR0004,EL-HR0076,Taz 6 switch to PSU white,1,PCE,,,unknown,NA OCA BOM
+142,5,EL-HR0076,EL-WR0123,16AWG Stranded Wire – White,435,mm,,,unknown,NA OCA BOM
+143,5,EL-HR0076,EL-MS0143,Conn Fast Receptacle14-16 AWG .250 - REEL of 2200 Units,1,PCE,,3-350819-2,unknown,NA OCA BOM
+144,5,EL-HR0076,EL-MS0248,"CONN RING 14-16 AWG #10 PIDG - 5,000 Unit Reel",1,PCE,TYCO ELECTRONICS,2-36160-1,unknown,NA OCA BOM
+145,4,AS-PR0004,EL-HR0077,TAZ 6 switch to PSU black,1,PCE,,,unknown,NA OCA BOM
+146,5,EL-HR0077,EL-WR0121,16AWG Stranded Wire – Black,435,mm,,,unknown,NA OCA BOM
+147,5,EL-HR0077,EL-MS0143,Conn Fast Receptacle14-16 AWG .250 - REEL of 2200 Units,1,PCE,,3-350819-2,unknown,NA OCA BOM
+148,5,EL-HR0077,EL-MS0248,"CONN RING 14-16 AWG #10 PIDG - 5,000 Unit Reel",1,PCE,TYCO ELECTRONICS,2-36160-1,unknown,NA OCA BOM
+149,4,AS-PR0004,EL-HR0078,TAZ 6 plug to ground green,1,PCE,,,unknown,NA OCA BOM
+150,5,EL-HR0078,EL-MS0143,Conn Fast Receptacle14-16 AWG .250 - REEL of 2200 Units,1,PCE,,3-350819-2,unknown,NA OCA BOM
+151,5,EL-HR0078,EL-MS0246,Conn Ring 16-22 AWG #4 Red PIDG - Reel 5000,1,PCE,,2-323758-1,unknown,NA OCA BOM
+152,5,EL-HR0078,EL-WR0124,16AWG Stranded – Green w/ yellow stripe,120,mm,,,unknown,NA OCA BOM
+153,4,AS-PR0004,EL-HR0079,TAZ 6 PSU to ground green,1,PCE,,,unknown,NA OCA BOM
+154,5,EL-HR0079,EL-MS0246,Conn Ring 16-22 AWG #4 Red PIDG - Reel 5000,1,PCE,,2-323758-1,unknown,NA OCA BOM
+155,5,EL-HR0079,EL-MS0248,"CONN RING 14-16 AWG #10 PIDG - 5,000 Unit Reel",1,PCE,TYCO ELECTRONICS,2-36160-1,unknown,NA OCA BOM
+156,5,EL-HR0079,EL-WR0124,16AWG Stranded – Green w/ yellow stripe,100,mm,,,unknown,NA OCA BOM
+157,4,AS-PR0004,EL-HR0080,TAZ 6 plug to switch black and white with ferrite,1,PCE,,,unknown,NA OCA BOM
+158,5,EL-HR0080,EL-MS0143,Conn Fast Receptacle14-16 AWG .250 - REEL of 2200 Units,4,PCE,,3-350819-2,unknown,NA OCA BOM
+159,5,EL-HR0080,EL-MS0332,Ferrite Cable Cores 220ohms 100MHz 5mm I.D.,1,PCE,,28B0434-000,unknown,NA OCA BOM
+160,5,EL-HR0080,EL-MS0356,"Heat Shrink Dual Tubing 1/2"" for 5mm ID 11mm OD Ferrite, Black 4FT",55,mm,,0192690028,unknown,NA OCA BOM
+161,5,EL-HR0080,EL-WR0121,16AWG Stranded Wire – Black,455,mm,,,unknown,NA OCA BOM
+162,5,EL-HR0080,EL-WR0123,16AWG Stranded Wire – White,455,mm,,,unknown,NA OCA BOM
+163,4,AS-PR0004,EL-HR0082,TAZ6 CB Bed Power Harness,1,PCE,,,unknown,NA OCA BOM
+164,5,EL-HR0082,EL-MS0008,"Anderson-Heavy Duty Power Connectors HOUSING ONLY, BLACK-BULK POWERPOLE 15/45",2,PCE,,879-1327G6-BK,unknown,NA OCA BOM
+165,5,EL-HR0082,EL-MS0010,Heavy Duty Power Connectors POWERPOLE 15A CONT,2,PCE,,,unknown,NA OCA BOM
+166,5,EL-HR0082,EL-MS0332,Ferrite Cable Cores 220ohms 100MHz 5mm I.D.,1,PCE,,28B0434-000,unknown,NA OCA BOM
+167,5,EL-HR0082,EL-MS0361,16 AWG 6.0mm Pin Length Power Phase Black Single Wire - Insulated Ferrule,2,PCE,Panduit,FSD78-6-D,unknown,NA OCA BOM
+168,5,EL-HR0082,EL-WR0123,16AWG Stranded Wire – White,600,mm,,,unknown,NA OCA BOM
+169,5,EL-HR0082,PC-CN0032,Term Block Plug 2POS STR 5.08MM,1,PCE,Molex,0395300002,unknown,NA OCA BOM
+170,5,EL-HR0082,EL-MS0356,"Heat Shrink Dual Tubing 1/2"" for 5mm ID 11mm OD Ferrite, Black 4FT",55,mm,,0192690028,unknown,NA OCA BOM
+171,4,AS-PR0004,EL-HR0083,"Bed power harness external, TAZ 6",1,PCE,,,unknown,NA OCA BOM
+172,5,EL-HR0083,EL-MS0008,"Anderson-Heavy Duty Power Connectors HOUSING ONLY, BLACK-BULK POWERPOLE 15/45",4,PCE,,879-1327G6-BK,unknown,NA OCA BOM
+173,5,EL-HR0083,EL-MS0010,Heavy Duty Power Connectors POWERPOLE 15A CONT,4,PCE,,,unknown,NA OCA BOM
+174,5,EL-HR0083,EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,10,PCE,Molex,16-02-0086,unknown,NA OCA BOM
+175,5,EL-HR0083,EL-MS0073,"Tubing Corrugated Loom .25"", Black, 3200' Box",50,mm,,88-00011,unknown,NA OCA BOM
+176,5,EL-HR0083,EL-MS0139,"Tubing Corrugated Loom 3/8"" ID, Black, 1900' Box",350,mm,,88-00012,unknown,NA OCA BOM
+177,5,EL-HR0083,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,10,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+178,5,EL-HR0083,EL-WR0103,24AWG Stranded – Red,840,mm,,,unknown,NA OCA BOM
+179,5,EL-HR0083,EL-WR0104,24AWG Stranded – Orange,840,mm,,,unknown,NA OCA BOM
+180,5,EL-HR0083,EL-WR0109,24AWG Stranded – Yellow,860,mm,,,unknown,NA OCA BOM
+181,5,EL-HR0083,EL-WR0111,24AWG Stranded – Blue,840,mm,,,unknown,NA OCA BOM
+182,5,EL-HR0083,EL-WR0119,24AWG Stranded Wire – Green,840,mm,,,unknown,NA OCA BOM
+183,5,EL-HR0083,EL-WR0135,WIRE MTW 16AWG PPL 500ft SPOOL 600V 26-STRAND BARE COPPER - Purple,840,mm,,MTW16VT,unknown,NA OCA BOM
+184,5,EL-HR0083,HD-MS0058,"Wire Tie, 8"" Black, pk 1000",1,PCE,,APU-08-18-0-M,unknown,NA OCA BOM
+185,5,EL-HR0083,PC-CN0001,Molex-Conn Housing 2POS .100 W/Latch,1,PCE,Molex,050579402,unknown,NA OCA BOM
+186,5,EL-HR0083,PC-CN0059,Male 10 pin Molex Connector Housing,1,PCE,Molex,70107-0009,unknown,NA OCA BOM
+187,5,EL-HR0083,PC-CN0062,Female 8 pin Molex Connector Housing,1,PCE,,50-57-9408,unknown,NA OCA BOM
+188,4,AS-PR0004,EL-HR0091,Taz 6 Y & Z harness external,1,PCE,,,unknown,NA OCA BOM
+189,5,EL-HR0091,EL-MS0073,"Tubing Corrugated Loom .25"", Black, 3200' Box",1225,mm,,88-00011,unknown,NA OCA BOM
+190,5,EL-HR0091,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,15,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+191,5,EL-HR0091,EL-MS0351,"JST - CONN TERM CRIMP PH 24-30AWG - 8,000 Unit Reel",12,PCE,JST Sales America,SPH-002T-P0.5S,unknown,NA OCA BOM
+192,5,EL-HR0091,EL-MS0355,CONN HOUSING PH 6POS 2MM WHITE,3,PCE,JST Sales America,PHR-6,unknown,NA OCA BOM
+193,5,EL-HR0091,EL-WR0099,Shielded 22AWG UL2464 4 COND,1285,mm,,,unknown,NA OCA BOM
+194,5,EL-HR0091,PC-CN0057,Male 16 pin Molex Connector Housing,1,PCE,,70107-0015,unknown,NA OCA BOM
+195,4,AS-PR0004,EL-HR0092,"Taz 6, Extruder 0 harness external",1,PCE,,,unknown,NA OCA BOM
+196,5,EL-HR0092,DC-LB0104,Tool Head Wiring Connector Alignment Label,1,PCE,,,unknown,NA OCA BOM
+197,5,EL-HR0092,EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,15,PCE,Molex,16-02-0086,unknown,NA OCA BOM
+198,5,EL-HR0092,EL-MS0139,"Tubing Corrugated Loom 3/8"" ID, Black, 1900' Box",1000,mm,,88-00012,unknown,NA OCA BOM
+199,5,EL-HR0092,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,16,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+200,5,EL-HR0092,EL-MS0251,CONN HOUSING 16POS .100 DUAL,1,PCE,Molex,22552161,unknown,NA OCA BOM
+201,5,EL-HR0092,EL-WR0099,Shielded 22AWG UL2464 4 COND,1020,mm,,,unknown,NA OCA BOM
+202,5,EL-HR0092,EL-WR0103,24AWG Stranded – Red,2040,mm,,,unknown,NA OCA BOM
+203,5,EL-HR0092,EL-WR0104,24AWG Stranded – Orange,2040,mm,,,unknown,NA OCA BOM
+204,5,EL-HR0092,EL-WR0105,24AWG Stranded – Black,1020,mm,,,unknown,NA OCA BOM
+205,5,EL-HR0092,EL-WR0107,24AWG Stranded – White,1020,mm,,,unknown,NA OCA BOM
+206,5,EL-HR0092,EL-WR0109,24AWG Stranded – Yellow,1020,mm,,,unknown,NA OCA BOM
+207,5,EL-HR0092,EL-WR0111,24AWG Stranded – Blue,1020,mm,,,unknown,NA OCA BOM
+208,5,EL-HR0092,EL-WR0119,24AWG Stranded Wire – Green,1020,mm,,,unknown,NA OCA BOM
+209,5,EL-HR0092,EL-WR0120,24AWG Stranded Wire – Purple,2040,mm,,,unknown,NA OCA BOM
+210,5,EL-HR0092,PC-CN0055,Headers & Wire Housings Male 20Ckt,1,PCE,Molex,70107-0019,unknown,NA OCA BOM
+211,4,AS-PR0004,EL-HR0101,"Taz 6, CB extruder 1 harness",1,PCE,,,unknown,NA OCA BOM
+212,5,EL-HR0101,EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,8,PCE,Molex,16-02-0086,unknown,NA OCA BOM
+213,5,EL-HR0101,EL-MS0062,MOLEX-CONN HOUSING 4POS .100 W/LATCH,1,PCE,,050579404,unknown,NA OCA BOM
+214,5,EL-HR0101,EL-MS0124,20-24 AWG Tin Sockets for Receptacle - 4K Reel,13,PCE,TYCO ELECTRONICS,1-66331-4,unknown,NA OCA BOM
+215,5,EL-HR0101,EL-MS0133,"CONN, RCPT, 14 POS w/Brass Inserts",1,PCE,,,Brass,NA OCA BOM
+216,5,EL-HR0101,EL-MS0141,Term Ring Non Ins 26-22AWG #4 Order Bulk Only,1,PCE,Panduit,P22-4R-M,unknown,NA OCA BOM
+217,5,EL-HR0101,EL-MS0362,24 AWG 6.0mm Pin Length Single Wire - Insulated Ferrule,4,PCE,Panduit,FSD73-6-D,unknown,NA OCA BOM
+218,5,EL-HR0101,EL-WR0099,Shielded 22AWG UL2464 4 COND,130,mm,,,unknown,NA OCA BOM
+219,5,EL-HR0101,EL-WR0103,24AWG Stranded – Red,200,mm,,,unknown,NA OCA BOM
+220,5,EL-HR0101,EL-WR0104,24AWG Stranded – Orange,260,mm,,,unknown,NA OCA BOM
+221,5,EL-HR0101,EL-WR0105,24AWG Stranded – Black,100,mm,,,unknown,NA OCA BOM
+222,5,EL-HR0101,EL-WR0107,24AWG Stranded – White,110,mm,,,unknown,NA OCA BOM
+223,5,EL-HR0101,EL-WR0109,24AWG Stranded – Yellow,120,mm,,,unknown,NA OCA BOM
+224,5,EL-HR0101,EL-WR0111,24AWG Stranded – Blue,110,mm,,,unknown,NA OCA BOM
+225,5,EL-HR0101,EL-WR0119,24AWG Stranded Wire – Green,120,mm,,,unknown,NA OCA BOM
+226,5,EL-HR0101,PC-CN0001,Molex-Conn Housing 2POS .100 W/Latch,2,PCE,Molex,050579402,unknown,NA OCA BOM
+227,5,EL-HR0101,PC-CN0032,Term Block Plug 2POS STR 5.08MM,2,PCE,Molex,0395300002,unknown,NA OCA BOM
+228,4,AS-PR0004,PP-GP0089,LCD_spacer_v0.4,4,PCE,,,unknown,NA OCA BOM
+229,5,PP-GP0089,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",0.08,g,,,ABS,NA OCA BOM
+230,4,AS-PR0004,PP-GP0220,Interconnect housing v0.6,1,PCE,,,unknown,NA OCA BOM
+231,5,PP-GP0220,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",37.97,g,,,ABS,NA OCA BOM
+232,4,AS-PR0004,PP-GP0230,LCD_bezel,1,PCE,,,unknown,NA OCA BOM
+233,5,PP-GP0230,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",11.01,g,,,ABS,NA OCA BOM
+234,4,AS-PR0004,PP-GP0234,"LCD Knob, V0.2 Design Dent 2",1,PCE,,,unknown,NA OCA BOM
+235,5,PP-GP0234,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",2.24,g,,,ABS,NA OCA BOM
+236,4,AS-PR0004,PP-GP0235,SD card bezel v0.8,1,PCE,,,unknown,NA OCA BOM
+237,5,PP-GP0235,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",0.82,g,,,ABS,NA OCA BOM
+238,4,AS-PR0004,EL-HR0088,"TAZ 6, Y & Z Harness Internal",1,PCE,,,unknown,NA OCA BOM
+239,4,AS-PR0004,EL-HR0084,"TAZ 6, X Harness Internal",1,PCE,,,unknown,NA OCA BOM
+240,4,AS-PR0004,EL-HR0087,"TAZ 6, CB Extruder Harness Internal",1,PCE,,,unknown,NA OCA BOM
+241,4,AS-PR0004,EL-HR0081,TAZ 6 Bed Harness Internal,1,PCE,,,unknown,NA OCA BOM
+242,4,AS-PR0004,EL-PS0031,Mean Well Switching Power Supplies 500W 24V 21A Power Supply W/PFC,1,PCE,,RSP-500-24,unknown,NA OCA BOM
+243,4,AS-PR0004,EL-MS0144,"Connector Accessories, Sealing Cap, Shell Size 17",1,PCE,,207445-3,unknown,NA OCA BOM
+244,4,AS-PR0004,EL-MS0346,MOD PWR ENTRY INLET W/FUSE 6A - IEC C14 Receptacle – AC Filter 6A 250VAC,1,PCE,Shaffner EMC,FN9260-6-06,unknown,NA OCA BOM
+245,4,AS-PR0004,EL-MS0347,Fuse Ceramic 6.3A 250VAC 5X20MM,2,PCE,Littlefuse,023406.3MXP,unknown,NA OCA BOM
+246,4,AS-PR0004,EL-SW0023,"SWITCH ROCKER DPST 20A 250V, Illuminated Red",1,PCE,,R5BBLKREDFF2,unknown,NA OCA BOM
+247,4,AS-PR0004,HD-BT0053,"18-8 Stainless Steel Flat Head Phillips Machine Screw, Black-Oxide Finish, 4-40 Thread, 1/4"" Length",4,PCE,,0145202,Steel,NA OCA BOM
+248,4,AS-PR0004,HD-BT0054,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M2.5 Thread, 12MM Length, 0.45MM Pitch",4,PCE,,0134612,Steel,NA OCA BOM
+249,4,AS-PR0004,HD-BT0104,"M3 x 8 Bolt, BHCS, SST",4,PCE,,MB2510008A20000,SST,NA OCA BOM
+250,4,AS-PR0004,HD-BT0116,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",2,PCE,,,Steel,NA OCA BOM
+251,4,AS-PR0004,HD-BT0137,"M3 x 8 Bolt, BHCS, Black-Oxide",14,PCE,,40868,unknown,NA OCA BOM
+252,4,AS-PR0004,HD-BT0146,"M3 x 12 BHCS, Black Oxide, Class 10.9 Steel",6,PCE,,,Steel,NA OCA BOM
+253,4,AS-PR0004,HD-BT0155,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M4 Size, 6mm Length, .70mm Pitch",5,PCE,,,Steel,NA OCA BOM
+254,4,AS-PR0004,HD-BT0171,"Black Oxide Class 10.9 Steel Button-Head Socket Cap Screw M3 Size, 20 mm Length, .5 mm Pitch, pkg 100",4,PCE,,,Steel,NA OCA BOM
+255,4,AS-PR0004,HD-MS0058,"Wire Tie, 8"" Black, pk 1000",4,PCE,,APU-08-18-0-M,unknown,NA OCA BOM
+256,4,AS-PR0004,HD-MS0249,"UV-Resistant Cable Tie Holder, Adhesive Back/Screw Mount, 4-Way, for.18"" Maximum Tie, Black",4,PCE,,,unknown,NA OCA BOM
+257,4,AS-PR0004,HD-MS0336,"Black Adhesive-Back Bumper, Square, Polyurethane, 3/4"" Wide, 1/4"" High",3,PCE,,,unknown,NA OCA BOM
+258,4,AS-PR0004,HD-NT0001,"Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",2,PCE,,40143,Steel,NA OCA BOM
+259,4,AS-PR0004,HD-NT0004,"M3 Nut, Steel, Zinc Plated",4,PCE,,40302,Steel,NA OCA BOM
+260,4,AS-PR0004,HD-WA0013,"Steel Flat Washer, DIN 125 Zinc-Plated Class 4, M2.5 screw sz, 6MM OD, .45MM-.55MM thick",4,PCE,,40351,Steel,NA OCA BOM
+261,4,AS-PR0004,HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick",2,PCE,,WF6330000A20000,Steel,NA OCA BOM
+262,4,AS-PR0004,HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",24,PCE,,,Steel,NA OCA BOM
+263,4,AS-PR0004,PC-AS0019,"Full Graphic Smart LCD Controller, gLCD",1,PCE,,,unknown,NA OCA BOM
+264,4,AS-PR0004,PC-AS0041,Plastic Laser Cut LCD Cover,1,PCE,,,unknown,NA OCA BOM
+265,4,AS-PR0004,PC-BD0094,RAMBo Electronics v1.4L Assembled Board Only,1,PCE,Ultimachine,RAMBo 1.4a-NoKit,unknown,NA OCA BOM
+266,4,AS-PR0004,PP-FP0142,Silk Screened TAZ Electronics Chassis,1,PCE,,,unknown,NA OCA BOM
+267,4,AS-PR0004,PP-FP0143,Silk Screened TAZ Electronics Cover,1,PCE,,,unknown,NA OCA BOM
+268,4,AS-PR0004,PP-FP0144,Silk Screened TAZ Interconnect Cover,1,PCE,,,unknown,NA OCA BOM
+269,3,AS-PR0003,AS-PR0006,"TAZ6, Frame, Final Assembly",1,PCE,,,unknown,NA OCA BOM
+270,4,AS-PR0006,AS-PR0008,"TAZ6, Bed Mount Chassis with Inserts",4,PCE,,,unknown,NA OCA BOM
+271,5,AS-PR0008,PP-GP0223,Bed Mount Chassis v3.3,1,PCE,,,unknown,NA OCA BOM
+272,6,PP-GP0223,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",6.4,g,,,ABS,NA OCA BOM
+273,5,AS-PR0008,HD-MS0060,"Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 11.1mm Length",1,PCE,,,Brass,NA OCA BOM
+274,4,AS-PR0006,AS-PR0011,"TAZ6, Tippy Feed Tube Holder with Bushing Assembly",1,PCE,,,unknown,NA OCA BOM
+275,5,AS-PR0011,PP-GP0218,Tippy Feed tube holder v0.6,1,PCE,,,unknown,NA OCA BOM
+276,6,PP-GP0218,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",4.43,g,,,ABS,NA OCA BOM
+277,5,AS-PR0011,HD-MS0062,"Metric Aluminum Unthreaded Spacer, 8MM OD, 8MM Length, M5 Screw Size",1,PCE,,11485208,Aluminum,NA OCA BOM
+278,4,AS-PR0006,AS-PR0012,"TAZ6, Spool Arm with Bushing Assembly",1,PCE,,,unknown,NA OCA BOM
+279,5,AS-PR0012,PP-GP0217,Spool Arm v0.2,1,PCE,,,unknown,NA OCA BOM
+280,6,PP-GP0217,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",20.64,g,,,ABS,NA OCA BOM
+281,5,AS-PR0012,HD-MS0062,"Metric Aluminum Unthreaded Spacer, 8MM OD, 8MM Length, M5 Screw Size",1,PCE,,11485208,Aluminum,NA OCA BOM
+282,4,AS-PR0006,AS-PR0013,"TAZ6, Z Axis Left Assembly",1,PCE,,,unknown,NA OCA BOM
+283,5,AS-PR0013,AS-PR0014,"TAZ6, Z Carriage Motor with Bearings and Inserts Assembly",1,PCE,,,unknown,NA OCA BOM
+284,6,AS-PR0014,AS-PR0015,"TAZ6, Z Carriage Motor with Bearings Assembly",1,PCE,,,unknown,NA OCA BOM
+285,7,AS-PR0015,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",103.38,g,,,ABS,NA OCA BOM
+286,7,AS-PR0015,HD-BU0030,DryLin® R - Solid Polymer Bearing RJMP-01-10mm,2,PCE,"Igus, Inc.",RJMP-01-10,unknown,NA OCA BOM
+287,6,AS-PR0014,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,Brass,NA OCA BOM
+288,6,AS-PR0014,HD-MS0060,"Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 11.1mm Length",2,PCE,,,Brass,NA OCA BOM
+289,6,AS-PR0014,PP-MP0066,"Metric Brass Heat-Set Insert for Plastics, Tapered, M2-.4 Internal Thread, 2.9MM Length",4,PCE,,,Brass,NA OCA BOM
+290,5,AS-PR0013,AS-PR0016,"TAZ6, Z Lower Left with Inserts Assembly",1,PCE,,,unknown,NA OCA BOM
+291,6,AS-PR0016,PP-GP0215,"Z Lower Left, v2.3",1,PCE,,,unknown,NA OCA BOM
+292,7,PP-GP0215,RM-AB0104,"Chroma Strand ABS Filament, Lulzbot Green 2.85mm, 5 lb reel",81.61,g,"Chroma Strand Labs, LLC",,ABS,NA OCA BOM
+293,6,AS-PR0016,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",1,PCE,,,Brass,NA OCA BOM
+294,6,AS-PR0016,HD-MS0282,608-2RS ABEC3/C3 Rubber Sealed Bearing - BLACK,1,PCE,JSB Great Bearings,608-2RS ABEC3/C3,Rubber,NA OCA BOM
+295,5,AS-PR0013,PP-GP0237,Flexy Washer v0.1,1,PCE,,,unknown,NA OCA BOM
+296,6,PP-GP0237,RM-TE0027,"LulzBot Green NinjaFlex TPE Filament, 3mm. 0.75kg Fenner Drives",3.36,g,,,unknown,NA OCA BOM
+297,5,AS-PR0013,EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",1,PCE,,MS17HD6P4150-01-B,unknown,NA OCA BOM
+298,5,AS-PR0013,EL-SW0022,SWITCH BASIC SPDT 3A .110QC 125V,2,PCE,,SS-3GPT,unknown,NA OCA BOM
+299,5,AS-PR0013,HD-BT0107,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",4,PCE,,0134599,Steel,NA OCA BOM
+300,5,AS-PR0013,HD-BT0146,"M3 x 12 BHCS, Black Oxide, Class 10.9 Steel",4,PCE,,,Steel,NA OCA BOM
+301,5,AS-PR0013,HD-BT0175,"Thread-Locking Socket Head Cap Screw, Alloy Steel, M5 Thread, 16mm Long, 0.8mm Pitch",2,PCE,,,Steel,NA OCA BOM
+302,5,AS-PR0013,HD-MS0033,"GT2, 16 Teeth, timing pulley, AL",1,PCE,,,unknown,NA OCA BOM
+303,5,AS-PR0013,HD-NT0355,"Helix - Nut, Lead Screw, Resin, 12mm x 2mm, RH PPS, Round Flange",1,PCE,Helix Linear Technologies,16011745-01,unknown,NA OCA BOM
+304,5,AS-PR0013,HD-RD0018,"10mm Smooth Rod, Stainless Steel, 500mm",1,PCE,"Igus, Inc.",EWMR-10-500x,Steel,NA OCA BOM
+305,5,AS-PR0013,HD-RD0048,"Helix - Screw, Lead, Stainless Steel 12mm x 2mm, RH, 420mm OAL, Machined",1,PCE,Helix Linear Technologies,16011746-01,Steel,NA OCA BOM
+306,5,AS-PR0013,HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",4,PCE,,40350,Steel,NA OCA BOM
+307,5,AS-PR0013,HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",4,PCE,,,Steel,NA OCA BOM
+308,5,AS-PR0013,HD-BT0012,M3 Set Screw (Grub Screw),2,PCE,,40818,unknown,NA OCA BOM
+309,4,AS-PR0006,AS-PR0017,"TAZ6, Z Axis Right Assembly",1,PCE,,,unknown,NA OCA BOM
+310,5,AS-PR0017,AS-PR0018,"TAZ6, Z Carriage Idler with Bearings and Inserts Assembly",1,PCE,,,unknown,NA OCA BOM
+311,6,AS-PR0018,AS-PR0019,"TAZ6, Z Carriage Idler with Bearings Assembly",1,PCE,,,unknown,NA OCA BOM
+312,7,AS-PR0019,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",89.111,g,,,ABS,NA OCA BOM
+313,7,AS-PR0019,HD-BU0030,DryLin® R - Solid Polymer Bearing RJMP-01-10mm,2,PCE,"Igus, Inc.",RJMP-01-10,unknown,NA OCA BOM
+314,6,AS-PR0018,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,Brass,NA OCA BOM
+315,6,AS-PR0018,HD-MS0060,"Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 11.1mm Length",2,PCE,,,Brass,NA OCA BOM
+316,5,AS-PR0017,AS-PR0020,"TAZ6, Z Lower Right with Inserts Assembly",1,PCE,,,unknown,NA OCA BOM
+317,6,AS-PR0020,PP-GP0227,"Z Lower Right, v2.3",1,PCE,,,unknown,NA OCA BOM
+318,7,PP-GP0227,RM-AB0104,"Chroma Strand ABS Filament, Lulzbot Green 2.85mm, 5 lb reel",81.84,g,"Chroma Strand Labs, LLC",,ABS,NA OCA BOM
+319,6,AS-PR0020,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",1,PCE,,,Brass,NA OCA BOM
+320,6,AS-PR0020,HD-MS0282,608-2RS ABEC3/C3 Rubber Sealed Bearing - BLACK,1,PCE,JSB Great Bearings,608-2RS ABEC3/C3,Rubber,NA OCA BOM
+321,5,AS-PR0017,PP-GP0237,Flexy Washer v0.1,1,PCE,,,unknown,NA OCA BOM
+322,6,PP-GP0237,RM-TE0027,"LulzBot Green NinjaFlex TPE Filament, 3mm. 0.75kg Fenner Drives",3.36,g,,,unknown,NA OCA BOM
+323,5,AS-PR0017,HD-MS0282,608-2RS ABEC3/C3 Rubber Sealed Bearing - BLACK,2,PCE,JSB Great Bearings,608-2RS ABEC3/C3,Rubber,NA OCA BOM
+324,5,AS-PR0017,HD-RD0048,"Helix - Screw, Lead, Stainless Steel 12mm x 2mm, RH, 420mm OAL, Machined",1,PCE,Helix Linear Technologies,16011746-01,Steel,NA OCA BOM
+325,5,AS-PR0017,HD-BT0012,M3 Set Screw (Grub Screw),1,PCE,,40818,unknown,NA OCA BOM
+326,5,AS-PR0017,HD-BT0175,"Thread-Locking Socket Head Cap Screw, Alloy Steel, M5 Thread, 16mm Long, 0.8mm Pitch",2,PCE,,,Steel,NA OCA BOM
+327,5,AS-PR0017,HD-NT0355,"Helix - Nut, Lead Screw, Resin, 12mm x 2mm, RH PPS, Round Flange",1,PCE,Helix Linear Technologies,16011745-01,unknown,NA OCA BOM
+328,5,AS-PR0017,HD-RD0018,"10mm Smooth Rod, Stainless Steel, 500mm",1,PCE,"Igus, Inc.",EWMR-10-500x,Steel,NA OCA BOM
+329,5,AS-PR0017,HD-NT0002,"M8 Nyloc Nut, Zinc Plated",1,PCE,,40163,unknown,NA OCA BOM
+330,5,AS-PR0017,HD-BT0061,"Class 10.9 Stl Button Head Socket Cap Screw M8 Size, 40 Mm Length, 1.25 Mm Pitch",1,PCE,,,Stl,NA OCA BOM
+331,5,AS-PR0017,HD-WA0006,"M8 Washer, Steel, Zinc Plated",3,PCE,,,Steel,NA OCA BOM
+332,4,AS-PR0006,PP-GP0236,Z Upper v2.3,2,PCE,,,unknown,NA OCA BOM
+333,5,PP-GP0236,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",55.1,g,,,ABS,NA OCA BOM
+334,4,AS-PR0006,HD-BT0049,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",2,PCE,,1139539,Steel,NA OCA BOM
+335,4,AS-PR0006,HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",56,PCE,,,Stl,NA OCA BOM
+336,4,AS-PR0006,HD-EX0061,"T-Slot Extrusion, Aluminum, 20mm x 20mm x 510mm, Black",4,PCE,In-Position Technologies,2020M CTL,Aluminum,NA OCA BOM
+337,4,AS-PR0006,HD-EX0063,"T-Slot Aluminum Frame LTP, Extrusion 20mm x 20mm x 500mm,Tapped M5x0.8 on One End, Black",4,PCE,T-slot,2020M 1 Tap,Aluminum,NA OCA BOM
+338,4,AS-PR0006,HD-MS0282,608-2RS ABEC3/C3 Rubber Sealed Bearing - BLACK,2,PCE,JSB Great Bearings,608-2RS ABEC3/C3,Rubber,NA OCA BOM
+339,4,AS-PR0006,HD-NT0044,Post assembly M5 T-nut,1,PCE,Misumi USA,HNTAP5-5,unknown,NA OCA BOM
+340,4,AS-PR0006,HD-NT0053,"T-Slot Slide in T-nuts for Aluminum Frame, M5",54,PCE,T-slot,682888,Aluminum,NA OCA BOM
+341,4,AS-PR0006,HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",58,PCE,,,Steel,NA OCA BOM
+342,4,AS-PR0006,PP-MP0106,Corner Bracket V2.0,8,PCE,,,unknown,NA OCA BOM
+343,3,AS-PR0003,AS-PR0021,"TAZ6, Olive Oil, Y Axis Assembly",1,PCE,,,unknown,NA OCA BOM
+344,4,AS-PR0021,AS-PR0023,90mm Cut wiper pad,1,"PCE, 90mm",,,unknown,NA OCA BOM
+345,5,AS-PR0023,PP-FP0087,LulzBot Wiper Pads,90,mm,,,unknown,NA OCA BOM
+346,5,AS-PR0023,SR-MN0007,Service for Cutting Wiper Pad AS-PR0023,1,PCE,,,unknown,NA OCA BOM
+347,4,AS-PR0021,AS-PR0024,"TAZ6, Y Belt Mount with Inserts Assembly",1,PCE,,,unknown,NA OCA BOM
+348,5,AS-PR0024,PP-GP0222,Y belt mount v 2.1,1,PCE,,,unknown,NA OCA BOM
+349,6,PP-GP0222,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",25.34,g,,,ABS,NA OCA BOM
+350,5,AS-PR0024,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,Brass,NA OCA BOM
+351,5,AS-PR0024,PP-MP0066,"Metric Brass Heat-Set Insert for Plastics, Tapered, M2-.4 Internal Thread, 2.9MM Length",4,PCE,,,Brass,NA OCA BOM
+352,4,AS-PR0021,AS-PR0025,10mm Single Bearing holders Assembly,4,PCE,,,unknown,NA OCA BOM
+353,5,AS-PR0025,HD-BU0030,DryLin® R - Solid Polymer Bearing RJMP-01-10mm,1,PCE,"Igus, Inc.",RJMP-01-10,unknown,NA OCA BOM
+354,5,AS-PR0025,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",9.51,g,,,ABS,NA OCA BOM
+355,4,AS-PR0021,AS-PR0026,"TAZ6, Y Corner Right with Insert Assembly",2,PCE,,,unknown,NA OCA BOM
+356,5,AS-PR0026,PP-GP0229,Y Corner Right v2.4,1,PCE,,,unknown,NA OCA BOM
+357,6,PP-GP0229,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",19.46,g,,,ABS,NA OCA BOM
+358,5,AS-PR0026,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,Brass,NA OCA BOM
+359,5,AS-PR0026,HD-MS0060,"Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 11.1mm Length",1,PCE,,,Brass,NA OCA BOM
+360,4,AS-PR0021,AS-PR0027,"TAZ6, Y Corner Left with Insert Assembly",2,PCE,,,unknown,NA OCA BOM
+361,5,AS-PR0027,PP-GP0228,Y Corner Left V2.4,1,PCE,,,unknown,NA OCA BOM
+362,6,PP-GP0228,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",19.4,g,,,ABS,NA OCA BOM
+363,5,AS-PR0027,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,Brass,NA OCA BOM
+364,5,AS-PR0027,HD-MS0060,"Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 11.1mm Length",1,PCE,,,Brass,NA OCA BOM
+365,4,AS-PR0021,AS-PR0028,"TAZ6, Y Idler with Bearings and Inserts",1,PCE,,,unknown,NA OCA BOM
+366,5,AS-PR0028,PP-GP0225,"Y Idler Mount v4.0, TAZ",1,PCE,,,unknown,NA OCA BOM
+367,6,PP-GP0225,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",17.81,g,,,ABS,NA OCA BOM
+368,5,AS-PR0028,PP-MP0111,Y End Plate v0.2,1,PCE,,,unknown,NA OCA BOM
+369,5,AS-PR0028,HD-BT0061,"Class 10.9 Stl Button Head Socket Cap Screw M8 Size, 40 Mm Length, 1.25 Mm Pitch",1,PCE,,,Stl,NA OCA BOM
+370,5,AS-PR0028,HD-BT0148,"Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",4,PCE,,91239A115,Steel,NA OCA BOM
+371,5,AS-PR0028,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",4,PCE,,,Brass,NA OCA BOM
+372,5,AS-PR0028,HD-MS0282,608-2RS ABEC3/C3 Rubber Sealed Bearing - BLACK,2,PCE,JSB Great Bearings,608-2RS ABEC3/C3,Rubber,NA OCA BOM
+373,5,AS-PR0028,HD-NT0002,"M8 Nyloc Nut, Zinc Plated",1,PCE,,40163,unknown,NA OCA BOM
+374,5,AS-PR0028,HD-WA0006,"M8 Washer, Steel, Zinc Plated",4,PCE,,,Steel,NA OCA BOM
+375,5,AS-PR0028,HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",4,PCE,,,Steel,NA OCA BOM
+376,4,AS-PR0021,AS-PR0030,"TAZ6, Y Axis Motor End Assembly",1,PCE,,,unknown,NA OCA BOM
+377,5,AS-PR0030,PP-GP0226,"Y Motor Mount v3.0, TAZ",1,PCE,,,unknown,NA OCA BOM
+378,6,PP-GP0226,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",26.95,g,,,ABS,NA OCA BOM
+379,5,AS-PR0030,HD-BT0148,"Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",4,PCE,,91239A115,Steel,NA OCA BOM
+380,5,AS-PR0030,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",4,PCE,,,Brass,NA OCA BOM
+381,5,AS-PR0030,HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",4,PCE,,,Steel,NA OCA BOM
+382,5,AS-PR0030,PP-MP0111,Y End Plate v0.2,1,PCE,,,unknown,NA OCA BOM
+383,4,AS-PR0021,EL-HR0089,"Taz 6, Bed harness extension",1,PCE,,,unknown,NA OCA BOM
+384,5,EL-HR0089,EL-MS0012,"Noninsulated Wire Ferrule, 24-20 AWG, .31"" Pin Length",2,PCE,Phoenix Contact,3202478,unknown,NA OCA BOM
+385,5,EL-HR0089,EL-MS0141,Term Ring Non Ins 26-22AWG #4 Order Bulk Only,2,PCE,Panduit,P22-4R-M,unknown,NA OCA BOM
+386,5,EL-HR0089,EL-MS0142,Conn Recept Faston 22-26AWG .110 - Reel of 3K,4,PCE,,7-520365-2,unknown,NA OCA BOM
+387,5,EL-HR0089,EL-MS0205,Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,8,PCE,Molex,16-02-0107,unknown,NA OCA BOM
+388,5,EL-HR0089,EL-WR0103,24AWG Stranded – Red,260,mm,,,unknown,NA OCA BOM
+389,5,EL-HR0089,EL-WR0104,24AWG Stranded – Orange,500,mm,,,unknown,NA OCA BOM
+390,5,EL-HR0089,EL-WR0111,24AWG Stranded – Blue,500,mm,,,unknown,NA OCA BOM
+391,5,EL-HR0089,EL-WR0119,24AWG Stranded Wire – Green,360,mm,,,unknown,NA OCA BOM
+392,5,EL-HR0089,PC-CN0061,Male 8 pin Molex Connector Housing,1,PCE,,70107-0007,unknown,NA OCA BOM
+393,4,AS-PR0021,PP-GP0216,Z-min switch mount v4.1,1,PCE,,,unknown,NA OCA BOM
+394,5,PP-GP0216,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",8.81,g,,,ABS,NA OCA BOM
+395,4,AS-PR0021,PP-GP0221,Bed corner TAZ6 v2.0,4,PCE,,,unknown,NA OCA BOM
+396,5,PP-GP0221,RM-TE0002,"Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",1.54,g,Fenner Drives,3D3011290 Midnight,unknown,NA OCA BOM
+397,4,AS-PR0021,PP-GP0224,Bed mount table v3.1,4,PCE,,,unknown,NA OCA BOM
+398,5,PP-GP0224,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",7.41,g,,,ABS,NA OCA BOM
+399,4,AS-PR0021,PP-GP0231,"Wiper Mount, v1.1",1,PCE,,,unknown,NA OCA BOM
+400,5,PP-GP0231,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",12.35,g,,,ABS,NA OCA BOM
+401,4,AS-PR0021,PP-GP0238,Flexy Bed Foot v0.1,4,PCE,,,unknown,NA OCA BOM
+402,5,PP-GP0238,RM-TE0002,"Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.44,g,Fenner Drives,3D3011290 Midnight,unknown,NA OCA BOM
+403,4,AS-PR0021,PP-GP0304,Y-Belt Clamp,1,PCE,,,unknown,NA OCA BOM
+404,5,PP-GP0304,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",1.7,g,,,ABS,NA OCA BOM
+405,4,AS-PR0021,PP-FP0146,Silk Screened TAZ Bed Plate,1,PCE,,,unknown,NA OCA BOM
+406,4,AS-PR0021,EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",1,PCE,,MS17HD6P4150-01-B,unknown,NA OCA BOM
+407,4,AS-PR0021,EL-SW0022,SWITCH BASIC SPDT 3A .110QC 125V,2,PCE,,SS-3GPT,unknown,NA OCA BOM
+408,4,AS-PR0021,EL-SW0030,Momentary Metal Flat Flush Mount Push Button Switch,1,PCE,,060-660 (Model Number 66-2436),unknown,NA OCA BOM
+409,4,AS-PR0021,HD-BL0032,1164-2P-06-2MR-1164-06 / GT 3 Single Sided Neoprene Belt - 1164mm by 6mm,1,PCE,"B & B Manufacturing, Inc",1164-2P-06 - 2MR-1164-06,unknown,NA OCA BOM
+410,4,AS-PR0021,HD-BT0012,M3 Set Screw (Grub Screw),4,PCE,,40818,unknown,NA OCA BOM
+411,4,AS-PR0021,HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",24,PCE,,,Stl,NA OCA BOM
+412,4,AS-PR0021,HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",1,PCE,,,SS,NA OCA BOM
+413,4,AS-PR0021,HD-BT0107,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",4,PCE,,0134599,Steel,NA OCA BOM
+414,4,AS-PR0021,HD-BT0137,"M3 x 8 Bolt, BHCS, Black-Oxide",34,PCE,,40868,unknown,NA OCA BOM
+415,4,AS-PR0021,HD-BT0146,"M3 x 12 BHCS, Black Oxide, Class 10.9 Steel",6,PCE,,,Steel,NA OCA BOM
+416,4,AS-PR0021,HD-BT0148,"Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",1,PCE,,91239A115,Steel,NA OCA BOM
+417,4,AS-PR0021,HD-EX0062,"T-Slot Aluminum Frame TPW, Extrusion 20mm x 20mm x 500mm,Tapped M5x0.8 on Both Ends, Black (Ends free of anodize)",2,PCE,T-slot,2020M 2 Tap,Aluminum,NA OCA BOM
+418,4,AS-PR0021,HD-MS0033,"GT2, 16 Teeth, timing pulley, AL",1,PCE,,,unknown,NA OCA BOM
+419,4,AS-PR0021,HD-MS0058,"Wire Tie, 8"" Black, pk 1000",1,PCE,,APU-08-18-0-M,unknown,NA OCA BOM
+420,4,AS-PR0021,HD-NT0001,"Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",1,PCE,,40143,Steel,NA OCA BOM
+421,4,AS-PR0021,HD-NT0053,"T-Slot Slide in T-nuts for Aluminum Frame, M5",16,PCE,T-slot,682888,Aluminum,NA OCA BOM
+422,4,AS-PR0021,HD-RD0018,"10mm Smooth Rod, Stainless Steel, 500mm",2,PCE,"Igus, Inc.",EWMR-10-500x,Steel,NA OCA BOM
+423,4,AS-PR0021,HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",4,PCE,,40350,Steel,NA OCA BOM
+424,4,AS-PR0021,HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick",1,PCE,,WF6330000A20000,Steel,NA OCA BOM
+425,4,AS-PR0021,HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",41,PCE,,,Steel,NA OCA BOM
+426,4,AS-PR0021,HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",24,PCE,,,Steel,NA OCA BOM
+427,3,AS-PR0003,AS-PR0032,"TAZ6, Olive Oil, X Carriage Assembly",1,PCE,,,unknown,NA OCA BOM
+428,4,AS-PR0032,AS-PR0034,"TAZ6, 12mm Double Bearing Holder with Bearings Assembly",1,PCE,,,unknown,NA OCA BOM
+429,5,AS-PR0034,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",22.65,g,,,ABS,NA OCA BOM
+430,5,AS-PR0034,HD-BU0029,"DryLin® R - Solid Precision Polymer Bearing RJMP-01, 12mm",2,PCE,"Igus, Inc.",RJMP-01-12,unknown,NA OCA BOM
+431,4,AS-PR0032,AS-PR0035,"TAZ6, 12mm Single Bearing Holder with Bearing Assembly",1,PCE,,,unknown,NA OCA BOM
+432,5,AS-PR0035,HD-BU0029,"DryLin® R - Solid Precision Polymer Bearing RJMP-01, 12mm",1,PCE,"Igus, Inc.",RJMP-01-12,unknown,NA OCA BOM
+433,5,AS-PR0035,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",9.05,g,,,ABS,NA OCA BOM
+434,4,AS-PR0032,AS-PR0033,"TAZ6, X carriage with Inserts Assembly",1,PCE,,,unknown,NA OCA BOM
+435,5,AS-PR0033,PP-GP0206,X Carriage TAZ6 v0.3,1,PCE,,,unknown,NA OCA BOM
+436,6,PP-GP0206,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",60.94,g,,,ABS,NA OCA BOM
+437,5,AS-PR0033,HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",15,PCE,,,Brass,NA OCA BOM
+438,4,AS-PR0032,PP-GP0207,X Carriage Guide v2.0,1,PCE,,,unknown,NA OCA BOM
+439,5,PP-GP0207,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",6.12,g,,,ABS,NA OCA BOM
+440,4,AS-PR0032,HD-BT0137,"M3 x 8 Bolt, BHCS, Black-Oxide",1,PCE,,40868,unknown,NA OCA BOM
+441,4,AS-PR0032,HD-BT0146,"M3 x 12 BHCS, Black Oxide, Class 10.9 Steel",11,PCE,,,Steel,NA OCA BOM
+442,4,AS-PR0032,HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",12,PCE,,,Steel,NA OCA BOM
+443,3,AS-PR0003,PP-GP0154,Electronics Case Mount v1.0,4,PCE,,,unknown,NA OCA BOM
+444,4,PP-GP0154,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",4.19,g,,,ABS,NA OCA BOM
+445,3,AS-PR0003,EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",2,PCE,,MS17HD6P4150-01-B,unknown,NA OCA BOM
+446,3,AS-PR0003,HD-BL0032,1164-2P-06-2MR-1164-06 / GT 3 Single Sided Neoprene Belt - 1164mm by 6mm,1,PCE,"B & B Manufacturing, Inc",1164-2P-06 - 2MR-1164-06,unknown,NA OCA BOM
+447,3,AS-PR0003,HD-BT0012,M3 Set Screw (Grub Screw),4,PCE,,40818,unknown,NA OCA BOM
+448,3,AS-PR0003,HD-BT0039,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 12MM Length, 0.50MM Pitch",3,PCE,,39505,Steel,NA OCA BOM
+449,3,AS-PR0003,HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",8,PCE,,,Stl,NA OCA BOM
+450,3,AS-PR0003,HD-BT0148,"Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",8,PCE,,91239A115,Steel,NA OCA BOM
+451,3,AS-PR0003,HD-MS0055,"Metric Press-Fit Plastic Thumb Screw Head Knurled, Black, Fits M5 Screw, 16mm A, 6.5mm B",4,PCE,,11225-04232,unknown,NA OCA BOM
+452,3,AS-PR0003,HD-MS0058,"Wire Tie, 8"" Black, pk 1000",7,PCE,,APU-08-18-0-M,unknown,NA OCA BOM
+453,3,AS-PR0003,HD-MS0336,"Black Adhesive-Back Bumper, Square, Polyurethane, 3/4"" Wide, 1/4"" High",4,PCE,,,unknown,NA OCA BOM
+454,3,AS-PR0003,HD-MS0351,Helical Flexible Shaft Coupling with Set Screw - X10835-5mm-5mm - Anodize IAW HPS1000,2,PCE,"Helical Products Company, Inc.",30070,unknown,NA OCA BOM
+455,3,AS-PR0003,HD-NT0053,"T-Slot Slide in T-nuts for Aluminum Frame, M5",4,PCE,T-slot,682888,Aluminum,NA OCA BOM
+456,3,AS-PR0003,HD-RD0047,12mm X 515mm Stainless Steel Smooth Rod,2,PCE,"Igus, Inc.",EWMR-12-515x,Steel,NA OCA BOM
+457,3,AS-PR0003,HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",11,PCE,,,Steel,NA OCA BOM
+458,3,AS-PR0003,HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",8,PCE,,,Steel,NA OCA BOM
+459,2,AS-PR0001,AS-PR0082,"Feed Tube Assembly, v3.0",1,PCE,,,unknown,NA OCA BOM
+460,3,AS-PR0082,PP-GP0219,Feed tube spinner v3.0,1,PCE,,,unknown,NA OCA BOM
+461,4,PP-GP0219,RM-AB0105,"Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel",5.45,g,,,ABS,NA OCA BOM
+462,3,AS-PR0082,HD-MS0058,"Wire Tie, 8"" Black, pk 1000",1,PCE,,APU-08-18-0-M,unknown,NA OCA BOM
+463,3,AS-PR0082,HD-TB0007,"Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",850,mm,Zeus,15798,unknown,NA OCA BOM
+464,2,AS-PR0001,DC-MS0049,Test/Acceptance record TAZ 6.0,1,PCE,,,unknown,NA OCA BOM
+465,2,AS-PR0001,EL-CA0030,"North American - 6ft 18AWG Power Cord Cable w/ 3 Conductor PC Power Connector Socket (C13/5-15P) - Black, 5279",1,PCE,,3271V86,unknown,NA OCA BOM
+466,2,AS-PR0001,EL-CA0063,6ft Tripp Lite - USB 2.0 A/B Gold Device Cable Ferrite Chokes A Male B Male,1,PCE,,U023-006,unknown,NA OCA BOM
+467,2,AS-PR0001,EL-MS0385,Verbatim 8GB SDHC Class 10 UHS-I / Bulk,1,PCE,,99197 – 8GB SDHC Memory Card Class 10 UHS-1,unknown,NA OCA BOM
+468,2,AS-PR0001,HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",4,PCE,,,SS,NA OCA BOM
+469,2,AS-PR0001,HD-MS0287,"Metric 18-8 Stainless Steel Unthreaded Spacer, 8mm OD, 10mm Length, M3 Screw Size",4,PCE,,,Steel,NA OCA BOM
+470,2,AS-PR0001,PP-MP0082,"Bed Leveling Washer, 303 SST",4,PCE,,,SST,NA OCA BOM
+471,2,AS-PR0001,RM-MS0034,"nGen Amphora (colorFabb) 2.85 mm filament, 5lb Reel, AM3300 Polymer, LulzBot Green",14,g,colorFabb B.V.,,unknown,NA OCA BOM
+472,1,KT-PR0041NA,AS-PK0006,"TAZ6, Olive Oil, Documentation Bag",1,PCE,,,unknown,NA OCA BOM
+473,2,AS-PK0006,SH-PG0083,"9 x 12"" 8 Mil Reclosable Bags",1,PCE,,,unknown,NA OCA BOM
+474,2,AS-PK0006,DC-MN0015,Lulzbot-TAZ 6.0 User Manual,1,PCE,,,unknown,NA OCA BOM
+475,2,AS-PK0006,DC-MN0016,"Operating Guide, TAZ 6",1,PCE,,,unknown,NA OCA BOM
+476,2,AS-PK0006,DC-MN0017,"Unboxing Guide, TAZ 6",1,PCE,,,unknown,NA OCA BOM
+477,2,AS-PK0006,DC-MS0076,Cura Update Insert Card 02,1,PCE,,,unknown,NA OCA BOM
+478,1,KT-PR0041NA,AS-PK0007,"TAZ6, Olive Oil, Extruder Package",1,PCE,,,unknown,NA OCA BOM
+479,2,AS-PK0007,DC-LB0107,"TAZ 6 Inner Box Label #2, Contents",1,PCE,,,unknown,NA OCA BOM
+480,2,AS-PK0007,SH-BX0055,"TAZ 6 Tool Head and Accessory Box: 9-1/2 x 7 x 3-7/8 Die Cut, 32 ECT, B Flute, Kraft, Plain",1,PCE,"Preferred Packaging Products, Inc.",3080I,unknown,NA OCA BOM
+481,2,AS-PK0007,SH-PG0123,"TAZ 6: Tool Head Foam Insert: 1.2 lb. Density Extruded Polyethylene Foam, Gray",1,PCE,"Preferred Packaging Products, Inc.",3080D,unknown,NA OCA BOM
+482,2,AS-PK0007,HD-MS0375,"ESD Foam 1.06"" x .6"" x .3"" - Extruder Pin Insertion",1,PCE,,,unknown,NA OCA BOM
+483,1,KT-PR0041NA,AS-PK0008,"TAZ6, Olive Oil, Accessories Package",1,PCE,,,unknown,NA OCA BOM
+484,2,AS-PK0008,AS-PR0108,Filament sample pack,1,PCE,,,unknown,NA OCA BOM
+485,3,AS-PR0108,RM-MS0035,"nGen Amphora (colorFabb) Sample Pack, AM3300 Polymer, LulzBot Green",1,PCE,,,unknown,NA OCA BOM
+486,3,AS-PR0108,SH-PG0083,"9 x 12"" 8 Mil Reclosable Bags",1,PCE,,,unknown,NA OCA BOM
+487,3,AS-PR0108,SH-MS0057,Label nGen Sample (for Olive),1,PCE,,,unknown,NA OCA BOM
+488,2,AS-PK0008,DC-LB0095,"LulzBot Logo Sticker, 3 - Inch",1,PCE,,,unknown,NA OCA BOM
+489,2,AS-PK0008,DC-LB0106,TAZ 6 Inner Box Label #1 Contents,1,PCE,,,unknown,NA OCA BOM
+490,2,AS-PK0008,SH-BX0055,"TAZ 6 Tool Head and Accessory Box: 9-1/2 x 7 x 3-7/8 Die Cut, 32 ECT, B Flute, Kraft, Plain",1,PCE,"Preferred Packaging Products, Inc.",3080I,unknown,NA OCA BOM
+491,2,AS-PK0008,SH-PG0031,"2 x 3"" No Print Reclosable Static Shielding Bags (ESD)",1,PCE,,,unknown,NA OCA BOM
+492,1,KT-PR0041NA,AS-PK0029,Universal Tool Kit,1,PCE,,,unknown,NA OCA BOM
+493,2,AS-PK0029,AS-PK0010,90 mm wiper pad set,1,"PCE, 90mm, 5 pack",,,unknown,NA OCA BOM
+494,3,AS-PK0010,AS-PR0023,90mm Cut wiper pad,5,"PCE, 90mm",,,unknown,NA OCA BOM
+495,4,AS-PR0023,PP-FP0087,LulzBot Wiper Pads,90,mm,,,unknown,NA OCA BOM
+496,4,AS-PR0023,SR-MN0007,Service for Cutting Wiper Pad AS-PR0023,1,PCE,,,unknown,NA OCA BOM
+497,2,AS-PK0029,AS-PK0027,Clam knife with label,1,PCE,,,unknown,NA OCA BOM
+498,3,AS-PK0027,TL-HD0359,"7 1/2"" Nylon Handle Clam Knife - Laser Etched with ""Sharp"" Icon",1,PCE,,,Nylon,NA OCA BOM
+499,4,TL-HD0359,SR-MN0010,"Laser Etching Service for Clam Knive, TL-HD0009",1,PCE,,,unknown,NA OCA BOM
+500,4,TL-HD0359,TL-HD0009,"7 1/2"" Nylon Handle Clam Knife",1,PCE,,,Nylon,NA OCA BOM
+501,3,AS-PK0027,DC-LB0062,"Clam Knife Sheath Sticker - Caution Sharp Blade! (1""x2.5"" Rectangle)",1,PCE,,,unknown,NA OCA BOM
+502,2,AS-PK0029,AS-PK0030,"Tool Sub Kit, Universal",1,PCE,,,unknown,NA OCA BOM
+503,3,AS-PK0030,TL-HD0008,"Stainless Steel Pocket Rule Semiflexible, Metric Grads, 150 mm Length",1,PCE,,,Steel,NA OCA BOM
+504,3,AS-PK0030,TL-HD0046,PRO DENTAL PICK (PROBE) (DP-19) M S V - in a protective sleeve or with a safety cap,1,PCE,,,unknown,NA OCA BOM
+505,3,AS-PK0030,TL-HD0049,"6"" Deluxe Bent Stainless Steel Tweezers with Serrated Teeth and Safety Cap",1,PCE,,,Steel,NA OCA BOM
+506,2,AS-PK0029,TL-CS0255,"Scotch Brite Maroon Pad, 2""X 3""",2,PCE,,,unknown,NA OCA BOM
+507,3,TL-CS0255,TL-MS0568,"Abrasive Roll, 2"" W x 30 ft. L Roll - Maroon",76.2,mm,,,unknown,NA OCA BOM
+508,2,AS-PK0029,TL-CS0117,"Elmer's Glue Sticks, .77oz",1,PCE,,,unknown,NA OCA BOM
+509,2,AS-PK0029,TL-HD0048,Elmer's X-Acto No. 1 Precision Knife - Aluminum,1,PCE,,,Aluminum,NA OCA BOM
+510,2,AS-PK0029,TL-HD0050,"6"" Long Nose Pliers",1,PCE,,,unknown,NA OCA BOM
+511,2,AS-PK0029,TL-HD0468,7 pc Long Arm Ball Hex Key Wrench Set (Metric) - Red,1,PCE,Bondhus,03-HD468,unknown,NA OCA BOM
+512,2,AS-PK0029,TL-MS0343,Bright Travels Hanging Utility Kit - TAZ Tool Bag with LulzBot Green Logo,1,PCE,,7007-04BKOR,unknown,NA OCA BOM
+513,1,KT-PR0041NA,DC-LB0063,Modification Warning Insert Modification 2.75 x 8.5 on 100 lb. Astrobright Lift Off Lemon Very Bright,1,PCE,,,unknown,NA OCA BOM
+514,1,KT-PR0041NA,DC-LB0105,"Arrow Labels - Yellow, 1 x 3"" 500/roll",1,PCE,,,unknown,NA OCA BOM
+515,1,KT-PR0041NA,DC-LB0118,Save your TAZ 6 Packaging Sticker,1,PCE,,,unknown,NA OCA BOM
+516,1,KT-PR0041NA,DC-LB0147,"TAZ 6 NA Serial Number Sticker, Tamper Evident",1,PCE,,,unknown,NA OCA BOM
+517,1,KT-PR0041NA,DC-MS0050,"Packing List, TAZ 6.0",1,PCE,,,unknown,NA OCA BOM
+518,1,KT-PR0041NA,DC-MS0051,"EC Declaration of Conformity, TAZ 6.0",1,PCE,,,unknown,NA OCA BOM
+519,1,KT-PR0041NA,DC-MS0052,"Safety Warnings sheet, TAZ 6.0",1,PCE,,,unknown,NA OCA BOM
+520,1,KT-PR0041NA,SH-BX0051,"TAZ 6 Box White: 34-1/2 x 11-3/16 x 25 RSC, 51ECT, Double Wall, White, 2 Colors, Glue Joint",1,PCE,"Preferred Packaging Products, Inc.",3080E,unknown,NA OCA BOM
+521,1,KT-PR0041NA,SH-BX0052,"TAZ 6 Bed Insert: 19-5/8 x 17-1/8 Die Cut, 44 ECT, C Flute, Kraft, Plain",1,PCE,"Preferred Packaging Products, Inc.",3080F,unknown,NA OCA BOM
+522,1,KT-PR0041NA,SH-BX0053,"TAZ 6 Scored Pad: 10-3/8 x 28-3/4 Scored Pad, 44 ECT, C Flute, Kraft, Plain",1,PCE,"Preferred Packaging Products, Inc.",3080G,unknown,NA OCA BOM
+523,1,KT-PR0041NA,SH-BX0054,"TAZ 6 U-Pad: 25 x 19-7/16 Scored Pad, 51 ECT, Double Wall, Kraft, Plain",1,PCE,"Preferred Packaging Products, Inc.",3080H,unknown,NA OCA BOM
+524,1,KT-PR0041NA,SH-PG0019,"Avery® White Shipping Labels for Laser Printers with TrueBlock Technology, 2 Inches x 4 Inches (5963)",1,PCE,,S-3845,unknown,NA OCA BOM
+525,1,KT-PR0041NA,SH-PG0069,"3M 8898 Economy Strapping Tape - 1⁄2"" x 60 yards",700,mm,,,unknown,NA OCA BOM
+526,1,KT-PR0041NA,SH-PG0072,"3M 8898 Economy Strapping Tape - 2"" x 60 yards",600,mm,,,unknown,NA OCA BOM
+527,1,KT-PR0041NA,SH-PG0131,"#260 White Reinforced Gummed Tape with LulzBot Printed Logo, 10 Pack",3660,mm,"Preferred Packaging Products, Inc.",0815,unknown,NA OCA BOM
+528,1,KT-PR0041NA,SH-PG0142,"TAZ 6: Top Endcap Foam, 1.5 lb. Density Expanded Polyethylene Foam, Black",1,PCE,"Preferred Packaging Products, Inc.",3080A,unknown,NA OCA BOM
+529,1,KT-PR0041NA,SH-PG0143,"TAZ 6: Bottom Endcap Foam, 1.5 lb. Density Expanded Polyethylene Foam, Black",1,PCE,"Preferred Packaging Products, Inc.",3080B,unknown,NA OCA BOM
+530,1,KT-PR0041NA,SH-PG0168,"TAZ 6: Foam Corner Large, Expanded Polyethylene Foam, Black",1,PCE,"Preferred Packaging Products, Inc.",3080CA,unknown,NA OCA BOM
+531,1,KT-PR0041NA,SH-PG0169,"TAZ 6: Foam Corner Small, Expanded Polyethylene Foam, Black",3,PCE,"Preferred Packaging Products, Inc.",3080CB,unknown,NA OCA BOM
