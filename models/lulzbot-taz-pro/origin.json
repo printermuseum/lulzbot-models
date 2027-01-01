@@ -1,0 +1,1457 @@
+{
+ "kind": "recreation",
+ "name": "LulzBot TAZ Pro",
+ "maker": "Aleph Objects, Inc. / LulzBot",
+ "title": "2019, two heads",
+ "source": "https://download.lulzbot.com/TAZ/TAZ_Pro/v1.0.7/production_parts/assemblies/sub_assemblies/final_assembly.iges",
+ "check": {
+  "on": "2027-01-01",
+  "model_sha256": "10a2acdcd8ccc07c87f5c068027135b699461e68b6826b9af6008f7ca37a9fdb",
+  "source_sha256": "3dc73d9b305eb497dacd9f3e4120ce09d0f3f9dc2640bdfe3aa1c2518f3b21ad",
+  "unchanged_parts": 211,
+  "bought_parts_replaced": 0,
+  "differences": [
+   {
+    "part": "G001 electronics_chassis_hd_touchscreen_step1_01 / Group 3",
+    "what": "Display only, 17478 to 15158 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "electronics_chassis_hd_touchscreen.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G003 interconnect_cover_step1_01 / Group 12555",
+    "what": "Display only, 2514 to 2266 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "interconnect_cover.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G004 LCD_ground_spacer_step1_01 / Group 13405",
+    "what": "Display only, 998 to 846 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "LCD_ground_spacer.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G005 electronics_chassis_mount_front_v1_01 / Group 13951",
+    "what": "Display only, 1988 to 1164 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "electronics_chassis_mount_front_v1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G006 LCD_back_V0_2_2_01 / Group 14541",
+    "what": "Display only, 11094 to 5158 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "LCD_back_V0.2.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G007 LCD_bezel_V0_3_01 / Group 17771",
+    "what": "Display only, 1212 to 1010 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "LCD_bezel_V0.3.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G008 LCD_center_v0_2_01 / Group 19145",
+    "what": "Display only, 2068 to 1321 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "LCD_center_v0.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G009 USB_mount_01 / Group 21535",
+    "what": "Display only, 2599 to 1476 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "USB_mount.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G009 USB_mount_01 / Group 21535 (2)",
+    "what": "Display only, 4344 to 314 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "USB_mount.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G009 USB_mount_01 / Group 21535 (3)",
+    "what": "Display only, 4344 to 314 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "USB_mount.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G010 USB_bezel_v1_01 / Group 23703",
+    "what": "Display only, 2220 to 1300 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "USB_bezel_v1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G011 USB_board_01 / Group 25207",
+    "what": "Display only, 868 to 644 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "USB_board.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G012 interconnect_housing_v1_2_01 / Group 25589",
+    "what": "Display only, 8800 to 5300 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "interconnect_housing_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G013 power_switch_01 / Group 30923",
+    "what": "Display only, 2626 to 1014 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "power_switch.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G014 power_entry_module_01 / Group 31929",
+    "what": "Display only, 2676 to 1708 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "power_entry_module.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G015 t_slot_extrusion_530mm_01 / Group 34499",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_530mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G016 t_slot_extrusion_500mm_01 / Group 36005",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_500mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G017 corner_bracket_revD_step1_01 / Group 37511",
+    "what": "Display only, 1048 to 876 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "corner_bracket_revD.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G018 Z_top_plate_revc_step1_01 / Group 38041",
+    "what": "Display only, 2984 to 2364 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Z_top_plate_revc.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G019 YZ_idler_step1_01 / Group 39347",
+    "what": "Display only, 2386 to 1066 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "YZ_idler.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G020 __1_stepper_motor_01 / Group 39909",
+    "what": "Display only, 3582 to 1990 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "5:1_stepper_motor.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G021 __1_stepper_motor_01 / Group 41551",
+    "what": "Display only, 1454 to 1358 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "5:1_stepper_motor.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G022 _25_bearing_01 / Group 41657",
+    "what": "Display only, 8912 to 1458 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G023 pully_01 / Group 42055",
+    "what": "Display only, 6726 to 2282 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "pully.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G024 internal_corner_bracket_01 / Group 42337",
+    "what": "Display only, 1848 to 900 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "internal_corner_bracket.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G025 z_upper_left_switch_01 / Group 43883",
+    "what": "Display only, 2858 to 520 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "z_upper_left_switch.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G026 z_upper_right_switch_01 / Group 45257",
+    "what": "Display only, 2882 to 520 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "z_upper_right_switch.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G027 Z_upper_rightv3_4_01 / Group 46631",
+    "what": "Display only, 8770 to 3898 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Z_upper_rightv3.4.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G028 Z_upper_leftv3_4_01 / Group 51513",
+    "what": "Display only, 8762 to 3903 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Z_upper_leftv3.4.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G029 Z_lower_rightv2_4_01 / Group 56395",
+    "what": "Display only, 11191 to 7027 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Z_lower_rightv2.4.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G030 Z_lower_leftv2_4_01 / Group 62695",
+    "what": "Display only, 11173 to 7057 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Z_lower_leftv2.4.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G031 y_chain_pivot_v1_01 / Group 68995",
+    "what": "Display only, 8392 to 1978 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "y_chain_pivot_v1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G032 y_chain_pivot_mount_01 / Group 71515",
+    "what": "Display only, 6672 to 3585 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "y_chain_pivot_mount.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G035 Z_top_plate_revc_step1_02 / Group 73643",
+    "what": "Display only, 2992 to 2376 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Z_top_plate_revc.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G036 t_slot_extrusion_500mm_02 / Group 74949",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_500mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G038 t_slot_extrusion_500mm_03 / Group 76513",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_500mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G041 t_slot_extrusion_500mm_04 / Group 78135",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_500mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G042 corner_bracket_revD_step1_02 / Group 79641",
+    "what": "Display only, 1050 to 898 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "corner_bracket_revD.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G043 t_slot_extrusion_530mm_02 / Group 80171",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_530mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G044 t_slot_extrusion_530mm_03 / Group 81677",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_530mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G045 corner_bracket_revD_step1_03 / Group 83183",
+    "what": "Display only, 1048 to 904 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "corner_bracket_revD.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G046 t_slot_extrusion_530mm_04 / Group 83713",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_530mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G047 internal_corner_bracket_02 / Group 85219",
+    "what": "Display only, 1848 to 900 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "internal_corner_bracket.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G048 internal_corner_bracket_03 / Group 86765",
+    "what": "Display only, 1848 to 898 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "internal_corner_bracket.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G049 internal_corner_bracket_04 / Group 88311",
+    "what": "Display only, 1852 to 898 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "internal_corner_bracket.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G050 internal_corner_bracket_05 / Group 89857",
+    "what": "Display only, 1850 to 910 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "internal_corner_bracket.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G051 internal_corner_bracket_06 / Group 91403",
+    "what": "Display only, 1848 to 910 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "internal_corner_bracket.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G052 internal_corner_bracket_07 / Group 92949",
+    "what": "Display only, 1848 to 908 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "internal_corner_bracket.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G053 __1_stepper_motor_02 / Group 94495",
+    "what": "Display only, 3582 to 1992 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "5:1_stepper_motor.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G054 __1_stepper_motor_02 / Group 96137",
+    "what": "Display only, 1450 to 1354 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "5:1_stepper_motor.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G055 pully_02 / Group 96243",
+    "what": "Display only, 6736 to 2282 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "pully.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G056 _25_bearing_02 / Group 96525",
+    "what": "Display only, 8896 to 1450 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G057 z_belt_02 / Group 96923",
+    "what": "Display only, 256 to 252 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "z_belt.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G058 _25_bearing_03 / Group 97205",
+    "what": "Display only, 8888 to 1456 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G059 YZ_idler_step1_02 / Group 97603",
+    "what": "Display only, 2386 to 1066 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "YZ_idler.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G060 _25_bearing_04 / Group 98165",
+    "what": "Display only, 8888 to 1456 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G061 _25_bearing_05 / Group 98563",
+    "what": "Display only, 8892 to 1454 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G062 _25_bearing_06 / Group 98961",
+    "what": "Display only, 8892 to 1454 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G063 corner_bracket_revD_step1_04 / Group 99359",
+    "what": "Display only, 1052 to 884 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "corner_bracket_revD.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G064 corner_bracket_revD_step1_05 / Group 99889",
+    "what": "Display only, 1054 to 884 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "corner_bracket_revD.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G065 corner_bracket_revD_step1_06 / Group 100419",
+    "what": "Display only, 1054 to 910 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "corner_bracket_revD.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G066 corner_bracket_revD_step1_07 / Group 100949",
+    "what": "Display only, 1048 to 878 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "corner_bracket_revD.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G067 corner_bracket_revD_step1_08 / Group 101479",
+    "what": "Display only, 1050 to 898 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "corner_bracket_revD.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G069 _2mm_bushing_retaining_ring_01 / Group 102067",
+    "what": "Display only, 1308 to 1014 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "12mm_bushing_retaining_ring.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G070 Z_belt_anchor_v1_1_01 / Group 102261",
+    "what": "Display only, 4106 to 944 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Z_belt_anchor_v1.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G071 interface_board_cover_v2_5_01 / Group 104335",
+    "what": "Display only, 2338 to 1321 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "interface_board_cover_v2.5.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G072 interface_board_mount_v1_2_01 / Group 106731",
+    "what": "Display only, 4238 to 2387 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "interface_board_mount_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G073 x_belt_clamp_01 / Group 109491",
+    "what": "Display only, 1568 to 707 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "x_belt_clamp.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G074 x_belt_tensioner_01 / Group 110211",
+    "what": "Display only, 25194 to 1784 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "x_belt_tensioner.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G075 x_belt_tensioner_clamp_01 / Group 111217",
+    "what": "Display only, 1956 to 762 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "x_belt_tensioner_clamp.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G076 x_bump_stop_01 / Group 112329",
+    "what": "Display only, 2416 to 2020 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "x_bump_stop.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G076 x_bump_stop_01 / Group 112329 (2)",
+    "what": "Display only, 2528 to 2259 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "x_bump_stop.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G077 x_carriage_v4_1_7_01 / Group 112915",
+    "what": "Display only, 21694 to 8890 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "x_carriage_v4.1.7.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G078 x_double_bearing_holder_v1_3_1_01 / Group 118273",
+    "what": "Display only, 67706 to 20036 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "x_double_bearing_holder_v1.3.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G079 vr_x_idler_v3_8_01 / Group 121693",
+    "what": "Display only, 33321 to 14017 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "vr_x_idler_v3.8.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G079 vr_x_idler_v3_8_01 / Group 121693 (2)",
+    "what": "Display only, 3365 to 2318 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "vr_x_idler_v3.8.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G080 vr_x_motor_v4_7_01 / Group 127101",
+    "what": "Display only, 31991 to 16149 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "vr_x_motor_v4.7.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G080 vr_x_motor_v4_7_01 / Group 127101 (2)",
+    "what": "Display only, 24556 to 5785 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "vr_x_motor_v4.7.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G081 X_motor_v3_2_5_chain_mount_double_shear_01 / Group 133785",
+    "what": "Display only, 5688 to 2636 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "X_motor_v3.2.5_chain_mount_double_shear.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G083 Z_belt_anchor_v1_1_02 / Group 136605",
+    "what": "Display only, 4106 to 944 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Z_belt_anchor_v1.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G084 _2mm_bushing_retaining_ring_02 / Group 138679",
+    "what": "Display only, 1308 to 1013 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "12mm_bushing_retaining_ring.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G085 _2mm_bushing_retaining_ring_03 / Group 138873",
+    "what": "Display only, 1308 to 1014 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "12mm_bushing_retaining_ring.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G086 _0mm_high_precision_bushing_01 / Group 139067",
+    "what": "Display only, 8352 to 4736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G087 _2mm_high_precision_bushing_01 / Group 141077",
+    "what": "Display only, 8256 to 4808 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "12mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G088 _0mm_self_aligning_bushing_01 / Group 143087",
+    "what": "Display only, 25526 to 6180 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_self_aligning_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G089 _25_bearing_01 / Group 144761",
+    "what": "Display only, 8884 to 1460 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G090 nema_17_motor_01 / Group 145159",
+    "what": "Display only, 2538 to 1428 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "nema_17_motor.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G091 pully_01 / Group 146249",
+    "what": "Display only, 6730 to 2436 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "pully.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G092 _2mm_high_precision_bushing_02 / Group 146531",
+    "what": "Display only, 8256 to 4808 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "12mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G093 _2mm_high_precision_bushing_03 / Group 148541",
+    "what": "Display only, 8256 to 4808 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "12mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G094 _0mm_high_precision_bushing_02 / Group 150551",
+    "what": "Display only, 8352 to 4736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G095 _0mm_self_aligning_bushing_02 / Group 152561",
+    "what": "Display only, 25526 to 6178 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_self_aligning_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G096 _0mm_high_precision_bushing_03 / Group 154235",
+    "what": "Display only, 8352 to 4736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G097 _0mm_high_precision_bushing_04 / Group 156245",
+    "what": "Display only, 8352 to 4736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G098 _0mm_bushing_retaining_ring_v0_1_01 / Group 158255",
+    "what": "Display only, 1592 to 1105 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G099 _0mm_bushing_retaining_ring_v0_1_02 / Group 158449",
+    "what": "Display only, 1592 to 1105 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G100 _0mm_bushing_retaining_ring_v0_1_03 / Group 158643",
+    "what": "Display only, 1592 to 1105 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G101 _0mm_bushing_retaining_ring_v0_1_04 / Group 158837",
+    "what": "Display only, 1592 to 1105 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G102 _0mm_bushing_retaining_ring_v0_1_05 / Group 159031",
+    "what": "Display only, 1592 to 1105 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G103 _0mm_bushing_retaining_ring_v0_1_06 / Group 159225",
+    "what": "Display only, 1592 to 1105 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G105 _25_bearing_02 / Group 160313",
+    "what": "Display only, 8894 to 1454 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G106 _25_bearing_03 / Group 160711",
+    "what": "Display only, 8894 to 1454 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G107 dual_extruder_basic_board_01 / Group 161109",
+    "what": "Display only, 1194 to 896 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "dual_extruder_basic_board.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G108 _0mmx500mm_rod_v0_1_revA_01 / Group 162563",
+    "what": "Display only, 1072 to 1036 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mmx500mm_rod_v0.1_revA.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G109 bed_leveling_washer_v2_0_PP_MP0082_revA_01 / Group 162693",
+    "what": "Display only, 1738 to 1188 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_leveling_washer_v2.0_PP-MP0082_revA.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G110 bed_mount_plate_revF_01 / Group 162835",
+    "what": "Display only, 3644 to 3452 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_mount_plate_revF.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G111 t_slot_extrusion_500mm_01 / Group 165593",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_500mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G112 xy_calibration_cube_v2_01 / Group 167099",
+    "what": "Display only, 1784 to 424 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "xy_calibration_cube_v2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G113 y_end_plate_step1_01 / Group 167381",
+    "what": "Display only, 2342 to 2174 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "y_end_plate.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G114 YZ_idler_step1_01 / Group 168471",
+    "what": "Display only, 2386 to 1044 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "YZ_idler.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G115 _0mm_bushing_retaining_ring_v0_1_01 / Group 169033",
+    "what": "Display only, 1592 to 1091 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G116 bed_mount_table_v1_01 / Group 169227",
+    "what": "Display only, 4050 to 1404 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_mount_table_v1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G117 flexy_bed_foot_v0_1_01 / Group 170063",
+    "what": "Display only, 4948 to 1290 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "flexy_bed_foot_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G118 Y_belt_clamp_01 / Group 170221",
+    "what": "Display only, 4186 to 706 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_belt_clamp.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G119 Y_belt_mount_01 / Group 170907",
+    "what": "Display only, 3950 to 1928 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_belt_mount.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G120 Y_bump_stop_01 / Group 172601",
+    "what": "Display only, 2434 to 1680 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bump_stop.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G121 y_cable_cover_v1_01 / Group 172707",
+    "what": "Display only, 3482 to 2122 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "y_cable_cover_v1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G122 y_corner_left_v1_1_01 / Group 176321",
+    "what": "Display only, 6493 to 2854 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "y_corner_left_v1.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G123 y_corner_right_v1_1_01 / Group 179485",
+    "what": "Display only, 6495 to 2791 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "y_corner_right_v1.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G124 Y_idler_housing_01 / Group 182649",
+    "what": "Display only, 9078 to 3692 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_idler_housing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G125 Y_motor_mount_01 / Group 187649",
+    "what": "Display only, 18248 to 7405 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_motor_mount.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G126 _0mm_high_precision_bushing_01 / Group 193419",
+    "what": "Display only, 8352 to 4736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G127 Y_bearing_holder_v1_2_01 / Group 195429",
+    "what": "Display only, 502 to 12 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G127 Y_bearing_holder_v1_2_01 / Group 195429 (2)",
+    "what": "Display only, 6224 to 3962 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G127 Y_bearing_holder_v1_2_01 / Group 195429 (3)",
+    "what": "Display only, 2697 to 2292 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G128 Y_bearing_holder_v1_2_02 / Group 196871",
+    "what": "Display only, 502 to 12 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G128 Y_bearing_holder_v1_2_02 / Group 196871 (2)",
+    "what": "Display only, 6210 to 3946 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G128 Y_bearing_holder_v1_2_02 / Group 196871 (3)",
+    "what": "Display only, 2697 to 2292 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G129 Y_bearing_holder_v1_2_03 / Group 198313",
+    "what": "Display only, 502 to 13 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G129 Y_bearing_holder_v1_2_03 / Group 198313 (2)",
+    "what": "Display only, 6216 to 3942 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G129 Y_bearing_holder_v1_2_03 / Group 198313 (3)",
+    "what": "Display only, 2697 to 2225 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G130 Y_bearing_holder_v1_2_04 / Group 199755",
+    "what": "Display only, 502 to 13 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G130 Y_bearing_holder_v1_2_04 / Group 199755 (2)",
+    "what": "Display only, 6214 to 3942 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G130 Y_bearing_holder_v1_2_04 / Group 199755 (3)",
+    "what": "Display only, 2697 to 2225 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bearing_holder_v1.2.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G131 _0mm_high_precision_bushing_02 / Group 201197",
+    "what": "Display only, 8352 to 4736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G132 _0mm_high_precision_bushing_03 / Group 203207",
+    "what": "Display only, 8352 to 4736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G133 _0mm_high_precision_bushing_04 / Group 205217",
+    "what": "Display only, 8352 to 4736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_high_precision_bushing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G134 _0mm_bushing_retaining_ring_v0_1_02 / Group 207227",
+    "what": "Display only, 1592 to 1091 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G135 _0mm_bushing_retaining_ring_v0_1_03 / Group 207421",
+    "what": "Display only, 1592 to 892 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G136 _0mm_bushing_retaining_ring_v0_1_04 / Group 207615",
+    "what": "Display only, 1592 to 892 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mm_bushing_retaining_ring_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G137 y_corner_right_v1_1_02 / Group 207809",
+    "what": "Display only, 6499 to 2856 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "y_corner_right_v1.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G138 _0mmx500mm_rod_v0_1_revA_02 / Group 210973",
+    "what": "Display only, 1072 to 1036 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "10mmx500mm_rod_v0.1_revA.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G139 t_slot_extrusion_500mm_02 / Group 211103",
+    "what": "Display only, 4264 to 3256 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "t-slot_extrusion_500mm.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G140 y_end_plate_step1_02 / Group 212609",
+    "what": "Display only, 2350 to 2194 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "y_end_plate.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G141 Y_bump_stop_02 / Group 213699",
+    "what": "Display only, 2422 to 1666 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bump_stop.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G142 Y_bump_stop_03 / Group 213805",
+    "what": "Display only, 2422 to 1666 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Y_bump_stop.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G143 y_corner_left_v1_1_02 / Group 213911",
+    "what": "Display only, 6493 to 2774 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "y_corner_left_v1.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G144 flexy_bed_foot_v0_1_02 / Group 217075",
+    "what": "Display only, 4950 to 1302 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "flexy_bed_foot_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G145 flexy_bed_foot_v0_1_03 / Group 217233",
+    "what": "Display only, 4954 to 1294 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "flexy_bed_foot_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G146 flexy_bed_foot_v0_1_04 / Group 217391",
+    "what": "Display only, 4952 to 1296 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "flexy_bed_foot_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G147 wiper_mount_v2_1_01 / Group 217549",
+    "what": "Display only, 5074 to 1748 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "wiper_mount_v2.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G148 wiper_mount_v2_1_02 / Group 220259",
+    "what": "Display only, 5072 to 1748 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "wiper_mount_v2.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G149 bed_corner_v2_1_01 / Group 222969",
+    "what": "Display only, 4372 to 1354 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_corner_v2.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G150 bed_corner_v2_1_02 / Group 224437",
+    "what": "Display only, 4382 to 1414 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_corner_v2.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G151 bed_corner_v2_1_03 / Group 225905",
+    "what": "Display only, 4376 to 1350 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_corner_v2.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G152 bed_corner_v2_1_04 / Group 227373",
+    "what": "Display only, 4384 to 1418 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_corner_v2.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G153 _25_bearing_01 / Group 228841",
+    "what": "Display only, 8880 to 1446 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G154 _25_bearing_02 / Group 229239",
+    "what": "Display only, 8880 to 1446 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G155 bed_standoff_01 / Group 229637",
+    "what": "Display only, 6516 to 1086 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_standoff.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G156 bed_standoff_02 / Group 229743",
+    "what": "Display only, 6526 to 1086 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_standoff.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G157 bed_standoff_03 / Group 229849",
+    "what": "Display only, 6528 to 1088 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_standoff.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G158 bed_standoff_04 / Group 229955",
+    "what": "Display only, 6530 to 1090 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_standoff.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G159 bed_leveling_washer_v2_0_PP_MP0082_revA_02 / Group 230061",
+    "what": "Display only, 1742 to 1198 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_leveling_washer_v2.0_PP-MP0082_revA.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G160 bed_leveling_washer_v2_0_PP_MP0082_revA_03 / Group 230203",
+    "what": "Display only, 1746 to 1208 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_leveling_washer_v2.0_PP-MP0082_revA.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G161 bed_leveling_washer_v2_0_PP_MP0082_revA_04 / Group 230345",
+    "what": "Display only, 1726 to 1174 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_leveling_washer_v2.0_PP-MP0082_revA.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G162 nema_17_motor_01 / Group 230487",
+    "what": "Display only, 2536 to 1426 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "nema_17_motor.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G163 pully_01 / Group 231577",
+    "what": "Display only, 6732 to 2444 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "pully.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G164 _25_bearing_03 / Group 231859",
+    "what": "Display only, 8890 to 1452 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "625_bearing.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G165 bed_mount_table_v1_02 / Group 232257",
+    "what": "Display only, 4002 to 1418 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_mount_table_v1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G166 bed_mount_table_v1_03 / Group 233093",
+    "what": "Display only, 3994 to 1412 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_mount_table_v1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G167 bed_mount_table_v1_04 / Group 233929",
+    "what": "Display only, 4000 to 1400 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "bed_mount_table_v1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G170 milled_assem_01 / Group 235145",
+    "what": "Display only, 4776 to 1934 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "milled_assem.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G171 milled_assem_01 / Group 236391",
+    "what": "Display only, 16096 to 2462 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "milled_assem.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G172 milled_assem_01 / Group 237809",
+    "what": "Display only, 12406 to 3169 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "milled_assem.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G173 _mm_65length_smooth_rod_01 / Group 239703",
+    "what": "Display only, 2436 to 1424 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "6mm_65length_smooth_rod.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G174 _mm_65length_smooth_rod_02 / Group 239761",
+    "what": "Display only, 2432 to 1422 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "6mm_65length_smooth_rod.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G175 _mm_65length_smooth_rod_03 / Group 239819",
+    "what": "Display only, 2432 to 1422 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "6mm_65length_smooth_rod.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G176 _mm_65length_smooth_rod_04 / Group 239877",
+    "what": "Display only, 2436 to 1424 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "6mm_65length_smooth_rod.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G177 actuator_mount_01 / Group 239935",
+    "what": "Display only, 2770 to 1146 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "actuator_mount.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G178 actuator_assem_out_01 / Group 240713",
+    "what": "Display only, 29830 to 2816 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "actuator_assem_out.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G179 actuator_assem_out_01 / Group 246373",
+    "what": "Display only, 26290 to 2990 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "actuator_assem_out.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G180 actuator_assem_out_01 / Group 255969",
+    "what": "Display only, 13752 to 1538 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "actuator_assem_out.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G181 actuator_assem_in_01 / Group 260279",
+    "what": "Display only, 29830 to 2924 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "actuator_assem_in.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G182 actuator_assem_in_01 / Group 265939",
+    "what": "Display only, 13752 to 1536 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "actuator_assem_in.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G183 actuator_assem_in_01 / Group 270249",
+    "what": "Display only, 26290 to 2917 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "actuator_assem_in.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G184 NEMA17_half_size_02 / Group 279845",
+    "what": "Display only, 9865 to 2720 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "NEMA17_half_size.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G184 NEMA17_half_size_02 / Group 279845 (2)",
+    "what": "Display only, 257 to 51 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "NEMA17_half_size.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G185 _0mm_blower_01 / Group 282961",
+    "what": "Display only, 5806 to 2884 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "50mm_blower.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G186 _0mm_blower_01 / Group 286637",
+    "what": "Display only, 4804 to 3754 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "50mm_blower.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G187 _0mm_fan_step1_01 / Group 287607",
+    "what": "Display only, 9770 to 5746 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "40mm_fan.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G188 NEMA17_half_size_01 / Group 291233",
+    "what": "Display only, 9065 to 2612 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "NEMA17_half_size.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G188 NEMA17_half_size_01 / Group 291233 (2)",
+    "what": "Display only, 257 to 49 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "NEMA17_half_size.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G189 _0mm_fan_step1_02 / Group 294349",
+    "what": "Display only, 9760 to 5736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "40mm_fan.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G190 aeroM_01 / Group 297975",
+    "what": "Display only, 25350 to 6532 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G191 aeroM_01 / Group 308957",
+    "what": "Display only, 6418 to 3712 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G192 aeroM_01 / Group 313881",
+    "what": "Display only, 246 to 32 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G193 aeroM_01 / Group 314003",
+    "what": "Display only, 18974 to 2036 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G194 aeroM_01 / Group 319937",
+    "what": "Display only, 3778 to 390 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G195 aeroM_01 / Group 320615",
+    "what": "Display only, 8762 to 1832 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G196 aeroM_01 / Group 321021",
+    "what": "Display only, 5994 to 656 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G197 aeroM_01 / Group 321491",
+    "what": "Display only, 4380 to 1480 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G198 aeroM_01 / Group 321813",
+    "what": "Display only, 43796 to 2186 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G199 aeroM_01 / Group 328161",
+    "what": "Display only, 79052 to 6177 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G200 aeroM_01 / Group 346255",
+    "what": "Display only, 4476 to 2678 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G201 aeroM_01 / Group 357937",
+    "what": "Display only, 5802 to 1782 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G202 aeroM_01 / Group 361091",
+    "what": "Display only, 12112 to 1732 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aeroM.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G203 aero_01 / Group 361579",
+    "what": "Display only, 6462 to 3686 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G204 aero_01 / Group 366503",
+    "what": "Display only, 246 to 38 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G205 aero_01 / Group 366625",
+    "what": "Display only, 41444 to 7643 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G206 aero_01 / Group 377607",
+    "what": "Display only, 78924 to 6194 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G207 aero_01 / Group 395701",
+    "what": "Display only, 44146 to 2152 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G208 aero_01 / Group 402049",
+    "what": "Display only, 4384 to 1516 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G209 aero_01 / Group 402371",
+    "what": "Display only, 12116 to 1732 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G210 aero_01 / Group 402859",
+    "what": "Display only, 4478 to 2672 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G211 aero_01 / Group 414541",
+    "what": "Display only, 5788 to 1748 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G212 aero_01 / Group 417695",
+    "what": "Display only, 8766 to 1832 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G213 aero_01 / Group 418101",
+    "what": "Display only, 18958 to 2036 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G214 aero_01 / Group 424035",
+    "what": "Display only, 6000 to 658 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "aero.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G215 actuator_connector_step1_01 / Group 424505",
+    "what": "Display only, 3608 to 732 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "actuator_connector.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G216 actuator_connector_step1_02 / Group 425285",
+    "what": "Display only, 3608 to 732 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "actuator_connector.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G217 Motor_mount_ambidextrous_step1_01 / Group 426065",
+    "what": "Display only, 4306 to 2344 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Motor_mount_ambidextrous.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G218 Motor_mount_ambidextrous_step1_02 / Group 426903",
+    "what": "Display only, 4286 to 2486 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "Motor_mount_ambidextrous.step in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G219 cover_v3_01 / Group 427741",
+    "what": "Display only, 5144 to 2608 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "cover_v3.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G220 blower_shroud_v1_6_01 / Group 431245",
+    "what": "Display only, 42162 to 11931 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "blower_shroud_v1.6.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G221 cable_channel_v0_1_01 / Group 438291",
+    "what": "Display only, 1352 to 1003 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "cable_channel_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G222 idler_tube_clamp_left_01 / Group 439753",
+    "what": "Display only, 12420 to 3457 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "idler_tube_clamp_left.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G223 idler_tube_clamp_right_01 / Group 442675",
+    "what": "Display only, 12410 to 3416 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "idler_tube_clamp_right.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G224 cable_channel_v0_1_02 / Group 445597",
+    "what": "Display only, 1354 to 977 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "cable_channel_v0.1.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G226 frame_foot_01 / Group 451029",
+    "what": "Display only, 3970 to 1738 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "frame_foot.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G227 frame_foot_02 / Group 451187",
+    "what": "Display only, 3958 to 1720 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "frame_foot.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G228 frame_foot_03 / Group 451345",
+    "what": "Display only, 3976 to 1748 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "frame_foot.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G229 frame_foot_04 / Group 451503",
+    "what": "Display only, 3966 to 1736 triangles for browser size",
+    "evidence": "maker-file",
+    "source": "frame_foot.fcstd in production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "G225 extruder cap",
+    "what": "IGES cap did not import. No measurable solid.",
+    "evidence": "maker-file",
+    "source": "production_parts/assemblies/sub_assemblies/final_assembly.iges"
+   },
+   {
+    "part": "Control box",
+    "what": "Archim2 2.1a layout by UltiMachine in place of BOM 2.2b, independent packages, PP-MP0234 heat sink, estimated supply and leads",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Case and screen",
+    "what": "Redrawn markings and active glass",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Belts and carriers",
+    "what": "Rendered teeth and estimated bends",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Photo options",
+    "what": "Reel arms, loaded spools and drill",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Browser display",
+    "what": "Reduced display meshes. Native compare does not certify the web triangles.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Toolhead",
+    "what": "Independent PP-GP0408 cover and fan lead pairs with partial connector population",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "PC-BD0113 Archim2",
+    "evidence": "maker-file",
+    "what": "Reconstructed from the release. Native dimensions in mm [104.14, 1.575664, 102.87]"
+   },
+   {
+    "part": "PP-MP0234 Archim heat sink",
+    "evidence": "maker-file",
+    "what": "Reconstructed from the release. Native dimensions in mm [55.0, 8.5, 13.0]"
+   }
+  ],
+  "basis": "All 243 imported source bodies represented. 211 unchanged native measurements plus 32 restored from the original import. Web display tessellation differs.",
+  "status": "Draft measurements only. Owner review and maker-check stamp outstanding."
+ },
+ "sha256": "4f997303ff7228c17386eef716016c9d56aa7c2c691b83f2252b89b2f2874c93"
+}
