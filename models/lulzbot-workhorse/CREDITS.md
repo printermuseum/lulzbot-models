@@ -19,3 +19,9 @@ Independent recreation for study. Not endorsed by LulzBot, FAME 3D or any other 
 Photos of the maker and its quick start guide were used to look at only. None of them, and no text of a manual, is in the model or the page.
 
 This adaptation: CC BY-SA 4.0. Name the makers above, link the licence, say what you changed, and share alike.
+
+## Workhorse build guide
+
+The Printer Museum contributed the assembly sequence, new descriptions, reel, filament and parked paths under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The sequence follows the shared frame design of the museum's TAZ Pro guide. It uses the Workhorse 1.0.2 final assembly, KT-PR0051NA parts list and the individual drawings credited in the steps. The reel proportions follow the museum's TAZ Pro model. The comparison reference was the Workhorse manual cover by Aleph Objects and FAME 3D, CC BY-SA 4.0. It is absent from this distribution.
+
+The web model adds a removable loaded spool. The two badge inserts now follow the head cap. The five flexible paths are shown at rest in the guide. The model page still animates them. All pictures distributed here are museum renderings. Attribution and the same license must accompany adaptations. No trademark rights or endorsement are implied.
