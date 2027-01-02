@@ -101,3 +101,21 @@ player. Its distribution is separate from the model license. Three.js,
 OrbitControls and RoomEnvironment are by the three.js authors, MIT,
 see view/lib/LICENSE-three. The carrier addition adapts the contributors'
 earlier bend solver to the shared viewer.
+
+## Carrier and bed repair
+
+Printer Museum drew the carrier tongues and mounts, the visible return
+of the bed power pair and its contacts for this adaptation. The source
+drawings are EL-HR0140 and EL-HR0141 in production_parts/electronics/
+external_harness in the LulzBot release linked above. The drawings
+identify igus 06-20-028-0 and 06-30-028-0 links, E2-100-20-12 and
+E2-100-30-12 mounts and Anderson EL-MS0008 housings with EL-MS0010
+contacts. The mount shapes, contact profiles and lead paths are estimates.
+No supplier geometry is included for them. The same CC BY-SA 4.0 terms
+apply. The repair also adjusts the winding seat, switch groups, frame
+hardware finish, display, head lettering and reel colors.
+
+The twin tube support represents the PP-GP0415 clamp at the two measured
+AS-PR0149 tube ends. Its split collars and the black reel ribs are original
+approximations by Printer Museum under the same license. The tube paths
+in the guide use the parked points from the player.

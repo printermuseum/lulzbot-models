@@ -5,8 +5,8 @@
  "maker": "Aleph Objects",
  "source": "Aleph Objects, Mini 2 release 2.0.7, hibiscus_assembled.fcstd (9 February 2018), imported and not touched",
  "check": {
-  "on": "2026-12-31",
-  "model_sha256": "8840f533d143b18cb1a753b90d5d9ddc9916383be6fac66ff15cf4986267d45e",
+  "on": "2027-01-01",
+  "model_sha256": "2169831a388fbba56b718fe772683a1db8bc1460c2c882653225ede19a406bc1",
   "source_sha256": "5ed3f0dad1e4a57eedb802ee9b4824c7c9cdeffb665065036270e60612d12690",
   "unchanged_parts": 646,
   "bought_parts_replaced": 0,
@@ -1026,6 +1026,10 @@
     "what": "screw or insert of the older bearing holder, gone with it",
     "evidence": "maker-file"
    }
-  ]
- }
+  ],
+  "parent_sha256": "8840f533d143b18cb1a753b90d5d9ddc9916383be6fac66ff15cf4986267d45e",
+  "guide_sha256": "d157dd36ee910293ff17efb3aa6036b6d55688a450bf46a337110593900b057b",
+  "repair": "Triangle coordinates and transforms matched exactly. Split normals at hard edges. Added estimated terminal seats and shield retention. Fixed leads from guide stock. Updated bed, fan and LCD colors."
+ },
+ "licence": "CC BY-SA 4.0, except individual notices in the Mini 2 release"
 }
