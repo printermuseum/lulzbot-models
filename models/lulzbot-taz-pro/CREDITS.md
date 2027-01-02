@@ -119,3 +119,12 @@ The twin tube support represents the PP-GP0415 clamp at the two measured
 AS-PR0149 tube ends. Its split collars and the black reel ribs are original
 approximations by Printer Museum under the same license. The tube paths
 in the guide use the parked points from the player.
+
+## Color and marking repair
+
+Printer Museum sampled the LulzBot Quick Start Guide cover for the head,
+cabinet, print bed, sample, and filament colors. The feed tube band,
+shroud warning, and reel label are independent approximations under the
+same CC BY-SA 4.0 terms. The label carries no copied serial number.
+
+The PRO badge and the letter O of the LulzBot marking were redrawn from a maker photo.
