@@ -1,7 +1,7 @@
-LulzBot Mini by Aleph Objects, CC BY-SA 4.0. Changed: joints, wiring, screw threads, colours, fitted hardware and guide added.
+LulzBot Mini by Aleph Objects, CC BY-SA 4.0. Changed: joints, wiring, screw threads, colors, fitted hardware and guide added.
 Mini RAMBo board by UltiMachine, CC BY-SA 4.0. Adapted layout and fitted electronics.
 https://creativecommons.org/licenses/by-sa/4.0/
-See CREDITS.md for sources, changes and separate software licences.
+See CREDITS.md for sources, changes and separate software licenses.
 
 The archive containing mini-gladiola_v1.fcstd carries https://devel.lulzbot.com/COPYING, which states “Unless otherwise noted, all files in this archive are licensed under the GPLv3 and/or CC BY SA 4.0.”
 “All rights reserved” in Document.xml is the default text FreeCAD writes into new files, not a notice by Aleph Objects.
@@ -14,7 +14,7 @@ See measurements.csv for each shell and origin.json for placement changes.
 Release files below come from https://download.lulzbot.com/Mini/1.04/
 The archive COPYING also offers CC BY-SA 4.0 unless otherwise marked.
 You may copy, redistribute and adapt the model and guide, including commercially.
-Credit the authors, link the licence, mark changes and share adaptations under the same terms.
+Credit the authors, link the license, mark changes and share adaptations under the same terms.
 Product marks identify this machine. No endorsement is implied.
 
 | Part | Identification | Author and source | Stream and shell | Rights | Public treatment |
@@ -38,10 +38,10 @@ Product marks identify this machine. No endorsement is implied.
 | Mini06_2393 | Corner spacer | Aleph Objects A | PartShape6.brp #2393 | CC BY-SA 4.0 | Original shell |
 | Mini06_2372 | Corner spacer | Aleph Objects A | PartShape6.brp #2372 | CC BY-SA 4.0 | Original shell |
 | Mini06_2351 | Corner spacer | Aleph Objects A | PartShape6.brp #2351 | CC BY-SA 4.0 | Original shell |
-| Mini06_2325 | Levelling disc | Aleph Objects A | PartShape6.brp #2325 | CC BY-SA 4.0 | Original shell |
-| Mini06_2299 | Levelling disc | Aleph Objects A | PartShape6.brp #2299 | CC BY-SA 4.0 | Original shell |
-| Mini06_2273 | Levelling disc | Aleph Objects A | PartShape6.brp #2273 | CC BY-SA 4.0 | Original shell |
-| Mini06_2247 | Levelling disc | Aleph Objects A | PartShape6.brp #2247 | CC BY-SA 4.0 | Original shell |
+| Mini06_2325 | Leveling disc | Aleph Objects A | PartShape6.brp #2325 | CC BY-SA 4.0 | Original shell |
+| Mini06_2299 | Leveling disc | Aleph Objects A | PartShape6.brp #2299 | CC BY-SA 4.0 | Original shell |
+| Mini06_2273 | Leveling disc | Aleph Objects A | PartShape6.brp #2273 | CC BY-SA 4.0 | Original shell |
+| Mini06_2247 | Leveling disc | Aleph Objects A | PartShape6.brp #2247 | CC BY-SA 4.0 | Original shell |
 | Mini06_1899 | Wiper | Aleph Objects A | PartShape6.brp #1899 | CC BY-SA 4.0 | Original shell |
 | Mini06_1454 | Linear bushing | Aleph Objects A | PartShape6.brp #1454 | CC BY-SA 4.0 | Original shell |
 | Mini06_1009 | Linear bushing | Aleph Objects A | PartShape6.brp #1009 | CC BY-SA 4.0 | Original shell |
@@ -135,23 +135,23 @@ Product marks identify this machine. No endorsement is implied.
 
 ## Artwork and boards
 
-| Item | Author | Source | Licence evidence and disposition |
+| Item | Author | Source | License evidence and disposition |
 |---|---|---|---|
 | LulzBotLogo | Aleph Objects | production_parts/machined_parts/electronics_case/electronics_case_graphics/mini_chassis_SilkScreen_LulzBotLogo.svg | Archive COPYING, CC BY-SA 4.0. Published as flattened contours. |
 | Mini_BackInfo | Aleph Objects | production_parts/machined_parts/electronics_case/electronics_case_graphics/mini_chassis_SilkScreen_Mini_BackInfo.svg | Archive COPYING, CC BY-SA 4.0. Published as flattened contours. |
 | Mini_Logotype | Aleph Objects | production_parts/machined_parts/electronics_case/electronics_case_graphics/mini_chassis_SilkScreen_Mini_Logotype.svg | Archive COPYING, CC BY-SA 4.0. Published as flattened contours. |
 | Mini_OnOff | Aleph Objects | production_parts/machined_parts/electronics_case/electronics_case_graphics/mini_chassis_SilkScreen_Mini_OnOff.svg | Archive COPYING, CC BY-SA 4.0. Published as flattened contours. |
 | Mini RAMBo PC-AS0032, ATmega2560, ATmega32U2 and A4982 positions | UltiMachine | production_parts/Electronics/mini-Rambo/Mini-Rambo.PDF sheet 1 and non-ATX Project Outputs for Mini-Rambo, Mini-Rambo.TXT and .GTL | Copyright 2014 UltiMachine. CC BY-SA 4.0. Board outline, holes and copper from the release fabrication files. Fitted components estimated. |
-| PC-BD0029 bed heater and AS-PR0079 glass | Aleph Objects | production_docs/Mini_Gladiola_BOM_OCA_NA.ods | Archive COPYING, CC BY-SA 4.0. Assembly bed with estimated PEI colour. |
+| PC-BD0029 bed heater and AS-PR0079 glass | Aleph Objects | production_docs/Mini_Gladiola_BOM_OCA_NA.ods | Archive COPYING, CC BY-SA 4.0. Assembly bed with estimated PEI color. |
 | Power module PMC-24V150W1AA | Delta, identified in the Aleph Objects bill | production_docs/Mini_Gladiola_BOM_OCA_NA.ods | Only identification and dimensional facts used. New estimated enclosure and internal parts. No supplier layout or artwork included. |
 
 Logotype, triangle, rear identification and switch legends identify the
-product. The copyright licence makes no separate grant of trademark rights.
+product. The copyright license makes no separate grant of trademark rights.
 
 ## Wiring and bought parts
 
 The following Aleph Objects drawings under production_parts/Electronics/cable-harnesses
-supply colour, termination and length evidence. Each title block is indexed
+supply color, termination and length evidence. Each title block is indexed
 as CC BY-SA 4.0 in the local release inventory. The public model includes
 new cable paths and simplified terminals. The drawings themselves are excluded.
 
@@ -181,7 +181,7 @@ new cable paths and simplified terminals. The drawings themselves are excluded.
 
 The North America product tree in production_docs/Mini_Gladiola_BOM_OCA_NA.ods
 (Aleph Objects, release COPYING, CC BY-SA 4.0) identifies the following
-bought parts and hardware. These are product references. Assembly geometry is listed above. Added hardware uses catalogue dimensions.
+bought parts and hardware. These are product references. Assembly geometry is listed above. Added hardware uses catalog dimensions.
 
 | Bill ID | Name | Manufacturer or supplier reference |
 |---|---|---|
@@ -366,9 +366,9 @@ bought parts and hardware. These are product references. Assembly geometry is li
 | HD-MS0360 | Stainless Steel Unthreaded Spacer 8 mm OD, 8 mm Length, for M3 Screw Size | See Aleph Objects bill |
 | PP-MP0082 | Bed Leveling Washer, 303 SST | See Aleph Objects bill |
 
-Catalogue screws, washers, inserts and their ten guide thumbnails are
+Catalog screws, washers, inserts and their ten guide thumbnails are
 generated from dimensions and the project’s native standard fasteners.
-The printer parts library licence index in inputs/library/LICENSE.md
+The printer parts library license index in inputs/library/LICENSE.md
 lists Printer parts under CC0 1.0. No Printrbot parts are used. The
 herringbone gear drawing sources name Creative Commons – GNU GPL in
 their headers. The feed wheel here comes from source A.
@@ -394,6 +394,6 @@ only. The same exclusion applies to earlier manual references.
 
 Three.js and its controls and environment are by the Three.js Authors,
 MIT, see view/lib/LICENSE-three. The shared player is supplied by the
-printer simulations project. The content licence does not relicense
+printer simulations project. The content license does not relicense
 the player. The guide illustrations in the parts tray come from the
 same geometry as the moving model.

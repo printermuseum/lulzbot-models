@@ -15,14 +15,14 @@ one source body, release part where identified, assembly group and referenced
 part file. All rows credit the above assembly author, assembly file and
 license. The names identify objects in that file, not separate downloads
 from component vendors. No individual author is identified in its IGES
-header. The catalogue includes the missing cap and all replaced references.
+header. The catalog includes the missing cap and all replaced references.
 
 The March assembly supplies the USB board G011, display stack G004 and
 G006–008 and tool interface G107. Their production references include
 PC-BD0114 USB Reader Rev C, PC-BD0117 LCD and PC-BD0111 interface Rev D.
 These three boards use the assembly geometry. The same assembly attribution
 covers the rods, drives, bushings, rails, belts, toolheads, frame, covers,
-bed, electronics case and other bodies named in the catalogue.
+bed, electronics case and other bodies named in the catalog.
 
 The production bill of materials BoM_TAZ_Pro_KT-PR0050NA_OCA.csv, printed
 parts GP_reference.ods and harness sheets EL-HR0140, 0141, 0154, 0157,
