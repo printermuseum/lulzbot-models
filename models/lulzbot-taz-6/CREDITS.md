@@ -60,3 +60,27 @@ See guesses.csv for the uncertain dimensions.
 The two mounting screws on each duct fan follow the photographed edge
 in assembly chapter 5. The source screw length discrepancy is recorded
 in guesses.csv.
+
+The Printer Museum repair adds the ribbed reel, routes the strand,
+relocates the arm with its pivot, seats the ties and feed fittings, and
+updates the visibility groups and colors. The model and card pictures
+are renders of this adaptation. The card retains the published caption.
+The quarter view informed the spool, copper-colored PEI and pale lime
+tube. The printer
+adaptation remains CC BY-SA 4.0 with the RAMBo attribution above.
+
+## Round 5
+
+Printer Museum adjusted fastener seats, the belt, control box, cable
+bends, lead insulation, panel type, and guide views. The hot end uses
+modeled M4 hardware based on the parts list. Some internal identifiers
+retain earlier sizes. The guide tiles show the right sizes. The tube profile follows the Aleph Objects right quarter photo;
+the reel is glossy black as in that photo. Both preview images are new renders.
+The order list specifies PC-BD0094 revision 1.4L. This model shows the
+credited 1.3L substitute, including estimated housings and terminals.
+
+The individual CC BY 3.0 notices for Aleph Objects' bed mount table,
+extruder body, idler block, mount, LCD spacer, and wiper mount remain
+applicable where used. See [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+Sharing and adaptation require attribution and notice of changes. Keep
+the applicable share-alike terms for the other parts and the board.
