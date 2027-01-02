@@ -2,7 +2,7 @@
 "site": {
  "title": "LulzBot",
  "back": "All LulzBots",
- "about": "LulzBot's TAZ 1, Mini, Mini 2 and TAZ Pro in their own CAD. Move them by hand, watch one print, or build one step by step.",
+ "about": "LulzBot's TAZ 1, Mini, TAZ 6, Mini 2, TAZ Pro and TAZ Workhorse in their own CAD. Move them by hand, watch one print, or build one step by step.",
  "address": "https://printermuseum.github.io/lulzbot-models/",
  "source": "https://github.com/printermuseum/lulzbot-models",
  "museum": "https://printermuseum.xyz/lulzbot/",
@@ -16,7 +16,8 @@
 {"model": "lulzbot-mini", "title": "LulzBot Mini 1.04", "about": "LulzBot's small printer of 2015, move X, Y and Z by hand", "covers": true},
 {"model": "lulzbot-taz-1", "title": "LulzBot TAZ 1", "about": "LulzBot's first TAZ, from 2013, move X, Y and Z by hand", "covers": true},
 {"model": "lulzbot-taz-pro", "title": "LulzBot TAZ Pro", "about": "LulzBot's big printer of 2019 with two heads, move X, Y and Z by hand", "covers": true},
-{"model": "lulzbot-taz-6", "title": "LulzBot TAZ 6", "about": "LulzBot's big printer of 2016, move X, Y and Z by hand", "covers": true}
+{"model": "lulzbot-taz-6", "title": "LulzBot TAZ 6", "about": "LulzBot's big printer of 2016, move X, Y and Z by hand", "covers": true},
+{"model": "lulzbot-workhorse", "title": "LulzBot TAZ Workhorse", "about": "LulzBot's big printer of 2019, move X, Y and Z by hand", "covers": true}
 ],
 "guides": [
 {"build": "lulzbot-mini-2", "title": "Build the LulzBot Mini 2", "about": "Aleph Objects' desktop printer in 156 steps, each with its parts", "card": "Put a LulzBot Mini 2 together step by step: 156 steps in 3D, each with the parts you need. The order is ours, not the factory's."},

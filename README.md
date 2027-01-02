@@ -11,6 +11,7 @@ LulzBot's 3D printers in their own CAD, in the browser: **https://printermuseum.
 | LulzBot TAZ 1 | [model](https://printermuseum.github.io/lulzbot-models/models/lulzbot-taz-1/) | [guide](https://printermuseum.github.io/lulzbot-models/guides/lulzbot-taz-1/) |  |
 | LulzBot TAZ Pro | [model](https://printermuseum.github.io/lulzbot-models/models/lulzbot-taz-pro/) | [guide](https://printermuseum.github.io/lulzbot-models/guides/lulzbot-taz-pro/) |  |
 | LulzBot TAZ 6 | [model](https://printermuseum.github.io/lulzbot-models/models/lulzbot-taz-6/) | [guide](https://printermuseum.github.io/lulzbot-models/guides/lulzbot-taz-6/) |  |
+| LulzBot TAZ Workhorse | [model](https://printermuseum.github.io/lulzbot-models/models/lulzbot-workhorse/) |  |  |
 
 The history, the specifications and the original files are in the [Printer Museum Archives](https://printermuseum.xyz/lulzbot/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
 
@@ -25,6 +26,7 @@ Each printer keeps the licence of its design. Please credit its makers.
 | `models/lulzbot-taz-1` (also the build guide) | The [TAZ 1.0](https://download.lulzbot.com/TAZ/1.0/hardware/) by Aleph Objects (LulzBot), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), with UltiMachine's RAMBo, CC BY-SA 3.0. Joints, wiring, fitted hardware and the guide are ours. Credits: `models/lulzbot-taz-1/CREDITS.md` |
 | `models/lulzbot-taz-pro` (also the build guide) | LulzBot's [TAZ Pro 1.0.7](https://download.lulzbot.com/TAZ/TAZ_Pro/v1.0.7/), CC BY-SA 4.0. Board: [Archim2](https://download.lulzbot.com/TAZ/TAZ_Pro/v1.0.7/production_parts/electronics/Archim/) by UltiMachine, CERN OHL 1.2. Joints, wiring, small parts and the guide are ours, CC BY-SA 4.0. Credits: `models/lulzbot-taz-pro/CREDITS.md` |
 | `models/lulzbot-taz-6` (also the build guide) | LulzBot's [TAZ 6.03](https://download.lulzbot.com/TAZ/6.03/), CC BY-SA 4.0. Board: [RAMBo 1.3L](https://github.com/ultimachine/RAMBo) by Johnny Russell, UltiMachine, CC BY-SA 3.0. Joints, belts, wiring, bought parts and the guide are ours, CC BY-SA 4.0. Credits: `models/lulzbot-taz-6/CREDITS.md` |
+| `models/lulzbot-workhorse` | [LulzBot TAZ Workhorse 1.0.2](https://download.lulzbot.com/TAZ/TAZ_WE/v1.0.2/) by Aleph Objects and FAME 3D, CC BY-SA 4.0. RAMBo 1.4L by UltiMachine, CC BY-SA. Joints, wiring and redrawn bought parts are ours, same licence. Credits: `models/lulzbot-workhorse/CREDITS.md` |
 
 `origin.json` in each model's folder says what was compared with the maker's files, and what differs and why. LulzBot has no part in this project.
 
